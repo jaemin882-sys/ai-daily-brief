@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "19:41 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "오늘은 Google의 Gemini 4가 자기 개선(RSI) 가능성을 보이며 수학 난제를 해결하는 등 AI 모델의 성능 발전이 두드러졌다. 동시에 Anthropic의 Claude는 이론적으로 암호 해독 가능성을 제시하며 AI 안전성 논의를 촉발하는 등 기술적 진보와 윤리적 이슈가 공존하는 하루였다. 한편, OpenAI의 자금 조달 난항과 Apple과의 소송, 그리고 NVIDIA의 대중국 AI 칩 수출 규제 관련 청문회 등 주요 AI 기업들을 둘러싼 재정, 법적, 지정학적 리스크도 함께 부각되었다.",
+  "ai_terms": [
+    {
+      "term": "Embedding",
+      "full_name": "Embedding",
+      "korean": "임베딩",
+      "explanation": "복잡한 형태의 데이터(단어, 이미지 등)를 AI 모델이 이해하고 처리하기 쉬운 숫자 형태의 벡터 공간으로 변환하는 기술입니다. 비슷한 의미나 특성을 가진 데이터는 이 공간에서 서로 가깝게 배치됩니다.",
+      "example": "이 문장에서 '사과'라는 단어를 임베딩하면, '과일'이나 '빨간색'과 관련된 다른 단어 임베딩 벡터와 가까운 위치에 놓이게 됩니다."
+    },
+    {
+      "term": "Trustworthy AI",
+      "full_name": "Trustworthy Artificial Intelligence",
+      "korean": "신뢰할 수 있는 AI",
+      "explanation": "AI 시스템이 투명성, 공정성, 안전성, 책임성 등의 윤리적 원칙과 법적 규제를 준수하여 개발되고 운영되는 것을 의미합니다. 사용자와 사회에 긍정적인 영향을 미치고 예측 가능하며 통제 가능한 AI를 목표로 합니다.",
+      "example": "금융권에서 대출 심사에 AI를 도입할 때는 인종이나 성별에 따른 차별 없이 공정하게 작동하는, 신뢰할 수 있는 AI 시스템인지가 매우 중요합니다."
+    },
+    {
+      "term": "RSI",
+      "full_name": "Recursive Self-Improvement",
+      "korean": "재귀적 자기 개선",
+      "explanation": "AI 시스템이 스스로의 코드, 설계, 또는 학습 방식을 분석하고 개선하여 자신의 능력을 점진적으로 향상시키는 과정을 말합니다. 이 과정이 반복되면 AI의 성능이 기하급수적으로 발전할 수 있습니다.",
+      "example": "만약 AI가 스스로 학습 알고리즘을 최적화하고 더 효율적인 데이터 처리 방법을 찾는다면, 이는 재귀적 자기 개선의 한 예시가 될 것입니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1330.89,
+    "date": "2026-11-30",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-11-20",
+      "rate": 1339.44
+    },
+    {
+      "date": "2026-11-23",
+      "rate": 1348.85
+    },
+    {
+      "date": "2026-11-24",
+      "rate": 1344.51
+    },
+    {
+      "date": "2026-11-25",
+      "rate": 1345.4
+    },
+    {
+      "date": "2026-11-26",
+      "rate": 1344.65
+    },
+    {
+      "date": "2026-11-27",
+      "rate": 1334.9
+    },
+    {
+      "date": "2026-11-30",
+      "rate": 1330.89
+    }
+  ],
+  "issues": [
+    {
+      "category": "Anthropic",
+      "title": "Anthropic Claude, 이론적으로 복잡한 암호 해독 가능성 제시하며 AI 안전성 논의 촉발",
+      "summary": "Anthropic의 미공개 Claude 모델이 이론적으로 복잡한 데이터 암호, 특히 양자 암호 체계를 해독할 수 있는 방법을 발견했으며, 이로 인해 Anthropic은 안전 문제로 다음 모델 출시를 연기했다.",
+      "detail": "포브스에 따르면 Anthropic의 연구 결과는 기존 암호화 체계에는 즉각적인 위협이 되지 않지만, 미래의 양자 암호를 포함한 고난이도 암호 체계에 대한 이론적인 취약점을 시사한다. 이 발견은 최신 AI 모델의 예상치 못한 능력과 잠재적 위험에 대한 우려를 증폭시키며, Mashable 보도에 따르면 Anthropic은 이러한 안전성 문제 때문에 차기 Claude 모델의 출시를 지연하기로 결정했다.",
+      "why_it_matters": "최첨단 AI 모델의 비약적인 능력 발전과 그에 따른 잠재적 사회적, 보안적 위험을 동시에 보여준다. 이는 AI 개발 속도와 안전성 간의 균형에 대한 근본적인 질문을 던지며, 규제 기관과 개발자 모두에게 중요한 시사점을 제공한다.",
+      "source_name": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHZ5VFFFVHdVRDFXQl9DVXA4b0NMaUJvT1BiUW1vdS1UTW1yLUU1aVB3aUdyWE95QTF3bnBmRkk0c21WeDcyQzY2eC03RGdhVGhmWlh5eFNjZEZrSmVSUFZ5MnNvNzNaZGV0aEhhUENuQkdvNjhLaW5XYmJvQVZEX1JwaFlDOFE5OFAxUHdfUnlHMnBGSGtBUWpuTFdZMWxwYTBlYTgxY2RGZEN1MGkxbWl3dzdxUnFiOGxkajlWeWN2MzJTWkROSlpBdGdrOWtGdGxWd0d1SGt3UQ?oc=5",
+      "published_date": "2026-12-01"
+    },
+    {
+      "category": "Google",
+      "title": "Google Gemini 4, 69년 된 수학 난제 해결 및 재귀적 자기 개선(RSI) 적용 가능성 시사",
+      "summary": "Google의 Gemini 4 모델이 69년 동안 미해결이었던 수학 문제를 푸는 데 기여했다고 발표되었으며, 이는 모델의 재귀적 자기 개선(Recursive Self-Improvement, RSI)을 통해 가능했을 수 있다는 분석이 제기되었다.",
+      "detail": "The Defiant에 따르면 Google은 Gemini 4가 복잡한 수학 난제를 해결하는 데 중요한 역할을 했다고 밝혔다. shattered.io는 DeepMind의 네 번째 Gemini 출시작에 재귀적 자기 개선(RSI) 방식이 적용되었을 가능성을 제기하며, 이는 AI가 스스로 학습하고 성능을 향상시키는 진보된 형태의 방법론으로 해석된다.",
+      "why_it_matters": "이는 AI 모델의 지능과 문제 해결 능력에서 중요한 진전을 의미하며, 특히 RSI와 같은 개념이 현실화된다면 AI가 스스로 능력을 가속화하여 궁극적으로 범용인공지능(AGI)으로 나아가는 경로를 크게 단축시킬 수 있음을 보여준다.",
+      "source_name": "The Defiant",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdkVQdV9KYVlVdGFoQzBINVJmLU5ZbmR4anFvQkRQMVJtb3d6eVZPbGN1RmRfdTItUENreHoxeDdwV1VNWG9BSW5NSjVkb0NHVFRncjZmSEYxSTF1Sy1GN2R4RFE4aVVKYVZFdzdjNFIwRl9Bd1VPMzI0NTlZcnRGSlJnQWkxRWFubEhWcVpKQmxONTR3RndGNzFR?oc=5",
+      "published_date": "2026-12-01"
+    },
+    {
+      "category": "NVIDIA",
+      "title": "NVIDIA CEO, 미국 의회 청문회 출석 및 대중국 AI 칩 수출 규제 강화 논의",
+      "summary": "NVIDIA의 젠슨 황 CEO가 미국 의회 청문회에 출석하여 대중국 AI 칩 수출 통제 관련 질의를 받았으며, NVIDIA는 수출 규제 준수를 위해 추가적인 조치를 강화하고 있다.",
+      "detail": "CNBC와 NPR에 따르면, 젠슨 황 CEO는 중국으로의 AI 칩 밀수출 의혹과 관련하여 의회에서 증언하고 있다. 뉴욕타임즈는 NVIDIA가 중국으로의 칩 밀수출 우려에 대한 경고 신호를 무시했다는 보도를 내놓는 등, 미국의 첨단 AI 칩 기술이 중국에 유출되는 것을 막기 위한 정부의 압박과 기업의 대응이 첨예하게 대립하고 있다. NVIDIA는 이러한 규제 강화를 위해 수출 통제 절차를 더 강화할 것이라고 밝혔다.",
+      "why_it_matters": "AI 기술 패권을 둘러싼 미국과 중국 간의 지정학적 경쟁이 심화되고 있음을 보여주며, 이는 전 세계 AI 반도체 공급망과 시장에 큰 영향을 미칠 수 있다. NVIDIA와 같은 주요 기업의 역할과 규제 준수 여부가 향후 AI 산업의 발전 방향을 결정하는 중요한 변수가 될 것이다.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
+      "published_date": "2026-12-01"
+    },
+    {
+      "category": "OpenAI",
+      "title": "OpenAI, 200억 달러 투자 유치 난항과 Apple과의 대규모 상표권 소송 직면",
+      "summary": "OpenAI가 목표했던 200억 달러 규모의 신규 자금 조달에 어려움을 겪고 있으며, 동시에 Apple로부터 481건 이상의 영업 비밀 도용 혐의로 소송을 당했다.",
+      "detail": "로이터 통신과 FT 보도에 따르면 OpenAI는 투자자들의 의구심이 커지면서 200억 달러의 자금 유치에 난항을 겪고 있다. 포브스는 Apple이 OpenAI가 최소 481개의 영업 비밀을 훔쳤다고 주장하며 '빙산의 일각'이라고 표현하는 대규모 소송을 제기했다고 보도했다. 이 두 가지 주요 이슈는 OpenAI의 재정적 안정성과 법적 리스크를 심화시키고 있다.",
+      "why_it_matters": "선도적인 AI 기업인 OpenAI가 동시에 재정적 어려움과 대형 법적 분쟁에 직면하면서, 이는 회사의 연구 및 제품 개발 속도에 영향을 미칠 수 있으며, 나아가 AI 생태계 전반의 투자심리와 경쟁 구도에도 변화를 가져올 수 있다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+      "published_date": "2026-12-01"
+    },
+    {
+      "category": "Google",
+      "title": "Google, 검색 기록 유지하며 AI 학습에 데이터 사용 중단 기능 제공",
+      "summary": "Google이 사용자들이 검색 기록을 삭제하지 않고도 자신의 데이터를 AI 학습에 사용하지 못하도록 하는 새로운 기능을 도입할 예정이다.",
+      "detail": "The Hacker News에 따르면, Google은 AI 모델 학습에 사용되는 사용자 데이터에 대한 개인 정보 보호 및 통제권을 강화하기 위해 이 기능을 발표했다. 이는 사용자가 자신의 검색 활동 내역을 유지하면서도, AI 모델의 학습에는 자신의 정보가 활용되지 않도록 선택할 수 있게 하는 중요한 변화이다.",
+      "why_it_matters": "AI 시대에 개인 정보 보호에 대한 우려가 커지는 가운데, 주요 기술 기업이 사용자에게 데이터 통제권을 부여하는 것은 매우 중요한 진전이다. 이는 사용자 신뢰를 높이고, 향후 다른 AI 서비스 제공업체에도 유사한 데이터 거버넌스 정책 도입을 촉진할 수 있다.",
+      "source_name": "The Hacker News",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGppQ3ZMaldfMTNmMkNNZmU5LUZCOXRsMV9ZSmRIaXp0OXNNQmZuM2poUGF2cktsSERmNHFEbjdrTXBYR3lBMGhBVzhJZnYydkh4NG1QVDBDdTNDdjNWaUFBNGxWMTZGTGxjSGFXUlRNOGZhMTZ5YkNtallRMkgzdkx2YjQ?oc=5",
+      "published_date": "2026-12-01"
+    }
+  ]
+}
