@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "02:22 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "오늘 AI 업계는 주요 기업들의 신규 에이전트 서비스 출시 및 클라우드 연동 확장과 함께, NVIDIA의 대중국 반도체 수출 관련 법적·정치적 갈등이 고조되는 흐름을 보였다.",
+  "ai_terms": [
+    {
+      "term": "Parameter",
+      "full_name": "Parameter",
+      "korean": "매개변수",
+      "explanation": "AI 모델이 학습을 통해 조정하며 정답을 찾아내는 데 사용하는 내부 가중치와 설정값들의 총합을 말합니다. 매개변수가 많을수록 모델의 표현력과 덩치가 커지는 경향이 있습니다.",
+      "example": "스마트폰이나 클라우드에서 실행되는 AI 모델의 크기를 가늠할 때 수십억 개의 매개변수가 있다는 식으로 표현합니다."
+    },
+    {
+      "term": "Inference",
+      "full_name": "Inference",
+      "korean": "추론",
+      "explanation": "이미 학습을 마친 AI 모델이 새로운 질문이나 데이터를 입력받았을 때, 학습된 지식을 바탕으로 결과를 도출해 내는 실행 과정을 의미합니다.",
+      "example": "챗봇 앱에 질문을 입력하고 몇 초 뒤에 답변을 받아보는 전체 과정이 바로 AI의 추론 과정입니다."
+    },
+    {
+      "term": "Agent",
+      "full_name": "AI Agent",
+      "korean": "AI 에이전트",
+      "explanation": "사람의 지속적인 지시 없이도 AI가 스스로 목표를 세우고, 필요한 도구나 앱을 사용하여 주어진 작업을 자율적으로 수행하는 프로그램 형태를 말합니다.",
+      "example": "스마트폰이나 챗봇 안에서 내 일정을 확인하고 이메일을 대신 정리해 주는 비서 프로그램처럼 작동합니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1327.39,
+    "date": "2026-12-02",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-11-24",
+      "rate": 1344.51
+    },
+    {
+      "date": "2026-11-25",
+      "rate": 1345.4
+    },
+    {
+      "date": "2026-11-26",
+      "rate": 1344.65
+    },
+    {
+      "date": "2026-11-27",
+      "rate": 1334.9
+    },
+    {
+      "date": "2026-11-30",
+      "rate": 1330.89
+    },
+    {
+      "date": "2026-12-01",
+      "rate": 1327.45
+    },
+    {
+      "date": "2026-12-02",
+      "rate": 1327.39
+    }
+  ],
+  "issues": [
+    {
+      "category": "OpenAI",
+      "title": "OpenAI, 상시 구동형 에이전트 'Dots'를 더 많은 사용자에게 확대 출시",
+      "summary": "OpenAI가 항상 켜져 있는 AI 에이전트인 'Dots'의 서비스 범위를 더 많은 사용자층과 유럽 지역 등으로 확장한다고 발표했다.",
+      "detail": "OpenAI는 ChatGPT 플러스 사용자 등을 대상으로 상시 구동형 에이전트 'Dots'의 접근성을 넓히고 가용성을 확대하고 있다. 이번 조치로 유럽 시장을 포함한 더 많은 지역의 소비자들이 새로운 에이전트 기능을 이용할 수 있게 되었으며, 서비스 가격 조정 및 기능 개선도 함께 이루어졌다.",
+      "why_it_matters": "단순 질의응답을 넘어 사용자를 상시 지원하는 '에이전트' 형태로 AI 서비스가 진화하고 있으며, 글로벌 시장 확장 속도가 빨라지고 있음을 보여준다.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenhFZlI1YlRXNm1hQ3UxSlo5UHNySmZBZHNYeUtQYjRtaGJnbGU1RkFzZjB3UjBxbW44aXJlY0kwTk5KM19za0RMdVhpaU1Wek1YSnJ4LXozaVRwTUFFZDllaGdaeFJIanNGUmJ5SC01QUxpS2VoZEkzU0x6OF83ejZVQWVpdGpqcjZYdzI4b0VUcmhvMC1pWmNJTk1mMnFnSU94MElTME1Gdw?oc=5",
+      "published_date": "2026-12-02"
+    },
+    {
+      "category": "AWS/Anthropic",
+      "title": "AWS, 앤스로픽의 클로드(Claude)를 최초로 온프레미스 환경에서 제공",
+      "summary": "아마존웹서비스(AWS)가 보안과 프라이버시를 중시하는 기업 고객을 위해 앤스로픽의 AI 모델 클로드를 고객의 자체 데이터 센터인 온프레미스 환경에서 처음으로 실행할 수 있게 지원한다.",
+      "detail": "AWS와 앤스로픽의 파트너십 확장 일환으로, 클로드 모델 및 관련 에이전트 기능들이 아마존 베드록(Bedrock) 등을 통해 기업들의 온프레미스 인프라에 도입된다. 이를 통해 외부 클라우드 전송을 꺼리는 보안 엄격 기업들도 안전하게 최신 AI를 활용할 수 있게 되었다.",
+      "why_it_matters": "기업용 AI 시장에서 보안과 데이터 주권이 핵심 화두로 떠오른 가운데, 주요 파이프라인들이 온프레미스로 영역을 넓히는 중요한 전환점이 된다.",
+      "source_name": "TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+      "published_date": "2026-12-02"
+    },
+    {
+      "category": "NVIDIA/반도체",
+      "title": "미 법무부, 중국으로의 AI 반도체 우회 수출 의혹 관련 엔비디아 소환",
+      "summary": "미국 법무부가 엔비디아의 AI 칩이 중국으로 무단 우회 수출 및 밀반입되었다는 의혹과 관련하여 엔비디아를 상대로 소환 조사를 진행 중인 것으로 전해졌다.",
+      "detail": "최근 청문회와 언론 보도를 통해 엔비디아의 고성능 AI 칩이 대중국 수출 통제를 우회해 유입되었다는 논란이 커지고 있다. 젠슨 황 CEO가 칩 전용 및 통제 관련 입장을 밝힌 가운데, 미 법무부의 공식 소환 및 관련 조사가 본격화되며 지정학적 리스크가 고조되고 있다.",
+      "why_it_matters": "글로벌 AI 반도체 공급망과 미·중 간 기술 패권 규제가 실질적인 사법 리스크로 이어지고 있음을 보여주는 중대 사안이다.",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
+      "published_date": "2026-12-02"
+    },
+    {
+      "category": "Google",
+      "title": "구글, 실시간 음성 지원을 위한 'Gemini 4 Live' 및 실시간 번역 기능 공개",
+      "summary": "구글이 실시간 음성 상호작용과 실시간 번역을 지원하는 새로운 'Gemini 4 Live' 시리즈를 선보였다.",
+      "detail": "구글은 사용자와의 자연스러운 실시간 대화 및 통번역 기능을 강화한 새로운 음성 기반 AI 모델과 서비스를 발표했다. 온디바이스 및 클라우드 연동 환경에서 실시간 음성 응답 속도를 높이고 편의성을 개선하는 데 초점을 맞추고 있다.",
+      "why_it_matters": "텍스트 중심을 넘어 실시간 음성 및 통번역 중심의 AI 인터페이스 경쟁이 한층 더 치열해지고 있음을 시사한다.",
+      "source_name": "Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tam55WjM1WGZmSGhVZGoyOEVjYVZQMWctVmE2SGNlUWFKM2t1b0FwdHl0Q3h6c0FvTVRSNWlwOU5NNHNHTXBMSWFvOVh3eDNMYVBaYndZZUZIOGUxcnRUcnY2bmRXeHE3QkE?oc=5",
+      "published_date": "2026-12-02"
+    },
+    {
+      "category": "AI 연구/바이오",
+      "title": "구글 딥마인드, 활성 인간 유전자 매핑하여 약물 반응 예측하는 신규 AI 공개",
+      "summary": "구글 딥마인드가 활성 인간 유전자를 매핑해 약물과 면역 신호가 세포 행동에 미치는 영향을 예측할 수 있는 새로운 AI 모델과 연구 성과를 공개했다.",
+      "detail": "이번에 발표된 모델(CellGemma 등 관련 연구 포함)은 세포 내 약물 반응이나 면역 세포가 저항성 암세포를 공격하는 기전을 시뮬레이션하고 예측하는 데 도움을 준다. 실험실 환경에서 유의미한 후보 물질을 찾는 데 AI가 적극 활용될 수 있음을 보여준다.",
+      "why_it_matters": "AI가 단순 텍스트나 코딩을 넘어 바이오 및 신약 개발 분야에서 생물학적 메커니즘을 규명하는 실질적인 연구 도구로 깊숙이 자리 잡고 있음을 증명한다.",
+      "source_name": "The Decoder",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS2JxM1dsRFVETGd3M0dsMTVxSWxYZWdTWnB6YW9SQjBtbXI3WmNRZmY4UzBtMlEzWmJSWG5ucnhfUUxiWEYxYkxUZWljdUFXbTJOUEVnQjIwZS1zQS10elg4SGNvS0twMHhkTFVWN1pSQzE4Yy1OUzVubDlYc3NrMzZLMFVlMlUxOTZ2ZXpVZ051RGxXempwVUtWT2pKVlcwVDhiMlhHMnA4elFaRk52NHBZaTJOa1hoOFdXNm83MG5XRXIwektGY0c5OFE?oc=5",
+      "published_date": "2026-12-02"
+    }
+  ]
+}
