@@ -1,33 +1,33 @@
 {
   "date": "2026-12-04",
-  "updated_at": "06:27 KST",
+  "updated_at": "19:59 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "주요 빅테크와 보안 당국이 AI 기술 고도화에 따른 디지털 보안 강화를 촉구했으며, 코그니션의 대규모 투자 유치와 엔비디아 관련 수출 통제 및 칩 관련 이슈가 주목받았습니다.",
+  "daily_summary": "OpenAI의 4분기 매출 부진 소식과 이에 따른 글로벌 기술주 하락세가 주목받았으며, 앤트로픽과 구글 등 주요 AI 기업들의 신기술 및 보안 관련 동향이 이어졌습니다.",
   "ai_terms": [
-    {
-      "term": "Context Window",
-      "full_name": "Context Window",
-      "korean": "컨텍스트 윈도우",
-      "explanation": "AI 모델이 한 번에 기억하고 처리할 수 있는 최대 텍스트(토큰)의 양을 의미합니다. 이 창이 클수록 긴 책 한 권 분량의 자료를 한 번에 읽고 이해할 수 있습니다.",
-      "example": "사용자가 ChatGPT에 긴 논문을 통째로 업로드하여 요약할 때, 논문의 크기가 AI의 컨텍스트 윈도우 크기 이내여야 원활한 분석이 가능합니다."
-    },
-    {
-      "term": "Tokenizer",
-      "full_name": "Tokenizer",
-      "korean": "토크나이저",
-      "explanation": "사람이 사용하는 문장을 AI가 이해할 수 있는 작은 조각(토큰) 단위로 쪼개고 숫자로 변환해 주는 전처리 도구입니다. 단어나 음절, 혹은 글자 단위로 텍스트를 나누는 역할을 합니다.",
-      "example": "ChatGPT에 '안녕하세요'라는 한국어를 입력하면, 토크나이저가 이를 AI가 인식하기 좋은 몇 개의 조각으로 나누어 처리합니다."
-    },
     {
       "term": "Zero-shot Learning",
       "full_name": "Zero-shot Learning",
       "korean": "제로샷 학습",
-      "explanation": "인공지능 모델이 특정 작업에 대한 사전 예시나 학습 데이터를 전혀 받지 않고도, 기존의 일반적인 지식을 바탕으로 곧바로 문제를 해결하는 능력입니다.",
-      "example": "사진 한 장 본 적 없는 AI에게 처음 보는 동물의 사진을 보여주며 '이 동물의 특징을 설명해줘'라고 했을 때 정답을 맞히는 경우가 이에 해당합니다."
+      "explanation": "인공지능 모델이 사전에 특정 작업에 대한 별도의 학습(훈련 데이터)을 전혀 거치지 않고도, 프롬프트의 지시사항만으로 새로운 문제를 정확히 해결하는 능력입니다.",
+      "example": "고양이와 강아지 사진을 구분하는 훈련을 전혀 받지 않은 AI에게 사진을 보여주며 '이 동물은 무엇인지 설명해줘'라고 물었을 때 스스로 알아맞히는 것과 같습니다."
+    },
+    {
+      "term": "Transformer",
+      "full_name": "Transformer",
+      "korean": "트랜스포머",
+      "explanation": "현재 사용되는 거의 모든 최신 대규모 언어 모델(LLM)과 생성형 AI의 뼈대가 되는 핵심 신경망 아키텍처입니다. 문장 전체의 단어들 간 관계를 동시에 파악할 수 있는 '어텐션(Attention)' 메커니즘을 핵심으로 합니다.",
+      "example": "긴 소설책을 읽을 때 문장 맨 앞의 단어가 맨 뒤의 결말과 어떻게 연결되는지 한눈에 맥락을 파악할 수 있게 해주는 AI의 두뇌 구조입니다."
+    },
+    {
+      "term": "Quantization",
+      "full_name": "Quantization",
+      "korean": "양자화",
+      "explanation": "인공지능 모델의 가중치 데이터를 더 작은 표현 방식으로 변환하여, 모델의 전체 용량을 줄이고 실행 속도를 높이는 최적화 기술입니다.",
+      "example": "고화질의 무거운 동영상 파일을 용량이 작은 압축 파일로 변환하여 스마트폰에서도 끊기지 않고 원활하게 재생되도록 만드는 것과 비슷합니다."
     }
   ],
   "exchange_rate": {
@@ -67,54 +67,54 @@
   ],
   "issues": [
     {
-      "category": "Startup/Investment",
-      "title": "AI 스타트업 코그니션, 30억 달러 규모 투자 유치로 기업가치 780억 달러 기록",
-      "summary": "AI 스타트업 코그니션이 30억 달러의 자금을 조달하며 780억 달러의 기업가치를 평가받았다.",
-      "detail": "로이터 통신에 따르면 코그니션은 최근 진행된 30억 달러 규모의 펀딩 라운드를 통해 기업가치가 780억 달러로 급등했다. 이번 투자는 AI 분야에 대한 시장의 높은 관심과 자금 유입이 여전히 강력함을 보여준다.",
-      "why_it_matters": "주요 AI 스타트업의 자금 조달 규모와 기업가치 상승은 AI 생태계의 성장 속도와 투자 열기를 가늠하는 중요한 지표다.",
-      "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "category": "Industry",
+      "title": "OpenAI 매출 성장 둔화 보도 여파로 글로벌 AI 관련 주가 일제히 하락",
+      "summary": "WSJ 등의 보도로 OpenAI가 4분기 내부 매출 목표를 달성하지 못했다는 소식이 전해지면서 글로벌 기술주와 AI 관련주 전반에 매도세가 확산되었습니다.",
+      "detail": "월스트리트저널(WSJ) 등 주요 외신은 OpenAI가 연말 매출 증가 목표를 채우지 못하고 있다고 보도했습니다. 이 소식이 전해지자 나스닥 선물 지수 및 관련 클라우드·소프트웨어 기업들의 주가가 급락하는 등 시장 전반에 AI 투자 과열 우려와 실적 우려가 동시에 반영되었습니다.",
+      "why_it_matters": "AI 산업 성장을 이끌어온 선두 주자의 매출 정체 가능성은 전체 인공지능 관련 생태계와 주식 시장에 즉각적인 충격을 주는 중요한 지표입니다.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "category": "Hardware & Policy",
+      "title": "미 상원 위원회 청문회에서 엔비디아 칩의 대중국 밀반출 의혹 제기",
+      "summary": "엔비디아의 젠슨 황 CEO가 상원 위원회 청문회에 출석해 AI 칩이 대중국 수출 통제를 우회하여 유입되었다는 의혹과 관련해 질의를 받았습니다.",
+      "detail": "미국 상원 위원회 청문회에서 엔비디아의 고성능 AI 칩이 대중국 수출 통제를 피해 우회적으로 유입되었다는 정황과 보안 우려가 집중적으로 다뤄졌습니다. 젠슨 황 CEO는 관련 의혹과 밀반출 경로에 대한 질문을 받으며 규제 준수와 안보 이슈의 중심에 섰습니다.",
+      "why_it_matters": "미·중 간 AI 반도체 패권 경쟁과 수출 통제 정책의 실효성을 점검하는 중대한 외교·규제적 사건입니다.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "category": "Research & Security",
+      "title": "앤트로픽의 AI 버그 테스트를 통해 주요 운영체제의 미공개 취약점 발견",
+      "summary": "앤트로픽이 진행한 AI 기반 버그 테스트 과정에서 macOS, Linux, Rust 등 주요 소프트웨어에서 이전에 알려지지 않았던 보안 결함들이 발견되었습니다.",
+      "detail": "앤트로픽의 인공지능 모델을 활용한 보안 테스트 결과, 널리 쓰이는 운영체제 및 프로그래밍 언어 생태계 내에 잠재되어 있던 숨은 취약점들이 다수 드러났습니다. 이는 AI가 단순 코딩을 넘어 복잡한 시스템의 보안 결함을 찾아내는 데 실질적인 기여를 할 수 있음을 보여줍니다.",
+      "why_it_matters": "AI가 시스템 보안 강화와 취약점 분석 도구로서 강력한 잠재력과 실효성을 입증한 사례로 주목받고 있습니다.",
+      "source_name": "Help Net Security",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlRfb2NmQVRfZVc2VEM5VGhoalBGd3ljaTdnVzBMb0pqY0JVdWhab01wV3VCbFUxa0xZUDl6RjctQmhENFZfWjU2eHJlcGlXak5kZUQ2TTFHUlF2T0UtUWZ2VU8zZXpWZ1lIZVZDSVBudjhkSkJpQzJwdnN6UkNYOHJfcTdDejNYSlE?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "category": "Regulation & Legal",
+      "title": "미국 학부모들, 학교 내 구글 제미나이(Gemini) AI 도입 철회를 요구하며 소송 제기",
+      "summary": "미국의 일부 학부모들이 아동에게 해를 끼칠 수 있다는 이유로 학교 시스템에서 구글의 제미나이 AI를 제거해 달라고 요구하는 소송을 제기했습니다.",
+      "detail": "교육 현장에 AI 도입이 급증하는 가운데, 학부모 단체들은 학생들의 안전과 정서적 영향 등을 우려하며 구글을 상대로 학교 내 제미나이 AI 사용 중단을 요구하는 법적 소송을 제기했습니다. 교육 부문에서의 AI 활용 범주와 아동 보호 책임을 둘러싼 논란이 법정으로 이어졌습니다.",
+      "why_it_matters": "학교와 교육 기관 내 AI 도입 속도가 빨라지는 시점에서 아동 보호 및 책임 소재에 대한 사회적·법적 기준을 세우는 중요한 계기가 됩니다.",
+      "source_name": "Law Commentary",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUV4NWFoanFkajJzWWstalpmRWx2QlFRdVBIVnZGQ0dFb1l1emlvMTFiOGg3ZGNVTkExRVZ2NmNoRkZ0eXA0dDA3YnNYc2pjd0pnUmU3cnBxaDM2ODZieWw5UExFMzA5dm1pd3R4TWtGczJTV2tKcFdObVJrcVB4VjhseGRBMFRzYWRvaHJWb3dhUQ?oc=5",
       "published_date": "2026-12-03"
     },
     {
-      "category": "Policy/Security",
-      "title": "미국 사이버 보안 당국과 빅테크 기업들, AI 고도화 대응한 디지털 보안 시스템 업그레이드 촉구",
-      "summary": "미국 보안 당국과 주요 빅테크 기업들이 AI 능력 가속화에 맞춰 기초 보안 시스템을 조속히 업그레이드할 것을 촉구했다.",
-      "detail": "오픈에이아이, 앤스로픽, 구글 등 주요 기술 기업들과 미국 사이버 보안 당국은 AI 기술이 빠르게 발전함에 따라 발생할 수 있는 보안 위협에 대응하기 위해 조직들이 기반 보안 시스템을 신속히 강화해야 한다고 밝혔다.",
-      "why_it_matters": "AI 역량이 고도화됨에 따라 증가하는 보안 리스크와 위협에 선제적으로 대응하기 위한 업계 전반의 공동 보조라는 점에서 의미가 크다.",
-      "source_name": "Facebook",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHdHdnh6SG5hTG50T1h3ZlhSeW82WmN4NHEwOGdRQk1ybWF1bWhUQnlNS0JBY19aWDVWWVVWenAwT0w3WHNjOGN1Mm5XZjVwQXcwZEd4ZFdydkM0QXB2RjNobXBMZ09nYzROal9CTEw4ejZBMkYtWGlURVI2NWhWYW9BYTlBaU9ZUzNxSEFxR0xucHdic2pfWjgwQXVFY1NhZnFvMVA4bEpyQ0NycUJ5dGQ5bllUeGJ5X2lJWDA5bWZrMlVaYk1RLUVXUnlwZ1Zpc1Z3?oc=5",
-      "published_date": "2026-12-03"
-    },
-    {
-      "category": "Google",
-      "title": "구글, 훨씬 더 빠르고 스마트해진 'Gemini 4 Live' 및 'Live Translate' 모델 발표",
-      "summary": "구글이 향상된 속도와 스마트한 기능을 갖춘 Gemini 4 Live 및 Live Translate 모델을 출시했다.",
-      "detail": "구글은 더 빨라진 음성 처리와 광범위한 앱 연동을 지원하는 Gemini 4 Live와 실시간 음성 번역 성능이 대폭 향상된 Gemini 4 Live Translate를 선보였다. 이를 통해 사용자 인터랙션의 속도와 정확도가 크게 개선되었다.",
-      "why_it_matters": "실시간 음성 및 번역 기능의 고도화는 온디바이스 및 클라우드 AI 서비스의 사용자 경험을 한 단계 끌어올리는 중요한 업데이트다.",
-      "source_name": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmxWdVhCNmhHYzc3eFQ0blE0Y1lLc2NyLVVRRTdkYlotU0dOcU5SVHZ1c2REcmdrZjBNSzE1QW83LXFZZHdHZjA5N0lIRzVqRHRubzBFSzJkdFNKbm5heWszTF9ES1lwcU53NWJ1aHMwUkc5dndVSVd4aFVwUWlkR3M1cEUxZWFCSVUyUEdxdHpNaXlwbURsdjE2VmFnLXRjbEhLS3BhZE9YMlN3UzI3MjA3T3NnbWU2dklBQ0Nn?oc=5",
-      "published_date": "2026-12-03"
-    },
-    {
-      "category": "AWS/Anthropic",
-      "title": "AWS와 앤스로픽, 온프레미스 환경 지원하는 'AWS AI Factories' 통해 클로드 모델 제공",
-      "summary": "AWS와 앤스로픽이 기업 고객의 자체 데이터센터 환경에서 클로드 모델을 구동할 수 있도록 협력한다.",
-      "detail": "AWS AI Factories를 통해 기업들은 클라우드뿐만 아니라 온프레미스(자체 데이터센터) 환경에서도 앤스로픽의 클로드(Claude) 모델을 활용할 수 있게 되었다. 보안과 프라이버시가 중요한 기업 고객들의 접근성이 대폭 향상될 전망이다.",
-      "why_it_matters": "보안 규제가 엄격한 기업들이 자체 인프라에서 최신 AI 모델을 안전하게 운영할 수 있는 실효성 있는 대안을 제시한다.",
-      "source_name": "ExecutiveBiz",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmJhVXRfTkE0QXY2WHhwM0ZndTVrajdFeUlLbFpnU2pybHdQeTFoNDc5Y0NxajVnSWhCeHFfTlNqbzFVVk5fNGtJU1dDaTBJeHg4bEw0enB4NG1pX21VMWhwSHh6OTFsYTNyMVQzRjVIaWlkOGhQZVJxNnVJeHQwalZCdzFSRm84WS1GT2xhckFJRWJo?oc=5",
-      "published_date": "2026-12-03"
-    },
-    {
-      "category": "NVIDIA",
-      "title": "엔비디아 젠슨 황 CEO, 중국 칩 밀반출 관련 기존 입장 선회",
-      "summary": "엔비디아의 젠슨 황 CEO가 중국으로의 칩 밀반출 문제와 관련해 기존의 입장과 다른 견해를 밝혔다.",
-      "detail": "포브스 등 외신에 따르면 엔비디아의 젠슨 황 CEO는 중국의 칩 밀반출 및 관련 규제 문제에 대해 기존에 취해왔던 오랜 입장과 배치되는 변화된 발언을 내놓았다. 이는 미·중 간 AI 칩 수출 통제 및 유통 상황의 복잡성을 보여준다.",
-      "why_it_matters": "글로벌 AI 반도체 패권 경쟁과 엄격한 수출 통제 규제 속에서 엔비디아 수장의 발언은 시장과 정책 당국에 큰 파장을 미친다.",
-      "source_name": "Forbes",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU0gyb0dDVDZyUTV5bGFXOC1udVVYWnZzSDJWNXRDeDJvM01uZ19TbEZRdW5GanhfWGxjdG5OcnJKVzEyTUJlVjRnQjN6MmNkdWtadERtMlZLYVd1YVhVOGFWYVVXckt4dzVTUmFsQnJOdWkwaDVfUFNFYW1qSTB2OE5UdU5EaDI3bm9XTUQ4WHBNT21sd25paER4ZmJLb3laZWZMVHBVLUw0MmxWY3ZUTnI0WGFJbUllb1VWckJzcjhkYVEtOGlvaVdHRDJlN3JUeFJ3?oc=5",
-      "published_date": "2026-12-03"
+      "category": "Developer Tools",
+      "title": "앤트로픽, 코딩 없이 데스크톱 앱 대량 생산이 가능한 '원클릭 설치' 기능 출시",
+      "summary": "앤트로픽이 사용자가 코드를 직접 작성하지 않고도 데스크톱 애플리케이션을 손쉽게 대량 제작할 수 있는 '원클릭 설치' 기능을 선보였습니다.",
+      "detail": "이번에 발표된 기능은 프로그래밍 지식이 없는 일반 사용자나 기획자도 간편한 조작만으로 데스크톱 앱을 만들 수 있도록 지원합니다. AI 에이전트와 자동화 도구가 개발 진입 장벽을 낮추며 소프트웨어 생산 방식을 혁신하고 있음을 보여줍니다.",
+      "why_it_matters": "소프트웨어 개발의 민주화를 가속화하고, 비전문가도 AI를 통해 애플리케이션을 직접 구축할 수 있는 환경을 넓히고 있습니다.",
+      "source_name": "BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
+      "published_date": "2026-12-04"
     }
   ]
 }
