@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "19:59 KST",
+  "date": "2026-12-05",
+  "updated_at": "12:33 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "OpenAI의 4분기 매출 부진 소식과 이에 따른 글로벌 기술주 하락세가 주목받았으며, 앤트로픽과 구글 등 주요 AI 기업들의 신기술 및 보안 관련 동향이 이어졌습니다.",
+  "daily_summary": "주요 AI 기업들의 규제 및 보안 이슈와 함께, 대형 언어 모델의 활용 범위가 의료, 기업 업무, 그리고 에이전트 기능까지 다방면으로 확장되고 있습니다.",
   "ai_terms": [
     {
-      "term": "Zero-shot Learning",
-      "full_name": "Zero-shot Learning",
-      "korean": "제로샷 학습",
-      "explanation": "인공지능 모델이 사전에 특정 작업에 대한 별도의 학습(훈련 데이터)을 전혀 거치지 않고도, 프롬프트의 지시사항만으로 새로운 문제를 정확히 해결하는 능력입니다.",
-      "example": "고양이와 강아지 사진을 구분하는 훈련을 전혀 받지 않은 AI에게 사진을 보여주며 '이 동물은 무엇인지 설명해줘'라고 물었을 때 스스로 알아맞히는 것과 같습니다."
+      "term": "Context Window",
+      "full_name": "Context Window",
+      "korean": "문맥 창",
+      "explanation": "AI가 한 번에 기억하고 처리할 수 있는 대화나 텍스트의 최대 용량(길이)을 의미합니다. 이 창이 클수록 AI는 매우 긴 책이나 수많은 문서를 한꺼번에 읽고 그 내용을 완벽하게 이해할 수 있습니다.",
+      "example": "긴 보고서 파일을 ChatGPT에 통째로 업로드할 수 있는 것은 AI의 문맥 창이 그만큼 넓어졌기 때문입니다."
     },
     {
-      "term": "Transformer",
-      "full_name": "Transformer",
-      "korean": "트랜스포머",
-      "explanation": "현재 사용되는 거의 모든 최신 대규모 언어 모델(LLM)과 생성형 AI의 뼈대가 되는 핵심 신경망 아키텍처입니다. 문장 전체의 단어들 간 관계를 동시에 파악할 수 있는 '어텐션(Attention)' 메커니즘을 핵심으로 합니다.",
-      "example": "긴 소설책을 읽을 때 문장 맨 앞의 단어가 맨 뒤의 결말과 어떻게 연결되는지 한눈에 맥락을 파악할 수 있게 해주는 AI의 두뇌 구조입니다."
+      "term": "Fine-tuning",
+      "full_name": "Fine-tuning",
+      "korean": "미세 조정",
+      "explanation": "이미 기본적으로 학습이 끝난 인공지능 모델에 특정 분야의 전문 데이터를 추가로 학습시켜, 특정한 목적이나 업무에 더 알맞도록 성능을 다듬는 과정입니다.",
+      "example": "일반적인 챗봇에 의학 전문 지식을 미세 조정한 뒤 의사처럼 진료 상담을 돕는 의료용 AI로 탈바꿈시킵니다."
     },
     {
-      "term": "Quantization",
-      "full_name": "Quantization",
-      "korean": "양자화",
-      "explanation": "인공지능 모델의 가중치 데이터를 더 작은 표현 방식으로 변환하여, 모델의 전체 용량을 줄이고 실행 속도를 높이는 최적화 기술입니다.",
-      "example": "고화질의 무거운 동영상 파일을 용량이 작은 압축 파일로 변환하여 스마트폰에서도 끊기지 않고 원활하게 재생되도록 만드는 것과 비슷합니다."
+      "term": "RAG",
+      "full_name": "Retrieval-Augmented Generation",
+      "korean": "검색 증강 생성",
+      "explanation": "AI가 답변을 할 때 내부 기억에만 의존하지 않고, 외부 문서나 데이터베이스에서 가장 정확한 정보를 먼저 '검색'한 뒤 이를 바탕으로 신뢰할 수 있는 답변을 '생성'하는 기술입니다.",
+      "example": "스마트폰 비서에게 사내 규정을 물어봤을 때, AI가 회사 내부 매뉴얼 문서를 먼저 찾아보고 그에 맞는 정확한 사내 규정을 알려줍니다."
     }
   ],
   "exchange_rate": {
-    "usd_krw": 1321.5,
-    "date": "2026-12-03",
+    "usd_krw": 1319.85,
+    "date": "2026-12-04",
     "source": "Frankfurter"
   },
   "exchange_rate_history": [
-    {
-      "date": "2026-11-25",
-      "rate": 1345.4
-    },
     {
       "date": "2026-11-26",
       "rate": 1344.65
@@ -63,57 +59,61 @@
     {
       "date": "2026-12-03",
       "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
     }
   ],
   "issues": [
     {
-      "category": "Industry",
-      "title": "OpenAI 매출 성장 둔화 보도 여파로 글로벌 AI 관련 주가 일제히 하락",
-      "summary": "WSJ 등의 보도로 OpenAI가 4분기 내부 매출 목표를 달성하지 못했다는 소식이 전해지면서 글로벌 기술주와 AI 관련주 전반에 매도세가 확산되었습니다.",
-      "detail": "월스트리트저널(WSJ) 등 주요 외신은 OpenAI가 연말 매출 증가 목표를 채우지 못하고 있다고 보도했습니다. 이 소식이 전해지자 나스닥 선물 지수 및 관련 클라우드·소프트웨어 기업들의 주가가 급락하는 등 시장 전반에 AI 투자 과열 우려와 실적 우려가 동시에 반영되었습니다.",
-      "why_it_matters": "AI 산업 성장을 이끌어온 선두 주자의 매출 정체 가능성은 전체 인공지능 관련 생태계와 주식 시장에 즉각적인 충격을 주는 중요한 지표입니다.",
+      "category": "정책/규제",
+      "title": "유럽연합(EU), AI 에이전트 이탈 우려로 오픈AI와 앤트로픽 대상 공식 조사 착수",
+      "summary": "EU가 오픈AI와 앤트로픽을 상대로 AI 에이전트의 통제 이탈 가능성에 대한 공식 조사에 착수했습니다.",
+      "detail": "최근 자율적으로 작업을 수행하는 AI 에이전트가 급부상하면서, 이에 따른 잠재적 위험과 보안 취약점에 대한 우려가 커지고 있습니다. 이에 따라 유럽연합(EU) 규제 당국은 주요 AI 기업인 오픈AI와 앤트로픽을 대상으로 공식 조사를 진행하며 강력한 통제 방안 마련을 촉구하고 있습니다.",
+      "why_it_matters": "AI가 단순 대화를 넘어 스스로 판단하고 실행하는 에이전트 형태로 진화함에 따라, 이에 대한 안전장치와 규제의 필요성이 전 세계적으로 대두되고 있음을 보여줍니다.",
       "source_name": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
       "published_date": "2026-12-04"
     },
     {
-      "category": "Hardware & Policy",
-      "title": "미 상원 위원회 청문회에서 엔비디아 칩의 대중국 밀반출 의혹 제기",
-      "summary": "엔비디아의 젠슨 황 CEO가 상원 위원회 청문회에 출석해 AI 칩이 대중국 수출 통제를 우회하여 유입되었다는 의혹과 관련해 질의를 받았습니다.",
-      "detail": "미국 상원 위원회 청문회에서 엔비디아의 고성능 AI 칩이 대중국 수출 통제를 피해 우회적으로 유입되었다는 정황과 보안 우려가 집중적으로 다뤄졌습니다. 젠슨 황 CEO는 관련 의혹과 밀반출 경로에 대한 질문을 받으며 규제 준수와 안보 이슈의 중심에 섰습니다.",
-      "why_it_matters": "미·중 간 AI 반도체 패권 경쟁과 수출 통제 정책의 실효성을 점검하는 중대한 외교·규제적 사건입니다.",
-      "source_name": "BBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5",
+      "category": "개발자 도구",
+      "title": "앤트로픽, 클로드(Claude)에 마이크로소프트 엑셀 및 파워포인트 워크플로우 연동 기능 추가",
+      "summary": "앤트로픽이 클로드에 엑셀과 파워포인트 등 오피스 문서 작업과의 연동 기능을 도입했습니다.",
+      "detail": "이번 업데이트를 통해 기업 사용자는 클로드를 활용해 엑셀 데이터 분석이나 파워포인트 슬라이드 작성 등의 오피스 업무를 더욱 원활하게 수행할 수 있게 되었습니다. 앤트로픽은 비즈니스 환경에서 생산성을 높이기 위한 다양한 기업용 기능을 지속해서 확장하고 있습니다.",
+      "why_it_matters": "생성형 AI가 직장인들의 실무에서 가장 많이 쓰이는 오피스 프로그램과 직접 결합하여 실질적인 업무 생산성 향상을 이끌어내는 중요한 사례입니다.",
+      "source_name": "TechRepublic",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0d2WXRoUmhLcTRFSjMyYk5uVWo1WTI2elBKbjVQVlhZenBJZTI1ZEQ0OXNjWlVTYzF0cElYaGtVNEIzRjlsem52Q0JpeW16ZUdONWt4WktLeWdIZlVSQ1dNNDh2UThrdTBZY2w0cG8yaUdvVjZ3YkNnX3hRSzlHOG9lMk5yaTZ4MW5HRXRUT1U5Zkt0a2xDTjFOV2N2ZERYbmtBd2dESQ?oc=5",
       "published_date": "2026-12-04"
     },
     {
-      "category": "Research & Security",
-      "title": "앤트로픽의 AI 버그 테스트를 통해 주요 운영체제의 미공개 취약점 발견",
-      "summary": "앤트로픽이 진행한 AI 기반 버그 테스트 과정에서 macOS, Linux, Rust 등 주요 소프트웨어에서 이전에 알려지지 않았던 보안 결함들이 발견되었습니다.",
-      "detail": "앤트로픽의 인공지능 모델을 활용한 보안 테스트 결과, 널리 쓰이는 운영체제 및 프로그래밍 언어 생태계 내에 잠재되어 있던 숨은 취약점들이 다수 드러났습니다. 이는 AI가 단순 코딩을 넘어 복잡한 시스템의 보안 결함을 찾아내는 데 실질적인 기여를 할 수 있음을 보여줍니다.",
-      "why_it_matters": "AI가 시스템 보안 강화와 취약점 분석 도구로서 강력한 잠재력과 실효성을 입증한 사례로 주목받고 있습니다.",
-      "source_name": "Help Net Security",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlRfb2NmQVRfZVc2VEM5VGhoalBGd3ljaTdnVzBMb0pqY0JVdWhab01wV3VCbFUxa0xZUDl6RjctQmhENFZfWjU2eHJlcGlXak5kZUQ2TTFHUlF2T0UtUWZ2VU8zZXpWZ1lIZVZDSVBudjhkSkJpQzJwdnN6UkNYOHJfcTdDejNYSlE?oc=5",
+      "category": "보안",
+      "title": "중국 연계 해커 조직, AI를 활용해 미국 정부기관 해킹에 악용",
+      "summary": "중국과 연계된 해킹 조직이 AI 기술을 활용하여 미국 연방 기관들을 해킹한 것으로 드러났습니다.",
+      "detail": "뉴욕타임스(NYT) 등의 보도에 따르면, 중국과 연계된 해커들이 사이버 공격 과정에서 AI를 도구로 활용해 미국 정부 기관들의 시스템을 침해했습니다. 사이버 안보 전문가들은 AI 기술이 공격자들에 의해 악용될 위험성에 대해 강력히 경고하고 있습니다.",
+      "why_it_matters": "AI 기술의 발전이 방어뿐만 아니라 공격 측면에서도 고도화된 위협으로 작용할 수 있음을 보여주며, 국가 차원의 엄격한 사이버 보안 대책이 시급함을 시사합니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "published_date": "2026-12-05"
+    },
+    {
+      "category": "연구/헬스케어",
+      "title": "세계경제포럼(WEF), 엘살바도르의 의료 AI 도구 'DoctorSV' 도입 사례 조명",
+      "summary": "세계경제포럼이 엘살바도르의 의료 AI 도구인 DoctorSV의 성공적인 도입 교훈을 발표했습니다.",
+      "detail": "세계경제포럼(WEF)은 공공 보건 분야에서 AI가 어떻게 실질적인 도움을 줄 수 있는지 분석하며 엘살바도르의 'DoctorSV' 도구를 모범 사례로 소개했습니다. 의료 자원이 부족한 환경에서 AI를 통한 초기 진단 및 정보 제공이 의료 접근성을 크게 높일 수 있음을 시사합니다.",
+      "why_it_matters": "AI가 실험실 연구 단계를 넘어 개발도상국의 공공 의료 환경에서도 실질적인 문제 해결 도구로 안착하고 있음을 보여줍니다.",
+      "source_name": "World Economic Forum",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZrVS1PQmN3d3kzdUdkaF8zVkNZZ242VlNhY3hkQUJfV0dQQWtxRmpKOGU5VXU4SDEyMUxfd21TUy15V2doSldIS1JGN0ZNYTh0NllSbi01VnRLQUpMeVpTTDc0QndUZ2JtSzJTcVRfQUQ2WU9TSS1Zc3VsNmhyTVJSQ1VCOXkyUVBNcUVWSnRCZUJLcmhrWkl5Q0dHU1dITmxiT1c4aGVyQ0dGRDBJ?oc=5",
       "published_date": "2026-12-04"
     },
     {
-      "category": "Regulation & Legal",
-      "title": "미국 학부모들, 학교 내 구글 제미나이(Gemini) AI 도입 철회를 요구하며 소송 제기",
-      "summary": "미국의 일부 학부모들이 아동에게 해를 끼칠 수 있다는 이유로 학교 시스템에서 구글의 제미나이 AI를 제거해 달라고 요구하는 소송을 제기했습니다.",
-      "detail": "교육 현장에 AI 도입이 급증하는 가운데, 학부모 단체들은 학생들의 안전과 정서적 영향 등을 우려하며 구글을 상대로 학교 내 제미나이 AI 사용 중단을 요구하는 법적 소송을 제기했습니다. 교육 부문에서의 AI 활용 범주와 아동 보호 책임을 둘러싼 논란이 법정으로 이어졌습니다.",
-      "why_it_matters": "학교와 교육 기관 내 AI 도입 속도가 빨라지는 시점에서 아동 보호 및 책임 소재에 대한 사회적·법적 기준을 세우는 중요한 계기가 됩니다.",
-      "source_name": "Law Commentary",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUV4NWFoanFkajJzWWstalpmRWx2QlFRdVBIVnZGQ0dFb1l1emlvMTFiOGg3ZGNVTkExRVZ2NmNoRkZ0eXA0dDA3YnNYc2pjd0pnUmU3cnBxaDM2ODZieWw5UExFMzA5dm1pd3R4TWtGczJTV2tKcFdObVJrcVB4VjhseGRBMFRzYWRvaHJWb3dhUQ?oc=5",
-      "published_date": "2026-12-03"
-    },
-    {
-      "category": "Developer Tools",
-      "title": "앤트로픽, 코딩 없이 데스크톱 앱 대량 생산이 가능한 '원클릭 설치' 기능 출시",
-      "summary": "앤트로픽이 사용자가 코드를 직접 작성하지 않고도 데스크톱 애플리케이션을 손쉽게 대량 제작할 수 있는 '원클릭 설치' 기능을 선보였습니다.",
-      "detail": "이번에 발표된 기능은 프로그래밍 지식이 없는 일반 사용자나 기획자도 간편한 조작만으로 데스크톱 앱을 만들 수 있도록 지원합니다. AI 에이전트와 자동화 도구가 개발 진입 장벽을 낮추며 소프트웨어 생산 방식을 혁신하고 있음을 보여줍니다.",
-      "why_it_matters": "소프트웨어 개발의 민주화를 가속화하고, 비전문가도 AI를 통해 애플리케이션을 직접 구축할 수 있는 환경을 넓히고 있습니다.",
-      "source_name": "BigGo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdUpJb1NOVkdLemZoSXUwM2ZseVZmMTJ1M2N5ZVphODNEZkdsVkc4N0ozQ2hkck5IcHpmQmVod2EzdkpXVEo3eDNvUklJd1AwNTJ4Tks5VndGa3ZVbTFwWUZraUFsUFNGXzVfUmVsRkphMlVZSEE?oc=5",
+      "category": "인프라",
+      "title": "환경단체 어스 giustice, 'AI 데이터 센터는 신규 재생에너지 직접 조달해야 한다' 주장",
+      "summary": "환경단체 어스저스티스가 급증하는 AI 데이터 센터에 대해 신규 재생에너지 직접 조달을 촉구했습니다.",
+      "detail": "AI 모델 학습과 운영으로 인해 전력 소비량이 급증하는 가운데, 환경단체 어스저스티스는 데이터 센터들이 기존 전력망에 부담을 주는 대신 새롭고 깨끗한 재생에너지를 직접 확보해야 한다고 주장했습니다. 이는 빅테크 기업들의 막대한 에너지 수요와 친환경 목표 사이의 갈등을 보여줍니다.",
+      "why_it_matters": "AI 인프라 확대가 지구 환경과 전력 수급에 미치는 영향이 커지면서, 지속 가능한 데이터 센터 운영 방식이 핵심 화두로 떠오르고 있음을 나타냅니다.",
+      "source_name": "Earthjustice",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2NBeC1tcE40N1NibkE0eUhCSmtMUXFUb0ZrTWgzX21WQmdpWVpLRlBoVzVyRmx3ZlBYbVVhMUFzY0t5NjFhbGtlMjlCeVlqdldDZ1lyYkJ4OTR1ZkVQZFVfMjA1bjFUcm9YTGJVcm9yNFlfcURkbm50SUw2aFhrNnR6Zy13RkRDZXFPeXNOaUgxWG5QU2VINw?oc=5",
       "published_date": "2026-12-04"
     }
   ]

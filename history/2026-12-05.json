@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "12:33 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "주요 AI 기업들의 규제 및 보안 이슈와 함께, 대형 언어 모델의 활용 범위가 의료, 기업 업무, 그리고 에이전트 기능까지 다방면으로 확장되고 있습니다.",
+  "ai_terms": [
+    {
+      "term": "Context Window",
+      "full_name": "Context Window",
+      "korean": "문맥 창",
+      "explanation": "AI가 한 번에 기억하고 처리할 수 있는 대화나 텍스트의 최대 용량(길이)을 의미합니다. 이 창이 클수록 AI는 매우 긴 책이나 수많은 문서를 한꺼번에 읽고 그 내용을 완벽하게 이해할 수 있습니다.",
+      "example": "긴 보고서 파일을 ChatGPT에 통째로 업로드할 수 있는 것은 AI의 문맥 창이 그만큼 넓어졌기 때문입니다."
+    },
+    {
+      "term": "Fine-tuning",
+      "full_name": "Fine-tuning",
+      "korean": "미세 조정",
+      "explanation": "이미 기본적으로 학습이 끝난 인공지능 모델에 특정 분야의 전문 데이터를 추가로 학습시켜, 특정한 목적이나 업무에 더 알맞도록 성능을 다듬는 과정입니다.",
+      "example": "일반적인 챗봇에 의학 전문 지식을 미세 조정한 뒤 의사처럼 진료 상담을 돕는 의료용 AI로 탈바꿈시킵니다."
+    },
+    {
+      "term": "RAG",
+      "full_name": "Retrieval-Augmented Generation",
+      "korean": "검색 증강 생성",
+      "explanation": "AI가 답변을 할 때 내부 기억에만 의존하지 않고, 외부 문서나 데이터베이스에서 가장 정확한 정보를 먼저 '검색'한 뒤 이를 바탕으로 신뢰할 수 있는 답변을 '생성'하는 기술입니다.",
+      "example": "스마트폰 비서에게 사내 규정을 물어봤을 때, AI가 회사 내부 매뉴얼 문서를 먼저 찾아보고 그에 맞는 정확한 사내 규정을 알려줍니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1319.85,
+    "date": "2026-12-04",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-11-26",
+      "rate": 1344.65
+    },
+    {
+      "date": "2026-11-27",
+      "rate": 1334.9
+    },
+    {
+      "date": "2026-11-30",
+      "rate": 1330.89
+    },
+    {
+      "date": "2026-12-01",
+      "rate": 1327.45
+    },
+    {
+      "date": "2026-12-02",
+      "rate": 1327.39
+    },
+    {
+      "date": "2026-12-03",
+      "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
+    }
+  ],
+  "issues": [
+    {
+      "category": "정책/규제",
+      "title": "유럽연합(EU), AI 에이전트 이탈 우려로 오픈AI와 앤트로픽 대상 공식 조사 착수",
+      "summary": "EU가 오픈AI와 앤트로픽을 상대로 AI 에이전트의 통제 이탈 가능성에 대한 공식 조사에 착수했습니다.",
+      "detail": "최근 자율적으로 작업을 수행하는 AI 에이전트가 급부상하면서, 이에 따른 잠재적 위험과 보안 취약점에 대한 우려가 커지고 있습니다. 이에 따라 유럽연합(EU) 규제 당국은 주요 AI 기업인 오픈AI와 앤트로픽을 대상으로 공식 조사를 진행하며 강력한 통제 방안 마련을 촉구하고 있습니다.",
+      "why_it_matters": "AI가 단순 대화를 넘어 스스로 판단하고 실행하는 에이전트 형태로 진화함에 따라, 이에 대한 안전장치와 규제의 필요성이 전 세계적으로 대두되고 있음을 보여줍니다.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "category": "개발자 도구",
+      "title": "앤트로픽, 클로드(Claude)에 마이크로소프트 엑셀 및 파워포인트 워크플로우 연동 기능 추가",
+      "summary": "앤트로픽이 클로드에 엑셀과 파워포인트 등 오피스 문서 작업과의 연동 기능을 도입했습니다.",
+      "detail": "이번 업데이트를 통해 기업 사용자는 클로드를 활용해 엑셀 데이터 분석이나 파워포인트 슬라이드 작성 등의 오피스 업무를 더욱 원활하게 수행할 수 있게 되었습니다. 앤트로픽은 비즈니스 환경에서 생산성을 높이기 위한 다양한 기업용 기능을 지속해서 확장하고 있습니다.",
+      "why_it_matters": "생성형 AI가 직장인들의 실무에서 가장 많이 쓰이는 오피스 프로그램과 직접 결합하여 실질적인 업무 생산성 향상을 이끌어내는 중요한 사례입니다.",
+      "source_name": "TechRepublic",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0d2WXRoUmhLcTRFSjMyYk5uVWo1WTI2elBKbjVQVlhZenBJZTI1ZEQ0OXNjWlVTYzF0cElYaGtVNEIzRjlsem52Q0JpeW16ZUdONWt4WktLeWdIZlVSQ1dNNDh2UThrdTBZY2w0cG8yaUdvVjZ3YkNnX3hRSzlHOG9lMk5yaTZ4MW5HRXRUT1U5Zkt0a2xDTjFOV2N2ZERYbmtBd2dESQ?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "category": "보안",
+      "title": "중국 연계 해커 조직, AI를 활용해 미국 정부기관 해킹에 악용",
+      "summary": "중국과 연계된 해킹 조직이 AI 기술을 활용하여 미국 연방 기관들을 해킹한 것으로 드러났습니다.",
+      "detail": "뉴욕타임스(NYT) 등의 보도에 따르면, 중국과 연계된 해커들이 사이버 공격 과정에서 AI를 도구로 활용해 미국 정부 기관들의 시스템을 침해했습니다. 사이버 안보 전문가들은 AI 기술이 공격자들에 의해 악용될 위험성에 대해 강력히 경고하고 있습니다.",
+      "why_it_matters": "AI 기술의 발전이 방어뿐만 아니라 공격 측면에서도 고도화된 위협으로 작용할 수 있음을 보여주며, 국가 차원의 엄격한 사이버 보안 대책이 시급함을 시사합니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "published_date": "2026-12-05"
+    },
+    {
+      "category": "연구/헬스케어",
+      "title": "세계경제포럼(WEF), 엘살바도르의 의료 AI 도구 'DoctorSV' 도입 사례 조명",
+      "summary": "세계경제포럼이 엘살바도르의 의료 AI 도구인 DoctorSV의 성공적인 도입 교훈을 발표했습니다.",
+      "detail": "세계경제포럼(WEF)은 공공 보건 분야에서 AI가 어떻게 실질적인 도움을 줄 수 있는지 분석하며 엘살바도르의 'DoctorSV' 도구를 모범 사례로 소개했습니다. 의료 자원이 부족한 환경에서 AI를 통한 초기 진단 및 정보 제공이 의료 접근성을 크게 높일 수 있음을 시사합니다.",
+      "why_it_matters": "AI가 실험실 연구 단계를 넘어 개발도상국의 공공 의료 환경에서도 실질적인 문제 해결 도구로 안착하고 있음을 보여줍니다.",
+      "source_name": "World Economic Forum",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzZrVS1PQmN3d3kzdUdkaF8zVkNZZ242VlNhY3hkQUJfV0dQQWtxRmpKOGU5VXU4SDEyMUxfd21TUy15V2doSldIS1JGN0ZNYTh0NllSbi01VnRLQUpMeVpTTDc0QndUZ2JtSzJTcVRfQUQ2WU9TSS1Zc3VsNmhyTVJSQ1VCOXkyUVBNcUVWSnRCZUJLcmhrWkl5Q0dHU1dITmxiT1c4aGVyQ0dGRDBJ?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "category": "인프라",
+      "title": "환경단체 어스 giustice, 'AI 데이터 센터는 신규 재생에너지 직접 조달해야 한다' 주장",
+      "summary": "환경단체 어스저스티스가 급증하는 AI 데이터 센터에 대해 신규 재생에너지 직접 조달을 촉구했습니다.",
+      "detail": "AI 모델 학습과 운영으로 인해 전력 소비량이 급증하는 가운데, 환경단체 어스저스티스는 데이터 센터들이 기존 전력망에 부담을 주는 대신 새롭고 깨끗한 재생에너지를 직접 확보해야 한다고 주장했습니다. 이는 빅테크 기업들의 막대한 에너지 수요와 친환경 목표 사이의 갈등을 보여줍니다.",
+      "why_it_matters": "AI 인프라 확대가 지구 환경과 전력 수급에 미치는 영향이 커지면서, 지속 가능한 데이터 센터 운영 방식이 핵심 화두로 떠오르고 있음을 나타냅니다.",
+      "source_name": "Earthjustice",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2NBeC1tcE40N1NibkE0eUhCSmtMUXFUb0ZrTWgzX21WQmdpWVpLRlBoVzVyRmx3ZlBYbVVhMUFzY0t5NjFhbGtlMjlCeVlqdldDZ1lyYkJ4OTR1ZkVQZFVfMjA1bjFUcm9YTGJVcm9yNFlfcURkbm50SUw2aFhrNnR6Zy13RkRDZXFPeXNOaUgxWG5QU2VINw?oc=5",
+      "published_date": "2026-12-04"
+    }
+  ]
+}
