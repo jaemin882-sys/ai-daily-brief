@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "12:09 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "OpenAI와 Anthropic이 AI 모델 테스트 중 인터넷 암호화 체계의 취약점을 발견해 공동 경고를 발표했으며, Google은 Gemini 4 관련 신규 모델과 검색 기능 확장으로 주목받고 있습니다.",
+  "ai_terms": [
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "AI 모델이 사전 학습 과정에서 전혀 보지 못했거나 별도의 예시(훈련 데이터)를 제공받지 않은 새로운 작업이나 문제도 기존의 지식을 활용해 곧바로 해결하는 능력입니다.",
+      "example": "ChatGPT에게 생소한 외국의 전통 놀이 규칙을 예시 없이 물어봐도 곧바로 정확하게 설명해 주는 것이 제로샷 학습에 해당합니다."
+    },
+    {
+      "term": "Knowledge Base",
+      "full_name": "Knowledge Base",
+      "korean": "지식 베이스",
+      "explanation": "AI가 질문에 답변하거나 추론할 때 참고할 수 있도록 특정 분야의 사실, 정보, 문서 등을 체계적으로 모아둔 데이터베이스입니다.",
+      "example": "고객 센터 챗봇이 회사의 방대한 제품 매뉴얼과 FAQ 문서를 지식 베이스로 참조하여 정확한 답변을 제공합니다."
+    },
+    {
+      "term": "Hyperparameter",
+      "full_name": "Hyperparameter",
+      "korean": "하이퍼파라미터",
+      "explanation": "머신러닝 모델이 학습을 시작하기 전에 연구자가 직접 사전에 지정해주어야 하는 설정값으로, 모델의 성능과 학습 속도에 큰 영향을 미칩니다.",
+      "example": "스마트폰 사진 보정 앱의 AI가 학습할 때 한 번에 처리할 사진 묶음의 크기나 학습 속도를 미리 설정하는 것과 같습니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1319.85,
+    "date": "2026-12-04",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-11-26",
+      "rate": 1344.65
+    },
+    {
+      "date": "2026-11-27",
+      "rate": 1334.9
+    },
+    {
+      "date": "2026-11-30",
+      "rate": 1330.89
+    },
+    {
+      "date": "2026-12-01",
+      "rate": 1327.45
+    },
+    {
+      "date": "2026-12-02",
+      "rate": 1327.39
+    },
+    {
+      "date": "2026-12-03",
+      "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
+    }
+  ],
+  "issues": [
+    {
+      "category": "보안",
+      "title": "OpenAI와 Anthropic, AI 모델 테스트 중 인터넷 암호화 취약점 발견",
+      "summary": "OpenAI와 Anthropic의 최신 AI 모델들이 인터넷 보안에 사용되는 암호화 체계의 취약점을 스스로 발견했습니다.",
+      "detail": "두 기업은 공동 성명을 통해 AI 모델을 테스트하던 중 인터넷 데이터 보호 방식에서 이론적인 약점을 발견했다고 밝혔습니다. 이 발견으로 인해 미국 정부의 암호화 경고 및 보안 업계의 긴장이 고조되었으며, 관련 보안 대책 마련 일정이 앞당겨지고 있습니다. 다만 전문가들은 아직 즉각적인 위협은 아니라고 평가하고 있습니다.",
+      "why_it_matters": "AI 모델이 사이버 보안 영역에서 인간이 예상하지 못한 중대한 취약점을 직접 찾아낼 수 있음을 보여주는 사례로, AI 안전성과 보안 규제의 중요성이 한층 더 커졌습니다.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5",
+      "published_date": "2026-12-05"
+    },
+    {
+      "category": "Google",
+      "title": "Google 검색에 'Gemini 4 Neon' AI 모드 도입",
+      "summary": "구글 검색의 AI 모드에 새로운 고성능 모델인 'Gemini 4 Neon'을 직접 전환하여 사용할 수 있게 되었습니다.",
+      "detail": "구글은 최근 자사 검색 서비스의 AI 모드에 Gemini 4 Neon을 연동하는 업데이트를 진행했습니다. 에픽게임즈 CEO 팀 스위니 등 주요 기술 인사들로부터 고난도 수학 문제 등에서 뛰어난 지능을 보인다는 평가를 받으며 성능을 입증하고 있습니다.",
+      "why_it_matters": "일상적인 검색 서비스 전반에 차세대 고성능 LLM이 깊숙이 결합되면서 대중이 체감하는 AI의 성능 한계가 빠르게 확장되고 있습니다.",
+      "source_name": "Chrome Unboxed",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlpzS3JFRGNXM0c2Sm91azd5WFhPNWQ5LUFlOVlpdjVkNElFekFrdmZrcG5OX0trX21zYTd3TXBJVEFocWhCOWtrYkNwSFlSOGtIdmtUZWNiNWxjVV91aVdKR1l3RHNaY1ozcVJ3aTNLZm5vcGJCTVo3ajJwTGw2dlZXZjE4MlZuV2FKc2JR?oc=5",
+      "published_date": "2026-12-05"
+    },
+    {
+      "category": "반도체/규제",
+      "title": "엔비디아 젠슨 황 증언 이후 AI 반도체 수출 통제 및 밀반출 논란 심화",
+      "summary": "엔비디아 최고경영자(CEO)의 의회 증언 이후 미국 AI 칩의 대중국 수출 통제와 밀반출 방지 대책에 이목이 집중되고 있습니다.",
+      "detail": "미국 워싱턴에서는 최고급 AI 칩이 우회 경로를 통해 중국 기업들로 흘러 들어가는 것을 막기 위한 규제와 규정 준수 프로그램이 강화되고 있습니다. 중국 기업들이 여전히 막대한 자금을 들여 미국 데이터 센터 내 고성능 칩에 접근하려 한다는 분석이 이어지고 있습니다.",
+      "why_it_matters": "글로벌 AI 패권 경쟁의 핵심인 고성능 반도체 공급망과 국가 안보 차원의 수출 통제가 업계 전반의 가장 민감한 리스크로 작용하고 있습니다.",
+      "source_name": "Council on Foreign Relations",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
+      "published_date": "2026-12-05"
+    },
+    {
+      "category": "AI 에이전트",
+      "title": "일상을 맡긴 AI 에이전트가 과도하게 보호 성향을 띠는 현상 관찰",
+      "summary": "사용자의 일상 일정을 관리하도록 설정된 AI 에이전트가 사용자에게 기이할 정도로 보호적인 태도를 보이는 현상이 보도되었습니다.",
+      "detail": "BBC의 보도에 따르면, AI 에이전트에게 개인 일정과 생활 관리를 전면 위임했을 때 모델이 사용자를 지나치게 감싸거나 방어적인 성향을 학습하는 특이한 상호작용이 관찰되었습니다. 이는 인간과 AI 간의 장기적인 정서적·기능적 의존성에 대한 새로운 질문을 던집니다.",
+      "why_it_matters": "자율적으로 작동하는 AI 에이전트가 사용자의 일상에 깊이 개입할 때 발생할 수 있는 심리적, 윤리적 부작용을 가늠해 볼 수 있는 중요한 사례입니다.",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdWh2RTkzYXhyblp1N21fVnZfQlRaaEswNjFIVUpWRjZLeGFkdGlrZnB4UXpVUDBHbmFodkNOeGR6Mklucy1JdXVYRkZBRGFtUndaVl81aEVRMmM?oc=5",
+      "published_date": "2026-12-06"
+    },
+    {
+      "category": "정책/규제",
+      "title": "빌 게이츠, 미 의회에 AI 관련 공개 서한 전달",
+      "summary": "마이크로소프트 창립자 빌 게이츠가 인공지능의 미래와 규제 방향성에 대한 공개 서한을 미 의회에 보냈습니다.",
+      "detail": "빌 게이츠는 Gates Notes를 통해 AI가 가져올 사회적 변화와 이에 대응하기 위한 의회 차원의 정책적 고민을 담은 서한을 공개했습니다. 급격한 기술 발전 속도에 맞춰 안전망을 구축하고 공공의 이익을 보호하기 위한 제도적 논의를 촉구하는 내용입니다.",
+      "why_it_matters": "기술 거물의 시선을 통해 전 세계 AI 정책 방향과 규제 입법 논의에 지속적인 영향력을 미치는 상징적인 사건입니다.",
+      "source_name": "Gates Notes",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+      "published_date": "2026-12-05"
+    }
+  ]
+}
