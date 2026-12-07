@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "12:18 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "엔비디아 AI 칩의 대규모 불법 우회 수출 정황으로 대만 증시가 타격을 입은 가운데, AI 모델의 암호화 취약점 문제와 관련해 미국 정부의 규제 및 감독 움직임이 가시화되고 있습니다.",
+  "ai_terms": [
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "인공지능이 사전에 특정 작업에 대한 별도의 예시나 훈련을 전혀 받지 않았음에도, 기존의 방대한 사전 지식을 바탕으로 새로운 지시를 곧바로 이해하고 수행하는 능력입니다.",
+      "example": "챗GPT에게 한 번도 가르쳐 준 적 없는 생소한 외국의 전통 놀이 규칙을 물어보았을 때, 스스로 유추해서 설명해 주는 것이 제로샷 학습의 예입니다."
+    },
+    {
+      "term": "Knowledge Base",
+      "full_name": "Knowledge Base",
+      "korean": "지식 베이스",
+      "explanation": "컴퓨터가 활용할 수 있도록 방대한 양의 사실, 정보, 규칙 등을 체계적으로 정리해 모아 둔 구조화된 데이터베이스 저장소입니다.",
+      "example": "고객 센터 챗봇이 회사의 제품 매뉴얼과 자주 묻는 질문(FAQ) 데이터를 모아 둔 지식 베이스를 참고해 정확한 답변을 찾아냅니다."
+    },
+    {
+      "term": "Hyperparameter",
+      "full_name": "Hyperparameter",
+      "korean": "초매개변수",
+      "explanation": "인공지능 모델이 스스로 학습하기 전에 연구자가 직접 사전에 설정해 주어야 하는 값으로, 학습의 속도나 방향을 결정하는 중요한 설정값입니다.",
+      "example": "스마트폰 게임의 난이도나 세부 설정 값을 플레이어가 직접 조절하듯, AI 개발자가 학습 횟수를 몇 번으로 할지 미리 지정해 주는 것과 같습니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1319.85,
+    "date": "2026-12-04",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-11-26",
+      "rate": 1344.65
+    },
+    {
+      "date": "2026-11-27",
+      "rate": 1334.9
+    },
+    {
+      "date": "2026-11-30",
+      "rate": 1330.89
+    },
+    {
+      "date": "2026-12-01",
+      "rate": 1327.45
+    },
+    {
+      "date": "2026-12-02",
+      "rate": 1327.39
+    },
+    {
+      "date": "2026-12-03",
+      "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
+    }
+  ],
+  "issues": [
+    {
+      "category": "AI 반도체/하드웨어",
+      "title": "엔비디아 칩 밀반출 및 제재 조사 여파로 대만 증시 5% 급락",
+      "summary": "제재를 우회해 러시아 등으로 흘러간 엔비디아 AI 칩 규모가 수천만 달러에 달한다는 보도가 나오며 대만 증시가 크게 하락했습니다.",
+      "detail": "수백 개의 기업이 제재를 우회해 1억 달러가 넘는 엔비디아 GPU를 러시아 등으로 밀반출했으며, 실제 드론과 미사일 잔해에서 관련 칩이 발견되었습니다. 이와 관련된 미국 정부의 조사와 엔비디아의 출하량 검토가 이어지면서 대만 증시가 5% 급락하는 등 아시아 금융 시장에 충격이 발생했습니다.",
+      "why_it_matters": "글로벌 AI 인프라의 핵심인 반도체 공급망과 안보 규제가 실제로 어떻게 흔들리고 있는지 보여주는 중대한 사건입니다.",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+      "published_date": "2026-12-07"
+    },
+    {
+      "category": "정책/규제",
+      "title": "앤스로픽·오픈아이 등의 AI 암호화 연구 중단 속 미 NSA 규제 검토",
+      "summary": "AI 모델이 온라인 데이터 보호 체계의 취약점을 발견하면서, 미국 NSA가 AI 기반 암호화 연구에 대한 규제 방안을 검토하고 있습니다.",
+      "detail": "앤스로픽과 오픈AI 등의 최신 AI 모델이 온라인 데이터 보호 및 암호화 방식의 허점을 찾아내자 기업들은 관련 연구를 일시 중단하거나 대응 속도를 높이고 있습니다. 이에 따라 미국 국가안보국(NSA)은 AI를 활용한 암호화 연구에 대해 새로운 제한 조치를 검토 중이며, 올트먼 CEO 등 주요 인사들은 미국 정부가 이 분야를 직접 감독하게 될 것이라고 언급했습니다.",
+      "why_it_matters": "AI의 고도화가 사이버 보안과 국가 안보에 직접적인 위협이자 기회로 작용하며, 정부 주도의 강력한 통제 논의를 촉발하고 있습니다.",
+      "source_name": "The Block",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNE5WYW1fVEZjaHN4dGFSX3NiSUdsVWdJNGhhLVgxdUdVenMyRWZpT29yUXFEZHN6VXJVX2pjVlFkaHd4X2Q1RldOM2loQUlKWFQ3RGtaQnhhWGk0ODNoUDdPaktpeG92b3hlaFJPeXJkWjNkZlpkS3JudzFhOHdtcHZIV05wVHYyb3lNNzN2blNlbmMydGxaZXlqRFRTSmc0Y3VuelpmVmlBeFdoVW9YM09CVHhRRUtwSHlJWU8xc0RRSzh0aWRGYzQyMk1Xd3lVT2EzRHpsUnlpVGRYWXZNTl9lSVh5QnJUTmdWNGlHbVIzd1dxUnh5Wm8yUQ?oc=5",
+      "published_date": "2026-12-06"
+    },
+    {
+      "category": "Google",
+      "title": "구글, 신형 '제미나이 4' 모델 시리즈를 앞세워 AI 선두 경쟁 재참여",
+      "summary": "구글이 수학적 증명과 고도화된 성능을 갖춘 제미나이 4 시리즈(수소, 탄소, 네온)를 선보이며 빅테크 AI 경쟁에서 반격에 나섰습니다.",
+      "detail": "구글은 필즈상 수준의 정수론 문제를 해결하고 검증까지 마친 고성능 제미나이 4 모델을 공개했습니다. 세 가지 변형 모델(수소, 탄소, 네온)로 구성된 이번 라인업은 엔터프라이즈 및 생태계 전반으로 빠르게 확산되며 오픈AI, 앤스로픽과의 격차를 좁히고 있습니다.",
+      "why_it_matters": "생성형 AI 시장의 판도를 바꿀 수 있는 차세대 모델 성능 검증이 본격화되면서 구글의 시장 주도권 회복 여부가 주목받고 있습니다.",
+      "source_name": "The Information",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+      "published_date": "2026-12-06"
+    },
+    {
+      "category": "정책/규제",
+      "title": "미국 캘리포니아주, 강력한 AI 모델에 대한 최초의 표준 규정 도입 추진",
+      "summary": "미국 캘리포니아주가 성능이 강력한 대형 AI 모델에 대해 법적 안전 기준과 표준을 요구하는 최초의 주(State)가 될 전망입니다.",
+      "detail": "NPR 등 주요 외신에 따르면, 캘리포니아주는 일정 수준 이상의 위험성과 잠재력을 가진 강력한 AI 모델을 대상으로 안전성 표준 준수를 의무화하는 법안 및 규제 도입을 추진하고 있습니다. 이는 연방 차원의 입법이 지연되는 상황에서 주 단위의 선제적 규제 모델이 될 가능성이 높습니다.",
+      "why_it_matters": "AI 기술 발전 속도에 발맞춰 주정부 차원의 법적 구속력을 갖춘 안전망이 마련되는 중요한 분기점입니다.",
+      "source_name": "NPR",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjJ0R1k4V3JsZjdZSTV3Mng1bGU4VnBxbTc2NTMwZlZRRTNEN3prWXpfeHBJVUQyVGpFSE5vb2VZbmFZMm9pdTFfMGZtSFdHNDB1V3U4SVhteDNRcWRJM0RCQmtNWS1tYVpkZHlOOEMteW1TTWlJdEdpbWhwaDlUODNHYkNJNE9uUE04T2pzZThBNlh6elhoZE9YQ1JWLWlOMTNRcXRqYnllbnNlSXpBODdqZTE5bllXZmY3bkxGSVBOQQ?oc=5",
+      "published_date": "2026-12-07"
+    },
+    {
+      "category": "OpenAI",
+      "title": "오픈아이, 한국에 첫 챗GPT 에이전트 '닷츠' 팝오프 스토어 개설 예정",
+      "summary": "오픈아이가 AI 에이전트 서비스인 '닷츠(Dots)'를 선보이기 위해 한국에 첫 번째 팝업 스토어를 오픈할 예정입니다.",
+      "detail": "오픈아이는 차세대 AI 에이전트 형태의 서비스인 'Dots'를 대중에게 직접 알리고 체험할 수 있도록 한국 시장에 첫 팝업 스토어를 열기로 결정했습니다. 이는 단순 웹 기반 채팅을 넘어 일상생활 속으로 에이전트 AI 경험을 오프라인 공간까지 확장하려는 시도입니다.",
+      "why_it_matters": "오픈아이가 국내 사용자들을 대상으로 온오프라인을 결합한 밀착 마케팅과 에이전트 서비스 확장에 본격적으로 나섰음을 보여줍니다.",
+      "source_name": "Korea JoongAng Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPelhyNGp5VXROUXRKX3p6RFQ5Y3ZIeTBrT293c0FnandwREEtekhGV0ZMRzNFSEY5QWRfQktwSXBvZ1dyUF82TXh3dzRQaUJINUwwcHYxeXdyZ21HMXI5cVc1YXpZaS0td2d0aTJQYVA5RGxvQld5RHd5dS12VklraGNUNk9WZ3BwUkZTeUJiTUpMaWd2NzVWNlZWZGd5WUNjYnZaaDBleHNhdDBkcHRHdlZNOEc?oc=5",
+      "published_date": "2026-12-07"
+    }
+  ]
+}
