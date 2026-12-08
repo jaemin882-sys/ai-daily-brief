@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "12:18 KST",
+  "date": "2026-12-08",
+  "updated_at": "16:33 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "엔비디아 AI 칩의 대규모 불법 우회 수출 정황으로 대만 증시가 타격을 입은 가운데, AI 모델의 암호화 취약점 문제와 관련해 미국 정부의 규제 및 감독 움직임이 가시화되고 있습니다.",
+  "daily_summary": "엔비디아, 오픈AI, 마이크로소프트 등이 AI 에이전트 상호운용성을 위한 컨소시엄을 결성했으며, 앤트로픽의 클로드가 수학적 증명 및 코딩 분야에서 거둔 성과와 규제 및 보안 관련 논의가 주목받았습니다.",
   "ai_terms": [
     {
-      "term": "Zero-shot Learning",
-      "full_name": "Zero-shot Learning",
-      "korean": "제로샷 학습",
-      "explanation": "인공지능이 사전에 특정 작업에 대한 별도의 예시나 훈련을 전혀 받지 않았음에도, 기존의 방대한 사전 지식을 바탕으로 새로운 지시를 곧바로 이해하고 수행하는 능력입니다.",
-      "example": "챗GPT에게 한 번도 가르쳐 준 적 없는 생소한 외국의 전통 놀이 규칙을 물어보았을 때, 스스로 유추해서 설명해 주는 것이 제로샷 학습의 예입니다."
+      "term": "Transformer",
+      "full_name": "Transformer",
+      "korean": "트랜스포머",
+      "explanation": "문장 속 단어들의 관계를 파악해 맥락을 이해하는 인공지능 신경망 구조입니다. 현재 쓰이는 대부분의 고성능 생성형 AI와 대형 언어 모델의 뼈대가 되는 기술입니다.",
+      "example": "챗봇이 긴 문장 속에서 주어와 목적어의 관계를 정확히 이해하고 자연스러운 답변을 만들 수 있는 것은 트랜스포머 구조 덕분입니다."
     },
     {
-      "term": "Knowledge Base",
-      "full_name": "Knowledge Base",
-      "korean": "지식 베이스",
-      "explanation": "컴퓨터가 활용할 수 있도록 방대한 양의 사실, 정보, 규칙 등을 체계적으로 정리해 모아 둔 구조화된 데이터베이스 저장소입니다.",
-      "example": "고객 센터 챗봇이 회사의 제품 매뉴얼과 자주 묻는 질문(FAQ) 데이터를 모아 둔 지식 베이스를 참고해 정확한 답변을 찾아냅니다."
+      "term": "Inference",
+      "full_name": "Inference",
+      "korean": "추론",
+      "explanation": "학습을 마친 인공지능 모델이 새로운 입력 데이터를 바탕으로 답을 도출하거나 판단을 내리는 과정입니다. 모델이 실제로 서비스로 사용되는 단계에 해당합니다.",
+      "example": "사용자가 스마트폰 번역 앱에 문장을 입력했을 때, AI가 실시간으로 그 뜻을 해석하고 번역문을 보여주는 과정이 추론입니다."
     },
     {
-      "term": "Hyperparameter",
-      "full_name": "Hyperparameter",
-      "korean": "초매개변수",
-      "explanation": "인공지능 모델이 스스로 학습하기 전에 연구자가 직접 사전에 설정해 주어야 하는 값으로, 학습의 속도나 방향을 결정하는 중요한 설정값입니다.",
-      "example": "스마트폰 게임의 난이도나 세부 설정 값을 플레이어가 직접 조절하듯, AI 개발자가 학습 횟수를 몇 번으로 할지 미리 지정해 주는 것과 같습니다."
+      "term": "Quantization",
+      "full_name": "Quantization",
+      "korean": "양자화",
+      "explanation": "인공지능 모델의 가중치를 표현하는 수치의 정밀도를 낮추어 모델의 크기를 줄이고 속도를 높이는 기술입니다. 기기 성능이 제한된 환경에서도 AI를 효율적으로 돌릴 수 있게 해줍니다.",
+      "example": "고성능 컴퓨터에서만 돌아가던 거대한 AI 모델을 크기를 줄여 일반 스마트폰에서도 원활하게 실행되도록 변환하는 것입니다."
     }
   ],
   "exchange_rate": {
-    "usd_krw": 1319.85,
-    "date": "2026-12-04",
+    "usd_krw": 1312.32,
+    "date": "2026-12-07",
     "source": "Frankfurter"
   },
   "exchange_rate_history": [
-    {
-      "date": "2026-11-26",
-      "rate": 1344.65
-    },
     {
       "date": "2026-11-27",
       "rate": 1334.9
@@ -63,57 +59,61 @@
     {
       "date": "2026-12-04",
       "rate": 1319.85
+    },
+    {
+      "date": "2026-12-07",
+      "rate": 1312.32
     }
   ],
   "issues": [
     {
-      "category": "AI 반도체/하드웨어",
-      "title": "엔비디아 칩 밀반출 및 제재 조사 여파로 대만 증시 5% 급락",
-      "summary": "제재를 우회해 러시아 등으로 흘러간 엔비디아 AI 칩 규모가 수천만 달러에 달한다는 보도가 나오며 대만 증시가 크게 하락했습니다.",
-      "detail": "수백 개의 기업이 제재를 우회해 1억 달러가 넘는 엔비디아 GPU를 러시아 등으로 밀반출했으며, 실제 드론과 미사일 잔해에서 관련 칩이 발견되었습니다. 이와 관련된 미국 정부의 조사와 엔비디아의 출하량 검토가 이어지면서 대만 증시가 5% 급락하는 등 아시아 금융 시장에 충격이 발생했습니다.",
-      "why_it_matters": "글로벌 AI 인프라의 핵심인 반도체 공급망과 안보 규제가 실제로 어떻게 흔들리고 있는지 보여주는 중대한 사건입니다.",
-      "source_name": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+      "category": "Industry",
+      "title": "엔비디아·오픈AI·마이크로소프트 등, AI 에이전트 상호운용성 컨소시엄 결성",
+      "summary": "엔비디아와 오픈AI, 마이크로소프트 등 주요 빅테크 기업들이 AI 에이전트의 상호 호환성을 높이기 위한 컨소시엄을 결성했습니다.",
+      "detail": "로이터 등의 보도에 따르면 이들 기업은 AI 에이전트들이 서로 원활하게 데이터를 주고받고 협력할 수 있도록 공통의 기반을 마련하기 위해 손을 잡았습니다. 노션 등도 함께 백업하며 포터블 컨텍스트를 지원하는 방안을 추진하고 있습니다.",
+      "why_it_matters": "서로 다른 플랫폼에서 작동하는 AI 에이전트들이 유기적으로 연동될 수 있는 길을 열어, 향후 AI 생태계의 확장성과 활용도를 크게 높일 수 있는 중요한 협력입니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
       "published_date": "2026-12-07"
     },
     {
-      "category": "정책/규제",
-      "title": "앤스로픽·오픈아이 등의 AI 암호화 연구 중단 속 미 NSA 규제 검토",
-      "summary": "AI 모델이 온라인 데이터 보호 체계의 취약점을 발견하면서, 미국 NSA가 AI 기반 암호화 연구에 대한 규제 방안을 검토하고 있습니다.",
-      "detail": "앤스로픽과 오픈AI 등의 최신 AI 모델이 온라인 데이터 보호 및 암호화 방식의 허점을 찾아내자 기업들은 관련 연구를 일시 중단하거나 대응 속도를 높이고 있습니다. 이에 따라 미국 국가안보국(NSA)은 AI를 활용한 암호화 연구에 대해 새로운 제한 조치를 검토 중이며, 올트먼 CEO 등 주요 인사들은 미국 정부가 이 분야를 직접 감독하게 될 것이라고 언급했습니다.",
-      "why_it_matters": "AI의 고도화가 사이버 보안과 국가 안보에 직접적인 위협이자 기회로 작용하며, 정부 주도의 강력한 통제 논의를 촉발하고 있습니다.",
-      "source_name": "The Block",
-      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNE5WYW1fVEZjaHN4dGFSX3NiSUdsVWdJNGhhLVgxdUdVenMyRWZpT29yUXFEZHN6VXJVX2pjVlFkaHd4X2Q1RldOM2loQUlKWFQ3RGtaQnhhWGk0ODNoUDdPaktpeG92b3hlaFJPeXJkWjNkZlpkS3JudzFhOHdtcHZIV05wVHYyb3lNNzN2blNlbmMydGxaZXlqRFRTSmc0Y3VuelpmVmlBeFdoVW9YM09CVHhRRUtwSHlJWU8xc0RRSzh0aWRGYzQyMk1Xd3lVT2EzRHpsUnlpVGRYWXZNTl9lSVh5QnJUTmdWNGlHbVIzd1dxUnh5Wm8yUQ?oc=5",
-      "published_date": "2026-12-06"
+      "category": "Research",
+      "title": "앤트로픽 수학자, 클로드가 수십 년간 미해결된 수학 난제 해결에 기여했다고 발표",
+      "summary": "앤트로픽의 AI 모델인 클로드가 오랜 기간 풀리지 않던 수학적 퍼즐을 해결하는 데 도움을 준 것으로 나타났습니다.",
+      "detail": "앤트로픽 소속 수학자는 클로드를 활용해 40년 이상 된 퍼즐을 풀어냈으며, 이는 수학계의 여러 주요 결과물로 이어질 수 있는 중요한 성과라고 밝혔습니다. 이와 함께 AI가 복잡한 증명 과정에서 실질적인 기여를 할 수 있음을 보여주고 있습니다.",
+      "why_it_matters": "AI가 단순한 텍스트 생성을 넘어 고도의 논리적 사고와 수학적 연구를 가속화하는 도구로 진화하고 있음을 입증하는 사례입니다.",
+      "source_name": "Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ad0hXTHd1cXRlZXFkSC0ybHZ2TlczczB0eTRqZm1yZWQ1SURzenAxeEo0NDNUWnc2aXh3RXgxMFB3cmlHQ0tacXBBNmtjUTlhVVBIQ081b09fUmdHbi1tV29WcjFYUUl1bXhDaUZ3VmNFY0F1V2JCTXBqcVM?oc=5",
+      "published_date": "2026-12-03"
     },
     {
-      "category": "Google",
-      "title": "구글, 신형 '제미나이 4' 모델 시리즈를 앞세워 AI 선두 경쟁 재참여",
-      "summary": "구글이 수학적 증명과 고도화된 성능을 갖춘 제미나이 4 시리즈(수소, 탄소, 네온)를 선보이며 빅테크 AI 경쟁에서 반격에 나섰습니다.",
-      "detail": "구글은 필즈상 수준의 정수론 문제를 해결하고 검증까지 마친 고성능 제미나이 4 모델을 공개했습니다. 세 가지 변형 모델(수소, 탄소, 네온)로 구성된 이번 라인업은 엔터프라이즈 및 생태계 전반으로 빠르게 확산되며 오픈AI, 앤스로픽과의 격차를 좁히고 있습니다.",
-      "why_it_matters": "생성형 AI 시장의 판도를 바꿀 수 있는 차세대 모델 성능 검증이 본격화되면서 구글의 시장 주도권 회복 여부가 주목받고 있습니다.",
-      "source_name": "The Information",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
-      "published_date": "2026-12-06"
+      "category": "Policy",
+      "title": "미국 캘리포니아주, AI 안전 가이드라인 강화 및 자가 개선형 AI 개발 속도 조절 법안 추진",
+      "summary": "캘리포니아주 의원들이 인공지능의 안전 장치를 강화하고 자가 개선형 AI의 개발 속도를 늦추기 위한 법안을 추진하고 있습니다.",
+      "detail": "ABC7 베이 아레아 등의 보도에 따르면, 이번 법안은 인공지능이 스스로 고도화되는 과정에서 발생할 수 있는 잠재적 위험을 통제하고 규제 장치를 더욱 견고하게 만드는 것을 목표로 하고 있습니다.",
+      "why_it_matters": "급격하게 발전하는 첨단 AI 기술에 대해 지역 정부 차원에서 법적 안전망과 속도 조절을 시도하는 대표적인 규제 흐름을 보여줍니다.",
+      "source_name": "ABC7 Bay Area",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd2pmcnhZUjh5TWxfMnkyU1dFcS0weVhtSS1qSnNJUGszSE1xcC0xY2U4UzVYbWNST1NQc054TkZKT2lLYzNBcWxnTWkzdzVTcFVwOHVJS2RyeGtYaEJTNnRqSkRFY3B1MEVQeWJjYldqSkw0a3F3MVlIVkcwS09RNUdOVkd2c3pFNUdoX0I4YzBkVkp6c0FpM1NPeXJhOWROM2VIckhDQVhPSmFKQUpQQWFoU21rQ2pqRFZGb0Z1RTdRUFRzV0gzdGs3SWNXeXRGLWp1ejZNejTSAd4BQVVfeXFMTlBHZHZDN1JIalUxSnN1LWFRd3ZhNWY4VTNYSVNVcUtITnhUVHZ3RzY0VEdfYmljZDVLZWZIV1JwUnBQQlppc2NKc2l1czJuS0R4WTFjTHVSeXFwTWJSN1dPSldySjRUTl96aUR2ZnpRNThSQUFYbWtiVWk0NGQ0Z3pPVmowclBWYWRGMlJQQVZUWTVJYkU4US1hSFhvaGZiRkxoTGxIa3J5WFNuVUt5N08xM3VYUlkxUl9YdjhTcUtVdndHX3RLOTJWSm5lbkhDVklHM0dnR0lrZ210TUdn?oc=5",
+      "published_date": "2026-12-08"
     },
     {
-      "category": "정책/규제",
-      "title": "미국 캘리포니아주, 강력한 AI 모델에 대한 최초의 표준 규정 도입 추진",
-      "summary": "미국 캘리포니아주가 성능이 강력한 대형 AI 모델에 대해 법적 안전 기준과 표준을 요구하는 최초의 주(State)가 될 전망입니다.",
-      "detail": "NPR 등 주요 외신에 따르면, 캘리포니아주는 일정 수준 이상의 위험성과 잠재력을 가진 강력한 AI 모델을 대상으로 안전성 표준 준수를 의무화하는 법안 및 규제 도입을 추진하고 있습니다. 이는 연방 차원의 입법이 지연되는 상황에서 주 단위의 선제적 규제 모델이 될 가능성이 높습니다.",
-      "why_it_matters": "AI 기술 발전 속도에 발맞춰 주정부 차원의 법적 구속력을 갖춘 안전망이 마련되는 중요한 분기점입니다.",
-      "source_name": "NPR",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjJ0R1k4V3JsZjdZSTV3Mng1bGU4VnBxbTc2NTMwZlZRRTNEN3prWXpfeHBJVUQyVGpFSE5vb2VZbmFZMm9pdTFfMGZtSFdHNDB1V3U4SVhteDNRcWRJM0RCQmtNWS1tYVpkZHlOOEMteW1TTWlJdEdpbWhwaDlUODNHYkNJNE9uUE04T2pzZThBNlh6elhoZE9YQ1JWLWlOMTNRcXRqYnllbnNlSXpBODdqZTE5bllXZmY3bkxGSVBOQQ?oc=5",
-      "published_date": "2026-12-07"
+      "category": "Legal",
+      "title": "뉴욕타임스, 저작권 침해 혐의로 스페이스X의 AI 유닛을 상대로 소송 제기",
+      "summary": "뉴욕타임스가 스페이스X 산하의 AI 부서를 저작권 침해 혐의로 고소했습니다.",
+      "detail": "뉴욕타임스는 스페이스X의 AI 부서가 자사의 저작물과 콘텐츠를 무단으로 활용하여 AI 시스템을 학습시켰거나 권리를 침해했다고 주장하며 법적 대응에 나섰습니다.",
+      "why_it_matters": "AI 기업들과 전통 미디어 출판사들 사이의 데이터 저작권 분쟁이 우주·방산 분야로까지 확대되는 양상을 보여주고 있습니다.",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
+      "published_date": "2026-12-08"
     },
     {
-      "category": "OpenAI",
-      "title": "오픈아이, 한국에 첫 챗GPT 에이전트 '닷츠' 팝오프 스토어 개설 예정",
-      "summary": "오픈아이가 AI 에이전트 서비스인 '닷츠(Dots)'를 선보이기 위해 한국에 첫 번째 팝업 스토어를 오픈할 예정입니다.",
-      "detail": "오픈아이는 차세대 AI 에이전트 형태의 서비스인 'Dots'를 대중에게 직접 알리고 체험할 수 있도록 한국 시장에 첫 팝업 스토어를 열기로 결정했습니다. 이는 단순 웹 기반 채팅을 넘어 일상생활 속으로 에이전트 AI 경험을 오프라인 공간까지 확장하려는 시도입니다.",
-      "why_it_matters": "오픈아이가 국내 사용자들을 대상으로 온오프라인을 결합한 밀착 마케팅과 에이전트 서비스 확장에 본격적으로 나섰음을 보여줍니다.",
-      "source_name": "Korea JoongAng Daily",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPelhyNGp5VXROUXRKX3p6RFQ5Y3ZIeTBrT293c0FnandwREEtekhGV0ZMRzNFSEY5QWRfQktwSXBvZ1dyUF82TXh3dzRQaUJINUwwcHYxeXdyZ21HMXI5cVc1YXpZaS0td2d0aTJQYVA5RGxvQld5RHd5dS12VklraGNUNk9WZ3BwUkZTeUJiTUpMaWd2NzVWNlZWZGd5WUNjYnZaaDBleHNhdDBkcHRHdlZNOEc?oc=5",
+      "category": "Geopolitics",
+      "title": "엔비디아의 대중국 반도체 수출 관련 '비밀 합의' 의혹 보도 및 당국 조사",
+      "summary": "엔비디아가 베이징과 맺은 비공개 합의 내용이 미국에 뒤늦게 알려지면서 논란이 일고 있습니다.",
+      "detail": "CBS 뉴스 등의 보도에 따르면, 엔비디아가 베이징 측과 맺은 소위 '비밀 합의'가 최근까지 미국 정부에 제대로 보고되지 않았다는 사실이 드러나며 관련 청문회와 타임라인 조사가 이어지고 있습니다.",
+      "why_it_matters": "첨단 AI 반도체 수출 통제 및 지정학적 리스크가 기술 기업의 글로벌 전략과 규제 준수 측면에서 핵심 현안임을 시사합니다.",
+      "source_name": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5",
       "published_date": "2026-12-07"
     }
   ]
