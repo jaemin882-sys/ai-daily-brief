@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "15:37 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "오늘 AI 업계는 주요 모델들의 암호화 및 보안 연구 제한 조치와 함께, 미 연방 수사당국의 AI 반도체 불법 반출 수사 및 정보기관의 기술 기업 협력 등 안보 및 규제 관련 이슈가 두드러졌습니다.",
+  "ai_terms": [
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "인공지능이 사전에 특정 문제에 대한 학습이나 예시를 전혀 보지 않은 상태에서도, 본래 가진 지식을 바탕으로 새로운 지시를 곧바로 이해하고 수행하는 능력입니다.",
+      "example": "고양이 사진을 한 번도 본 적 없는 AI에게 처음 보는 고양이 사진을 보여주며 '이 동물의 특징을 설명해줘'라고 했을 때 정확히 답하는 것과 같습니다."
+    },
+    {
+      "term": "Knowledge Base",
+      "full_name": "Knowledge Base",
+      "korean": "지식 베이스",
+      "explanation": "컴퓨터나 AI가 복잡한 질문에 답하거나 결정을 내릴 수 있도록 구조화된 형태로 방대한 정보와 사실들을 모아둔 데이터베이스 저장소입니다.",
+      "example": "고객 센터 챗봇이 회사의 제품 설명서, 환불 규정, 자주 묻는 질문(FAQ) 등을 모아둔 문서를 참고하여 답변을 찾아내는 기반이 됩니다."
+    },
+    {
+      "term": "Hyperparameter",
+      "full_name": "Hyperparameter",
+      "korean": "하이퍼파라미터",
+      "explanation": "AI 모델이 스스로 학습하기 전에 연구자가 직접 지정해주어야 하는 설정 값으로, 학습 속도나 모델의 복잡도 등을 결정하는 중요한 조절 나사입니다.",
+      "example": "요리 레시피를 만들 때 오븐의 온도나 굽는 시간을 미리 설정해두는 것과 같이, AI를 학습시키기 전에 정해주는 필수 설정 값입니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1318.96,
+    "date": "2026-12-08",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-11-30",
+      "rate": 1330.89
+    },
+    {
+      "date": "2026-12-01",
+      "rate": 1327.45
+    },
+    {
+      "date": "2026-12-02",
+      "rate": 1327.39
+    },
+    {
+      "date": "2026-12-03",
+      "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
+    },
+    {
+      "date": "2026-12-07",
+      "rate": 1312.32
+    },
+    {
+      "date": "2026-12-08",
+      "rate": 1318.96
+    }
+  ],
+  "issues": [
+    {
+      "category": "Anthropic",
+      "title": "앤스로픽, 암호화 시스템 해독 연구에 Claude 사용 금지",
+      "summary": "앤스로픽이 자사 AI 모델 클로드(Claude)가 널리 사용되는 암호화를 해독하는 데 악용되지 않도록 보안 연구 제한 조치를 도입했습니다.",
+      "detail": "사이버 보안 우려가 커짐에 따라 앤스로픽은 Claude 모델이 암호화 시스템의 취약점을 찾거나 새로운 해독 방법을 개발하는 연구에 사용되지 못하도록 엄격히 제한하기로 했습니다. 이는 고성능 AI 모델이 악의적인 해킹이나 보안 위협에 활용되는 것을 사전에 방지하기 위한 선제적 조치입니다.",
+      "why_it_matters": "최신 AI 모델의 성능이 향상되면서 사이버 보안을 위협할 수 있는 악용 가능성도 커지고 있으며, AI 기업들이 자발적인 안전장치 강화에 나서고 있음을 보여주는 중요 사례입니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+      "published_date": "2026-12-08"
+    },
+    {
+      "category": "NVIDIA",
+      "title": "미 법무부, 엔비디아 AI 칩을 중국으로 불법 반출한 중국계 임원 기소",
+      "summary": "미국 법무부가 엔비디아의 고성능 AI 칩을 중국으로 빼돌린 혐의를 받는 중국계 기업 최고경영자를 기소하고 공소장을 공개했습니다.",
+      "detail": "미국 정부는 수출 통제를 우회하여 엔비디아의 핵심 AI 칩을 중국 측으로 밀반출하려 한 혐의와 관련해 관련 기업과 최고경영자에 대한 사법 절차에 돌입했습니다. 조사 과정에서 해당 기업과 중국 정보기관 간의 접촉 정황도 함께 드러났습니다.",
+      "why_it_matters": "미·중 간 첨단 AI 반도체 통제 및 기술 패권 경쟁이 얼마나 엄중하게 다뤄지고 있는지, 그리고 불법 유출 시도가 강력한 형사 처벌로 이어지고 있음을 시사합니다.",
+      "source_name": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5",
+      "published_date": "2026-12-08"
+    },
+    {
+      "category": "Policy/Security",
+      "title": "미 중앙정보국(CIA), 주요 AI 기업들과 경제 기밀 정보 공유",
+      "summary": "미국 CIA가 국가 안보 및 경제 분석 강화를 위해 최고 수준의 인공지능 기업들과 비밀 경제 정보(intelligence)를 공유하기 시작했습니다.",
+      "detail": "정부 관계자들에 따르면 CIA는 급변하는 국제 정세와 경제 안보 대응 능력을 높이기 위해 민간 AI 선도 기업들과 협력 관계를 구축하고 기밀 데이터를 제공하고 있습니다. 이는 정부의 전략적 정보력과 민간의 첨단 AI 기술력을 결합하려는 시도로 해석됩니다.",
+      "why_it_matters": "국가 정보기관과 민간 빅테크 기업 간의 협력이 단순 기술 도입을 넘어 기밀 정보 공유 수준까지 깊어지고 있음을 보여주는 상징적인 사건입니다.",
+      "source_name": "The Washington Post",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
+      "published_date": "2026-12-09"
+    },
+    {
+      "category": "Google",
+      "title": "구글, 제미나이(Gemini) 앱을 위한 'Nano Banana 3' 이미지 편집 기능 공개",
+      "summary": "구글이 제미나이 사용자 및 기업을 위해 정밀하고 향상된 제어 기능을 제공하는 새로운 이미지 편집 AI 모델 'Nano Banana 3'를 출시했습니다.",
+      "detail": "구글 클라우드와 제미나이 플랫폼을 통해 배포되는 Nano Banana 3는 기업 규모의 대량 작업부터 일반 사용자의 정교한 이미지 편집까지 지원합니다. 멀티 이미지 편집 성능 평가에서도 상위권에 오르며 이미지 생성 및 수정 분야의 활용도를 대폭 높였습니다.",
+      "why_it_matters": "텍스트를 넘어 멀티모달 환경에서 이미지 편집 및 제어 능력이 고도화되고 있으며, 구글이 실무와 엔터프라이즈 시장을 겨냥해 모델 성능을 지속해서 강화하고 있음을 보여줍니다.",
+      "source_name": "blog.google",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5",
+      "published_date": "2026-12-08"
+    },
+    {
+      "category": "Policy/Security",
+      "title": "미 국가안보국(NSA), AI가 디지털 보안의 핵심 도구를 위협할 가능성 우려",
+      "summary": "미국 국가안보국(NSA)이 인공지능 기술의 발전이 디지털 보안을 지탱하는 핵심 도구들을 무력화할 수 있다고 공개적으로 우려를 표명했습니다.",
+      "detail": "NSA는 AI의 급격한 역량 발전이 기존 암호화 체계나 보안 시스템을 유지하는 데 필수적인 방어 도구들의 효용성을 떨어뜨릴 위험이 있다고 경고했습니다. 이는 AI가 보안 강화뿐만 아니라 잠재적인 사이버 방어선 붕괴 요인으로도 작용할 수 있음을 시사합니다.",
+      "why_it_matters": "국가 사이버 안보를 책임지는 기관이 AI의 양날의 검 같은 특성, 특히 방어 체계에 미치는 잠재적 위협에 대해 강력한 경계감을 드러냈다는 점에서 중요합니다.",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "published_date": "2026-12-08"
+    }
+  ]
+}
