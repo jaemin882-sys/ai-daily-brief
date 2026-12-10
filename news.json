@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "15:37 KST",
+  "date": "2026-12-10",
+  "updated_at": "19:18 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "오늘 AI 업계는 주요 모델들의 암호화 및 보안 연구 제한 조치와 함께, 미 연방 수사당국의 AI 반도체 불법 반출 수사 및 정보기관의 기술 기업 협력 등 안보 및 규제 관련 이슈가 두드러졌습니다.",
+  "daily_summary": "엔트로픽이 암호화 관련 모델 사용을 제한하고 앤드류 휭 등 주요 AI 기업들이 에이전트 서비스 및 안전성 조치를 강화하는 한편, AI 인프라와 보안을 둘러싼 규제 및 논의가 활발해지고 있습니다.",
   "ai_terms": [
     {
       "term": "Zero-shot Learning",
       "full_name": "Zero-shot Learning",
       "korean": "제로샷 학습",
-      "explanation": "인공지능이 사전에 특정 문제에 대한 학습이나 예시를 전혀 보지 않은 상태에서도, 본래 가진 지식을 바탕으로 새로운 지시를 곧바로 이해하고 수행하는 능력입니다.",
-      "example": "고양이 사진을 한 번도 본 적 없는 AI에게 처음 보는 고양이 사진을 보여주며 '이 동물의 특징을 설명해줘'라고 했을 때 정확히 답하는 것과 같습니다."
+      "explanation": "인공지능이 사전에 특정 형태의 학습이나 예시를 전혀 보지 않은 상태에서도, 언어적 이해력을 바탕으로 새로운 지시나 문제를 곧바로 이해하고 해결하는 능력입니다.",
+      "example": "챗GPT에게 한 번도 가르쳐 준 적 없는 새로운 형식의 요약 과제를 주었을 때, 사전 설명 없이도 척척 해내는 것이 제로샷 학습의 예입니다."
     },
     {
       "term": "Knowledge Base",
       "full_name": "Knowledge Base",
       "korean": "지식 베이스",
-      "explanation": "컴퓨터나 AI가 복잡한 질문에 답하거나 결정을 내릴 수 있도록 구조화된 형태로 방대한 정보와 사실들을 모아둔 데이터베이스 저장소입니다.",
-      "example": "고객 센터 챗봇이 회사의 제품 설명서, 환불 규정, 자주 묻는 질문(FAQ) 등을 모아둔 문서를 참고하여 답변을 찾아내는 기반이 됩니다."
+      "explanation": "인공지능이 정확하고 신뢰할 수 있는 답변을 생성할 수 있도록 구조화된 형태의 정보와 데이터를 모아 둔 데이터베이스 저장소입니다.",
+      "example": "스마트폰 고객센터 앱이 기업의 제품 매뉴얼과 FAQ 문서를 지식 베이스로 연동해 정확한 답변을 제공합니다."
     },
     {
       "term": "Hyperparameter",
       "full_name": "Hyperparameter",
-      "korean": "하이퍼파라미터",
-      "explanation": "AI 모델이 스스로 학습하기 전에 연구자가 직접 지정해주어야 하는 설정 값으로, 학습 속도나 모델의 복잡도 등을 결정하는 중요한 조절 나사입니다.",
-      "example": "요리 레시피를 만들 때 오븐의 온도나 굽는 시간을 미리 설정해두는 것과 같이, AI를 학습시키기 전에 정해주는 필수 설정 값입니다."
+      "korean": "초매개변수",
+      "explanation": "AI 모델이 스스로 학습하기 전에 연구자가 직접 사전에 설정해주어야 하는 옵션이나 설정값으로, 모델의 성능에 큰 영향을 미칩니다.",
+      "example": "AI 그림 생성 앱을 만들 때 학습 속도나 반복 횟수 같은 세팅값을 초매개변수로 조절하여 결과물의 품질을 바꿉니다."
     }
   ],
   "exchange_rate": {
-    "usd_krw": 1318.96,
-    "date": "2026-12-08",
+    "usd_krw": 1319.41,
+    "date": "2026-12-09",
     "source": "Frankfurter"
   },
   "exchange_rate_history": [
-    {
-      "date": "2026-11-30",
-      "rate": 1330.89
-    },
     {
       "date": "2026-12-01",
       "rate": 1327.45
@@ -63,58 +59,62 @@
     {
       "date": "2026-12-08",
       "rate": 1318.96
+    },
+    {
+      "date": "2026-12-09",
+      "rate": 1319.41
     }
   ],
   "issues": [
     {
       "category": "Anthropic",
-      "title": "앤스로픽, 암호화 시스템 해독 연구에 Claude 사용 금지",
-      "summary": "앤스로픽이 자사 AI 모델 클로드(Claude)가 널리 사용되는 암호화를 해독하는 데 악용되지 않도록 보안 연구 제한 조치를 도입했습니다.",
-      "detail": "사이버 보안 우려가 커짐에 따라 앤스로픽은 Claude 모델이 암호화 시스템의 취약점을 찾거나 새로운 해독 방법을 개발하는 연구에 사용되지 못하도록 엄격히 제한하기로 했습니다. 이는 고성능 AI 모델이 악의적인 해킹이나 보안 위협에 활용되는 것을 사전에 방지하기 위한 선제적 조치입니다.",
-      "why_it_matters": "최신 AI 모델의 성능이 향상되면서 사이버 보안을 위협할 수 있는 악용 가능성도 커지고 있으며, AI 기업들이 자발적인 안전장치 강화에 나서고 있음을 보여주는 중요 사례입니다.",
-      "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
-      "published_date": "2026-12-08"
-    },
-    {
-      "category": "NVIDIA",
-      "title": "미 법무부, 엔비디아 AI 칩을 중국으로 불법 반출한 중국계 임원 기소",
-      "summary": "미국 법무부가 엔비디아의 고성능 AI 칩을 중국으로 빼돌린 혐의를 받는 중국계 기업 최고경영자를 기소하고 공소장을 공개했습니다.",
-      "detail": "미국 정부는 수출 통제를 우회하여 엔비디아의 핵심 AI 칩을 중국 측으로 밀반출하려 한 혐의와 관련해 관련 기업과 최고경영자에 대한 사법 절차에 돌입했습니다. 조사 과정에서 해당 기업과 중국 정보기관 간의 접촉 정황도 함께 드러났습니다.",
-      "why_it_matters": "미·중 간 첨단 AI 반도체 통제 및 기술 패권 경쟁이 얼마나 엄중하게 다뤄지고 있는지, 그리고 불법 유출 시도가 강력한 형사 처벌로 이어지고 있음을 시사합니다.",
-      "source_name": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFpxc0RNbFNMcDZEdUpiMUUzX1FTbVlRZ0dzcFBzTGVWTFpZQ2lPZ044VUVmMy1iVGJuRURhbDRaRF9PVkhJUmJOaGxIcWxUQU55SEZYZ1RYejhiVHUxbEJrZ0xwbnY2VlVpN09XWEtQbzhGTnpkWWZIS2drZWpZUHlTWWlNNG9FNTQzaFpMTUQwMUN5ZTkxbncwbjlNS2lSbmotbTdTdEtlRXRjejZpY3A5TTExU0NSeWNDQzlmcGJiTUluUW02S081bEw4ajg?oc=5",
-      "published_date": "2026-12-08"
-    },
-    {
-      "category": "Policy/Security",
-      "title": "미 중앙정보국(CIA), 주요 AI 기업들과 경제 기밀 정보 공유",
-      "summary": "미국 CIA가 국가 안보 및 경제 분석 강화를 위해 최고 수준의 인공지능 기업들과 비밀 경제 정보(intelligence)를 공유하기 시작했습니다.",
-      "detail": "정부 관계자들에 따르면 CIA는 급변하는 국제 정세와 경제 안보 대응 능력을 높이기 위해 민간 AI 선도 기업들과 협력 관계를 구축하고 기밀 데이터를 제공하고 있습니다. 이는 정부의 전략적 정보력과 민간의 첨단 AI 기술력을 결합하려는 시도로 해석됩니다.",
-      "why_it_matters": "국가 정보기관과 민간 빅테크 기업 간의 협력이 단순 기술 도입을 넘어 기밀 정보 공유 수준까지 깊어지고 있음을 보여주는 상징적인 사건입니다.",
+      "title": "앤트로픽, 보안 시스템 해독 및 암호화 크래킹에 Claude 사용 전면 금지",
+      "summary": "앤트로픽이 AI 모델 클로드(Claude)가 보안 시스템을 뚫거나 암호화를 해독하는 용도로 사용되지 못하도록 강력한 제한 조치를 도입했습니다.",
+      "detail": "최근 AI의 급격한 발전과 함께 보안 취약점 악용 우려가 커지자, 앤트로픽은 클로드가 암호화 크래킹 작업에 활용되는 것을 원천 차단하기 위한 새로운 안전장치를 마련했습니다. 워싱턴포스트 등 주요 외신에 따르면 이는 AI 기술이 악의적인 해킹이나 보안 위협에 악용되는 것을 막기 위한 선제적 조치입니다.",
+      "why_it_matters": "AI 성능이 고도화될수록 보안 시스템 우회 등 부작용 위험도 커지므로, 주요 AI 개발사가 책임 있는 가이드라인과 안전선을 긋는 중요한 선례가 됩니다.",
       "source_name": "The Washington Post",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
-      "published_date": "2026-12-09"
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdklnNUhnMzVDZTYzSnZlNnQ0QWE0cW5sSGRweUFKRFJGRHFrX29XQllMS0lOckdsdnFiYzViUnlYTjFnMnZaQkVETDJIVkU4bGxCZnVvbGVWS2JQNFFRbzJwakpUZTVhSTRKWWNpVVRDWXBZdlY3UXhUSWMyNzVyS08xbnJocy0wYm40a05rUjNxVnpRZFluTXpzN2w3Y2VOeF9xRzFzam9MZ1k3eVg0RnNWSVRULWJiUGdN?oc=5",
+      "published_date": "2026-12-10"
     },
     {
       "category": "Google",
-      "title": "구글, 제미나이(Gemini) 앱을 위한 'Nano Banana 3' 이미지 편집 기능 공개",
-      "summary": "구글이 제미나이 사용자 및 기업을 위해 정밀하고 향상된 제어 기능을 제공하는 새로운 이미지 편집 AI 모델 'Nano Banana 3'를 출시했습니다.",
-      "detail": "구글 클라우드와 제미나이 플랫폼을 통해 배포되는 Nano Banana 3는 기업 규모의 대량 작업부터 일반 사용자의 정교한 이미지 편집까지 지원합니다. 멀티 이미지 편집 성능 평가에서도 상위권에 오르며 이미지 생성 및 수정 분야의 활용도를 대폭 높였습니다.",
-      "why_it_matters": "텍스트를 넘어 멀티모달 환경에서 이미지 편집 및 제어 능력이 고도화되고 있으며, 구글이 실무와 엔터프라이즈 시장을 겨냥해 모델 성능을 지속해서 강화하고 있음을 보여줍니다.",
-      "source_name": "blog.google",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5",
-      "published_date": "2026-12-08"
+      "title": "구글, 업무 보조를 위한 소형 가상 동료 '제미나이 미니' 라인업 공개",
+      "summary": "구글이 업무 효율성을 높이기 위해 'Dots', 'Muse' 같은 가상 비서 기능을 포함한 새로운 제미나이 미니(Gemini minis) 에이전트를 출시했습니다.",
+      "detail": "구글은 업무 환경에서 사용자를 돕는 제미나이 에이전트 라인업을 확장하며, 일상적인 업무를 보조하는 소형 가상 동료 형태의 미니 버전을 선보였습니다. 이번 출시는 기업용 AI 에이전트 시장에서 경쟁력을 높이고 사용자가 다양한 앱에서 더 쉽게 AI를 활용할 수 있도록 지원하기 위함입니다.",
+      "why_it_matters": "복잡한 대형 모델뿐만 아니라 실무에 바로 투입될 수 있는 가볍고 실용적인 AI 에이전트가 대중화되는 흐름을 보여줍니다.",
+      "source_name": "TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5",
+      "published_date": "2026-12-09"
     },
     {
-      "category": "Policy/Security",
-      "title": "미 국가안보국(NSA), AI가 디지털 보안의 핵심 도구를 위협할 가능성 우려",
-      "summary": "미국 국가안보국(NSA)이 인공지능 기술의 발전이 디지털 보안을 지탱하는 핵심 도구들을 무력화할 수 있다고 공개적으로 우려를 표명했습니다.",
-      "detail": "NSA는 AI의 급격한 역량 발전이 기존 암호화 체계나 보안 시스템을 유지하는 데 필수적인 방어 도구들의 효용성을 떨어뜨릴 위험이 있다고 경고했습니다. 이는 AI가 보안 강화뿐만 아니라 잠재적인 사이버 방어선 붕괴 요인으로도 작용할 수 있음을 시사합니다.",
-      "why_it_matters": "국가 사이버 안보를 책임지는 기관이 AI의 양날의 검 같은 특성, 특히 방어 체계에 미치는 잠재적 위협에 대해 강력한 경계감을 드러냈다는 점에서 중요합니다.",
-      "source_name": "The New York Times",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
-      "published_date": "2026-12-08"
+      "category": "OpenAI",
+      "title": "오픈에이아이, 사용자를 대신해 통화까지 수행하는 '챗GPT 닷츠' 테스트 중",
+      "summary": "오픈에이아이가 사용자를 대신해 직접 전화 통화를 수행할 수 있는 '챗GPT 닷츠(ChatGPT Dots)' 기능을 테스트하고 있습니다.",
+      "detail": "안드로이드 어소리티 등의 보도에 따르면, 오픈에이아이는 챗GPT가 단순 텍스트나 음성 대화를 넘어 사용자를 대변해 실제 전화 통화 업무를 처리하는 기능을 시험하고 있습니다. 이는 AI가 단순 답변자에서 벗어나 실제 현실 세계의 상호작용을 대행하는 에이전트로 진화하고 있음을 보여줍니다.",
+      "why_it_matters": "AI 비서가 디지털 공간을 넘어 현실 통화 영역까지 직접 개입하는 에이전트 서비스의 새로운 지평을 열고 있습니다.",
+      "source_name": "Android Authority",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JT25tazVEVGxXd241SnNMaWxGWTFlSGc4UXI4eFhCU3BuWVE2X2hFZjJXSmNkZ0s0T292a3paUmV1cHlhczA4RnFXU1didldmZG5Id3JPdFBsMHV3M2lULURKYmxDRmpTMEc5bkdGQ3FOeXhCSmtLUg?oc=5",
+      "published_date": "2026-12-10"
+    },
+    {
+      "category": "OpenAI",
+      "title": "오픈에이아이, 폭력적 상황 및 잠재적 유해 대화를 차단하는 개입 조치 발표",
+      "summary": "오픈에이아이가 문신 및 폭력 관련 대화에서 위험을 사전에 방지하기 위해 챗GPT에 새로운 조치와 대화 중단 기능을 도입했습니다.",
+      "detail": "오픈에이아이는 안전 파트너십을 통해 폭력 관련 위험을 줄이고, 사용자가 유해한 상황으로 빠져드는 것을 막기 위한 조기 개입 시스템을 발표했습니다. 특히 폭력적인 대화가 감지될 경우 챗GPT가 즉시 대화를 종료하거나 개입하여 피해를 예방하는 방안이 포함되었습니다.",
+      "why_it_matters": "AI 챗봇이 범죄나 폭력적인 사건에 연루되는 것을 막고, 사용자 안전을 확보하기 위한 플랫폼 차원의 책임 의식이 한층 강화되었음을 시사합니다.",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
+      "published_date": "2026-12-09"
+    },
+    {
+      "category": "NVIDIA",
+      "title": "미국서 엔비디아 AI 칩 불법 밀수출 조직 적발 등 관련 법적 리스크 대두",
+      "summary": "미국에서 엔비디아의 고성능 AI 반도체를 수출 통제를 피해 밀반출하려던 일당이 기소되는 등 AI 하드웨어 보안과 규제 이슈가 주목받고 있습니다.",
+      "detail": "CBS뉴스 등에 따르면 미국 수사 당국은 엔비디아의 AI 칩을 무단으로 빼돌리려 한 혐의로 3명을 기소했습니다. 이와 함께 엔비디아는 실무진의 보상 체계 개편과 새로운 사업 리스크를 공시하는 등 지정학적 규제 환경 속에서 여러 법적·경영적 도전에 직면해 있습니다.",
+      "why_it_matters": "첨단 AI 칩의 가치가 국가 안보 및 수출 통제와 직결되면서, 하드웨어 유통과 보안 관리가 업계 전반의 핵심 리스크로 작용하고 있음을 보여줍니다.",
+      "source_name": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzh3b0w4NFVZdVdZU0NJZFpUZC1fS2RvUjNPRGh0RU9MMFJqNWllaEJKRU41RW1oNW1CdFZJVzhIUmlEZTRTM05jbUQ2cGp3SXJ2VW9Fb1AwUmdOVnd3ejZYWTlYMllDTXJ4amtUQnZzTGNCbnF2b0NFVFpyZVFRMWhvM2NyZ0JHSzZid2hvSDJjZw?oc=5",
+      "published_date": "2026-12-09"
     }
   ]
 }
