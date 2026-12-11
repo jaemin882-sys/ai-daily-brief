@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "20:30 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "엔비디아가 대중국 수출 통제 우려 대응을 위해 판매 방식 전면 개편 및 대여 모델 도입을 추진하고 있으며, 앤트로픽과 구글 등 주요 AI 기업들의 신제품 및 에이전트 서비스 출시가 이어지고 있습니다.",
+  "ai_terms": [
+    {
+      "term": "Multimodality",
+      "full_name": "Multimodality",
+      "korean": "멀티모달",
+      "explanation": "텍스트, 이미지, 음성 등 서로 다른 형태의 데이터를 동시에 이해하고 처리할 수 있는 인공지능 기술입니다.",
+      "example": "사용자가 스마트폰에 말로 질문하면서 사진을 보여주면 AI가 이를 동시에 인식하고 답변합니다."
+    },
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "인공지능이 사전에 특정 작업에 대한 별도의 훈련 데이터를 전혀 학습하지 않고도, 기존에 가진 지식을 바탕으로 새로운 지시를 곧바로 수행하는 능력입니다.",
+      "example": "한 번도 본 적 없는 외국어 번역이나 생소한 형식의 글 요약을 추가 학습 없이 곧바로 해내는 것과 같습니다."
+    },
+    {
+      "term": "API",
+      "full_name": "Application Programming Interface",
+      "korean": "응용 프로그램 프로그래밍 인터페이스",
+      "explanation": "서로 다른 소프트웨어 시스템이나 서비스가 서로 통신하고 데이터를 주고받을 수 있도록 만든 표준화된 연결 통로입니다.",
+      "example": "개발자가 외부 날씨 앱을 만들 때 기상청 서버의 데이터를 가져오기 위해 API를 호출합니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1322.24,
+    "date": "2026-12-10",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-02",
+      "rate": 1327.39
+    },
+    {
+      "date": "2026-12-03",
+      "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
+    },
+    {
+      "date": "2026-12-07",
+      "rate": 1312.32
+    },
+    {
+      "date": "2026-12-08",
+      "rate": 1318.96
+    },
+    {
+      "date": "2026-12-09",
+      "rate": 1319.41
+    },
+    {
+      "date": "2026-12-10",
+      "rate": 1322.24
+    }
+  ],
+  "issues": [
+    {
+      "category": "AI 반도체",
+      "title": "엔비디아, 베라 루빈 AI 시스템 판매 대신 임대 방식으로 전환 추진",
+      "summary": "엔비디아가 대중국 칩 우회 유출을 막기 위해 베라 루빈 AI 시스템을 판매하지 않고 임대하는 방식을 도입할 계획이다.",
+      "detail": "젠슨 황 CEO는 의회 청문회와 성명을 통해 칩 밀수 및 우회 유출 우려를 해소하기 위한 전면적인 공급 및 영업 모델 개편안을 발표했다. 미국 의원들의 강도 높은 지적과 국가 안보 우려에 대응하기 위한 조치로, 향후 고성능 AI 칩의 유통 경로를 엄격히 통제하겠다는 의도를 담고 있다.",
+      "why_it_matters": "AI 하드웨어 시장의 핵심인 엔비디아의 영업 방식 변화는 글로벌 반도체 공급망과 미·중 기술 패권 경쟁에 직접적인 영향을 미치는 중대한 사안이다.",
+      "source_name": "South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeV93WVBZYUhycVZWNnFDcllPUl8yZ0hSSkFzS3VOV2ZIX3gtdVgzY21YejItNlhxSVFhdjRYY21hamJlY3lrXzU0akZRZWVRcVpIbTltWllZZXEwMGNiaGNmQVp6OTJvb3JSTmwtVFYxeHQ3NWc2TGpXVzVUWVo5MWtXUkNPcFNiOWU4SVdSbDhZeHh1SC1idDZRWmc2WnMzcVpJV1JjUjdwZG0zM1hHWmFIT0VKaUNrMkI4UdIBvAFBVV95cUxPNlRWX0E2YXI2V1Y0eXJnSHd0bW8tc1NuSjJrdHFNWmFxejcwOFhaYlN0Y3RJVDU4cUVJZXdnVV9mdU9JMWhlYVl2cXpmTEdNekdHQlZwcXpjcHpyWF9DZUo3QXhNLTJIQzRGZzZUZmZ6eDJnbDRMeW0tcTZZTW45eDQ3cVV5UU1pXzdUR21kaUxXY1VJOHVmRFVqRy1mbVQtSS1kM3FxVmFqaFhjbnVQUnJTNk1MaEtZcVRvQw?oc=5",
+      "published_date": "2026-12-11"
+    },
+    {
+      "category": "에이전트",
+      "title": "앤트로픽, 업무용 AI 에이전트 '클로드 듀엣' 정식 출시 및 대기열 폐지",
+      "summary": "앤트로픽이 연구용 프리뷰 단계를 마친 업무용 AI 에이전트 '클로드 듀엣'을 대기열 없이 150개국 이상에 공식 출시했다.",
+      "detail": "클로드 듀엣은 기업 사용자들을 위한 능동형 AI 에이전트로, 그동안 제한적으로 제공되던 연구용 프리뷰를 종료하고 전 세계 시장으로 서비스를 본격 확대했다. 이와 함께 앤트로픽은 최근 AI R&D 안전성 평가 및 위험 관리 체계에 대한 업데이트 내용도 함께 공개했다.",
+      "why_it_matters": "생성형 AI가 단순 챗봇을 넘어 실제 업무를 능동적으로 수행하는 에이전트 형태로 기업 시장에 빠르게 확산되고 있음을 보여준다.",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+      "published_date": "2026-12-10"
+    },
+    {
+      "category": "새 모델/제품",
+      "title": "구글, 저렴하고 정확도 높은 '제미나이 트랜스크라이브 1' 및 라이브 모델 공개",
+      "summary": "구글이 93개 언어의 오디오 전사 및 화자 식별 기능을 갖춘 신규 음성 인식 AI 모델 '제미나이 트랜스크라이브 1'을 출시했다.",
+      "detail": "이번에 공개된 모델은 더 낮은 가격과 줄어든 오류율을 특징으로 하며, 앱과 서비스 전반에 직접 통합되어 작동한다. 유튜브 자막 품질 개선 및 사용자의 음성 인식 정확도를 높이는 데 기여할 것으로 기대된다.",
+      "why_it_matters": "음성 AI 및 다국어 텍스트 변환 기술의 비용 효율성과 정확도가 향상되면서, 다양한 디바이스와 미디어 서비스로의 적용이 가속화되고 있다.",
+      "source_name": "The Decoder",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjd2T1FTeWlzVl81Q0JWTnFjc1VhajM4SlNjZ1FkQ1JLMEVhSXJ0N0J3QnlfRzUzanZrT0tfeElHdC1jUEZsbW1mYlVhRVI1cnZ2Y2VjclVnajlWYTljblVOR3FtOHR6ZWNoc0pyT0wyeUducTZqWXlqUGRPRUpIWFB5THlUbnRQUzhFc0x6RG1jR1VZbzhhS1lRNTBDMlo3dWwxN3V2YTFRMHZjZ1dlN3M4WlRmYy1wUGtYVERQcGJ4dw?oc=5",
+      "published_date": "2026-12-10"
+    },
+    {
+      "category": "온디바이스 AI",
+      "title": "카카오, 텍스트·이미지·음성 통합 온디바이스 AI 모델 '카나나' 공개",
+      "summary": "카카오가 텍스트, 이미지, 음성을 통합하여 처리할 수 있는 온디바이스 AI 모델 '카나나'를 새롭게 선보였다.",
+      "detail": "이번에 공개된 카나나는 기기 자체에서 구동되는 온디바이스 AI 환경을 지원하며, 멀티모달 능력을 결합해 사용자 경험을 확장하는 데 초점을 맞췄다. 최근 PC 및 모바일 제조사들을 중심으로 온디바이스 AI 도입이 활발해지는 흐름과 맥을 같이 한다.",
+      "why_it_matters": "클라우드 의존도를 낮추고 모바일 기기에서 직접 멀티모달 AI를 구동하는 기술 국산화 및 상용화 사례로서 의미가 크다.",
+      "source_name": "디지털투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmJaMjZwS3k3MnN6UjR6UXpoY1NmdVdTS3JmNTNKSTlBa3gwLUEyRzNjLTNud0ZGMWpxRVp5bC1IM1N0LW9KLXZmWEJVQUtkS0hrclVZaDdoQ0RYbmF0NXhVS3VWVENpNnhISmh6cWZTTGRQZ1d0bnpTVmdQdTluUEh1NjFVRnU3SWk1XzZUX0JRVllVeVFtc1pGMG9IOXpRMkN3cDVKQVg1dVMtUi1LX1JsQWxnR3F3eTRZ?oc=5",
+      "published_date": "2026-12-11"
+    },
+    {
+      "category": "주요 연구",
+      "title": "구글 딥마인드, 세포 내부 배선 지도화하는 '알파폴드 키놈' 발표",
+      "summary": "구글 딥마인드가 세포의 내부 신호 전달 체계를 매핑하는 신규 단백질 구조 연구 성과 '알파폴드 키놈'을 공개했다.",
+      "detail": "알파폴드의 기술적 성과를 바탕으로 세포 내 키놈(kinome)의 복잡한 구조와 작동 방식을 상세히 분석할 수 있는 기반을 마련했다. 생명과학 및 신약 개발 분야에서 단백질 상호작용을 이해하는 데 중요한 진전을 이뤘다.",
+      "why_it_matters": "AI가 단순 텍스트나 코딩을 넘어 생명과학의 근본적인 난제를 해결하고 신약 개발 등 실질적인 바이오 연구에 기여하는 대표적인 사례다.",
+      "source_name": "Google DeepMind",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5",
+      "published_date": "2026-12-10"
+    }
+  ]
+}
