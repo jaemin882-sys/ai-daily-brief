@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "20:30 KST",
+  "date": "2026-12-12",
+  "updated_at": "20:48 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "엔비디아가 대중국 수출 통제 우려 대응을 위해 판매 방식 전면 개편 및 대여 모델 도입을 추진하고 있으며, 앤트로픽과 구글 등 주요 AI 기업들의 신제품 및 에이전트 서비스 출시가 이어지고 있습니다.",
+  "daily_summary": "엔비디아가 중국 우회 수출을 막기 위해 칩 판매에서 대여 방식으로 사업 모델을 전면 전환했으며, 주요 빅테크 기업들의 새로운 AI 모델 출시와 보안 관련 움직임이 이어지고 있습니다.",
   "ai_terms": [
     {
-      "term": "Multimodality",
-      "full_name": "Multimodality",
-      "korean": "멀티모달",
-      "explanation": "텍스트, 이미지, 음성 등 서로 다른 형태의 데이터를 동시에 이해하고 처리할 수 있는 인공지능 기술입니다.",
-      "example": "사용자가 스마트폰에 말로 질문하면서 사진을 보여주면 AI가 이를 동시에 인식하고 답변합니다."
+      "term": "NPU",
+      "full_name": "Neural Processing Unit",
+      "korean": "신경망 처리 장치",
+      "explanation": "인공지능의 핵심인 딥러닝 연산에 최적화되어 복잡한 계산을 아주 빠르게 처리할 수 있도록 설계된 전용 반도체입니다. 일반 컴퓨터 두뇌보다 AI 학습과 실행을 훨씬 적은 전력으로 효율적으로 해낼 수 있습니다.",
+      "example": "최신 스마트폰이 인터넷 연결 없이도 사진 속 인물을 실시간으로 인식하고 음성을 바로 번역할 수 있는 것은 내부에 NPU가 탑재되어 있기 때문입니다."
     },
     {
       "term": "Zero-shot Learning",
       "full_name": "Zero-shot Learning",
       "korean": "제로샷 학습",
-      "explanation": "인공지능이 사전에 특정 작업에 대한 별도의 훈련 데이터를 전혀 학습하지 않고도, 기존에 가진 지식을 바탕으로 새로운 지시를 곧바로 수행하는 능력입니다.",
-      "example": "한 번도 본 적 없는 외국어 번역이나 생소한 형식의 글 요약을 추가 학습 없이 곧바로 해내는 것과 같습니다."
+      "explanation": "인공지능이 특정 작업이나 사물에 대해 따로 정답을 배우는 사전 학습이나 훈련을 전혀 받지 않은 상태에서도, 기존에 가진 지식을 바탕으로 즉석에서 문제를 해결하는 능력입니다.",
+      "example": "한 번도 본 적 없는 새로운 동물 사진을 보여주었을 때, AI가 따로 교육받지 않았어도 그 동물의 특징을 유추해 올바른 이름을 맞히는 것과 같습니다."
     },
     {
       "term": "API",
       "full_name": "Application Programming Interface",
       "korean": "응용 프로그램 프로그래밍 인터페이스",
-      "explanation": "서로 다른 소프트웨어 시스템이나 서비스가 서로 통신하고 데이터를 주고받을 수 있도록 만든 표준화된 연결 통로입니다.",
-      "example": "개발자가 외부 날씨 앱을 만들 때 기상청 서버의 데이터를 가져오기 위해 API를 호출합니다."
+      "explanation": "서로 다른 소프트웨어 시스템이나 서비스끼리 서로 대화하고 기능을 주고받을 수 있도록 만들어진 일종의 통신 규칙이자 연결 통로입니다.",
+      "example": "스마트폰 날씨 앱이 자체적으로 날씨를 측정하지 않고, 기상청 컴퓨터의 API를 통해 실시간 날씨 정보를 받아와 화면에 보여주는 방식입니다."
     }
   ],
   "exchange_rate": {
-    "usd_krw": 1322.24,
-    "date": "2026-12-10",
+    "usd_krw": 1325.5,
+    "date": "2026-12-11",
     "source": "Frankfurter"
   },
   "exchange_rate_history": [
-    {
-      "date": "2026-12-02",
-      "rate": 1327.39
-    },
     {
       "date": "2026-12-03",
       "rate": 1321.5
@@ -63,58 +59,62 @@
     {
       "date": "2026-12-10",
       "rate": 1322.24
+    },
+    {
+      "date": "2026-12-11",
+      "rate": 1325.5
     }
   ],
   "issues": [
     {
       "category": "AI 반도체",
-      "title": "엔비디아, 베라 루빈 AI 시스템 판매 대신 임대 방식으로 전환 추진",
-      "summary": "엔비디아가 대중국 칩 우회 유출을 막기 위해 베라 루빈 AI 시스템을 판매하지 않고 임대하는 방식을 도입할 계획이다.",
-      "detail": "젠슨 황 CEO는 의회 청문회와 성명을 통해 칩 밀수 및 우회 유출 우려를 해소하기 위한 전면적인 공급 및 영업 모델 개편안을 발표했다. 미국 의원들의 강도 높은 지적과 국가 안보 우려에 대응하기 위한 조치로, 향후 고성능 AI 칩의 유통 경로를 엄격히 통제하겠다는 의도를 담고 있다.",
-      "why_it_matters": "AI 하드웨어 시장의 핵심인 엔비디아의 영업 방식 변화는 글로벌 반도체 공급망과 미·중 기술 패권 경쟁에 직접적인 영향을 미치는 중대한 사안이다.",
-      "source_name": "South China Morning Post",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeV93WVBZYUhycVZWNnFDcllPUl8yZ0hSSkFzS3VOV2ZIX3gtdVgzY21YejItNlhxSVFhdjRYY21hamJlY3lrXzU0akZRZWVRcVpIbTltWllZZXEwMGNiaGNmQVp6OTJvb3JSTmwtVFYxeHQ3NWc2TGpXVzVUWVo5MWtXUkNPcFNiOWU4SVdSbDhZeHh1SC1idDZRWmc2WnMzcVpJV1JjUjdwZG0zM1hHWmFIT0VKaUNrMkI4UdIBvAFBVV95cUxPNlRWX0E2YXI2V1Y0eXJnSHd0bW8tc1NuSjJrdHFNWmFxejcwOFhaYlN0Y3RJVDU4cUVJZXdnVV9mdU9JMWhlYVl2cXpmTEdNekdHQlZwcXpjcHpyWF9DZUo3QXhNLTJIQzRGZzZUZmZ6eDJnbDRMeW0tcTZZTW45eDQ3cVV5UU1pXzdUR21kaUxXY1VJOHVmRFVqRy1mbVQtSS1kM3FxVmFqaFhjbnVQUnJTNk1MaEtZcVRvQw?oc=5",
-      "published_date": "2026-12-11"
+      "title": "엔비디아, 대중국 반도체 밀반출 차단 위해 '판매' 대신 '대여' 모델 도입",
+      "summary": "엔비디아가 첨단 AI 칩의 불법 우회 수출을 막기 위해 베라 루빈(Vera Rubin) 등 차세대 칩부터 판매 방식을 폐지하고 대여(리스) 모델을 도입합니다.",
+      "detail": "최근 엔비디아 칩이 제3국을 통해 중국으로 밀반출되는 사건들이 적발되면서, 엔비디아는 칩의 수명 주기가 끝날 때까지 소유권을 유지하는 전 과정 컴플라이언스 비즈니스 모델로 전환하기로 했습니다. 이는 지역 클라우드 제공업체 등에 칩을 직접 파는 대신 빌려주는 방식으로, 중국의 접근을 원천 차단하겠다는 조치입니다.",
+      "why_it_matters": "글로벌 AI 컴퓨팅 시장을 독점한 엔비디아가 국가 안보 및 수출 통제 규제에 대응하기 위해 비즈니스 구조 자체를 바꾼 중요한 사건으로, 향후 글로벌 AI 하드웨어 유통 질서에 큰 영향을 미칠 것입니다.",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
+      "published_date": "Sat, 12 Dec 2026 17:49:54 GMT"
     },
     {
-      "category": "에이전트",
-      "title": "앤트로픽, 업무용 AI 에이전트 '클로드 듀엣' 정식 출시 및 대기열 폐지",
-      "summary": "앤트로픽이 연구용 프리뷰 단계를 마친 업무용 AI 에이전트 '클로드 듀엣'을 대기열 없이 150개국 이상에 공식 출시했다.",
-      "detail": "클로드 듀엣은 기업 사용자들을 위한 능동형 AI 에이전트로, 그동안 제한적으로 제공되던 연구용 프리뷰를 종료하고 전 세계 시장으로 서비스를 본격 확대했다. 이와 함께 앤트로픽은 최근 AI R&D 안전성 평가 및 위험 관리 체계에 대한 업데이트 내용도 함께 공개했다.",
-      "why_it_matters": "생성형 AI가 단순 챗봇을 넘어 실제 업무를 능동적으로 수행하는 에이전트 형태로 기업 시장에 빠르게 확산되고 있음을 보여준다.",
-      "source_name": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
-      "published_date": "2026-12-10"
+      "category": "OpenAI",
+      "title": "오픈에이아이(OpenAI), 차세대 플래그십 모델 'GPT-6.3 아스트라(Astra)' 공개",
+      "summary": "오픈에이아이가 엔트로픽 등 경쟁사에 대응하기 위해 새로운 플래그십 AI 모델인 'GPT-6.3 아스트라'를 전격 출시했습니다.",
+      "detail": "직전 모델에 대한 다소 미온적인 시장 반응을 극복하고 경쟁 우위를 점하기 위해 개발된 이번 모델은 시스템 카드와 함께 공개되었습니다. 동시에 오픈에이아이는 2027년 초 상장을 목표로 재정비와 신제품 출시를 가속화하고 있습니다.",
+      "why_it_matters": "치열해지는 생성형 AI 시장에서 주도권을 유지하기 위한 빅테크 기업들의 고성능 모델 경쟁이 한층 더 격화되고 있음을 보여줍니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+      "published_date": "Sat, 12 Dec 2026 08:59:46 GMT"
     },
     {
-      "category": "새 모델/제품",
-      "title": "구글, 저렴하고 정확도 높은 '제미나이 트랜스크라이브 1' 및 라이브 모델 공개",
-      "summary": "구글이 93개 언어의 오디오 전사 및 화자 식별 기능을 갖춘 신규 음성 인식 AI 모델 '제미나이 트랜스크라이브 1'을 출시했다.",
-      "detail": "이번에 공개된 모델은 더 낮은 가격과 줄어든 오류율을 특징으로 하며, 앱과 서비스 전반에 직접 통합되어 작동한다. 유튜브 자막 품질 개선 및 사용자의 음성 인식 정확도를 높이는 데 기여할 것으로 기대된다.",
-      "why_it_matters": "음성 AI 및 다국어 텍스트 변환 기술의 비용 효율성과 정확도가 향상되면서, 다양한 디바이스와 미디어 서비스로의 적용이 가속화되고 있다.",
-      "source_name": "The Decoder",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjd2T1FTeWlzVl81Q0JWTnFjc1VhajM4SlNjZ1FkQ1JLMEVhSXJ0N0J3QnlfRzUzanZrT0tfeElHdC1jUEZsbW1mYlVhRVI1cnZ2Y2VjclVnajlWYTljblVOR3FtOHR6ZWNoc0pyT0wyeUducTZqWXlqUGRPRUpIWFB5THlUbnRQUzhFc0x6RG1jR1VZbzhhS1lRNTBDMlo3dWwxN3V2YTFRMHZjZ1dlN3M4WlRmYy1wUGtYVERQcGJ4dw?oc=5",
-      "published_date": "2026-12-10"
+      "category": "Anthropic",
+      "title": "엔트로픽, 선제적 AI 에이전트 '클로드 듀엣(Claude Duet)' 대기열 해제 및 글로벌 출시",
+      "summary": "엔트로픽이 사용자 대기열을 전면 해제하고 선제적 성격의 AI 에이전트 '클로드 듀엣' 서비스를 150개 이상 국가로 확대했습니다.",
+      "detail": "클로드 듀엣은 사용자를 능동적으로 돕는 에이전트 서비스로 출시되었으나, 별도의 독립 앱 형태로 제공되는 점에 대해 일부 사용자들 사이에서 선호도가 엇갈리고 있습니다. 또한 내부 메모리 편집 및 모델의 안전성 연구와 관련해 다양한 해석과 논쟁이 함께 보도되었습니다.",
+      "why_it_matters": "단순 질의응답을 넘어 사용자의 업무를 스스로 보조하는 'AI 에이전트' 분야의 상용화와 글로벌 서비스 경쟁이 본격화되고 있음을 나타냅니다.",
+      "source_name": "TechRadar",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
+      "published_date": "Fri, 11 Dec 2026 17:24:29 GMT"
     },
     {
-      "category": "온디바이스 AI",
-      "title": "카카오, 텍스트·이미지·음성 통합 온디바이스 AI 모델 '카나나' 공개",
-      "summary": "카카오가 텍스트, 이미지, 음성을 통합하여 처리할 수 있는 온디바이스 AI 모델 '카나나'를 새롭게 선보였다.",
-      "detail": "이번에 공개된 카나나는 기기 자체에서 구동되는 온디바이스 AI 환경을 지원하며, 멀티모달 능력을 결합해 사용자 경험을 확장하는 데 초점을 맞췄다. 최근 PC 및 모바일 제조사들을 중심으로 온디바이스 AI 도입이 활발해지는 흐름과 맥을 같이 한다.",
-      "why_it_matters": "클라우드 의존도를 낮추고 모바일 기기에서 직접 멀티모달 AI를 구동하는 기술 국산화 및 상용화 사례로서 의미가 크다.",
-      "source_name": "디지털투데이",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmJaMjZwS3k3MnN6UjR6UXpoY1NmdVdTS3JmNTNKSTlBa3gwLUEyRzNjLTNud0ZGMWpxRVp5bC1IM1N0LW9KLXZmWEJVQUtkS0hrclVZaDdoQ0RYbmF0NXhVS3VWVENpNnhISmh6cWZTTGRQZ1d0bnpTVmdQdTluUEh1NjFVRnU3SWk1XzZUX0JRVllVeVFtc1pGMG9IOXpRMkN3cDVKQVg1dVMtUi1LX1JsQWxnR3F3eTRZ?oc=5",
-      "published_date": "2026-12-11"
+      "category": "Google",
+      "title": "구글, 개인 및 팀 업무 자동화 위한 '제미나이 미니(Mini) 에이전트' 공개",
+      "summary": "구글이 반복적이고 소규모인 업무 작업을 처리할 수 있는 경량형 AI 에이전트 '제미나이 미니'를 새롭게 선보였습니다.",
+      "detail": "이번에 공개된 미니 에이전트는 일상적인 개인 업무부터 팀 단위의 반복 작업을 효율적으로 수행하도록 설계되었습니다. 구글은 이를 통해 모바일 및 서비스 전반에서 제미나이의 활용 범위를 더욱 넓혀가고 있습니다.",
+      "why_it_matters": "복잡하고 거대한 작업뿐만 아니라 일상의 사소하고 반복적인 업무까지 AI 에이전트가 침투하여 생산성을 높이는 실용적 단계로 진입하고 있음을 보여줍니다.",
+      "source_name": "Computerworld",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0w1bUlHQ0ctMVREeGpkaU5mXzE2MklGZ1NyR0syMzluRzIxMTJNRDUxRG1CbVpwVkJuM09kd3gzVmFYVWFpeG5ERGp2MmI5dzBJd3N1TnBISXJYLWl5MDRIYm5yWTk3N2JVWjdYRVQzSXZUSU5hM3NZMVFGcXcxZXlKZC1BYlFZWUVZTTQxRHlMZVVrSGhPb1JUWjc5Zy00SkxCR1ctdm9vQmUxMkFDaHBB?oc=5",
+      "published_date": "Fri, 11 Dec 2026 20:13:57 GMT"
     },
     {
-      "category": "주요 연구",
-      "title": "구글 딥마인드, 세포 내부 배선 지도화하는 '알파폴드 키놈' 발표",
-      "summary": "구글 딥마인드가 세포의 내부 신호 전달 체계를 매핑하는 신규 단백질 구조 연구 성과 '알파폴드 키놈'을 공개했다.",
-      "detail": "알파폴드의 기술적 성과를 바탕으로 세포 내 키놈(kinome)의 복잡한 구조와 작동 방식을 상세히 분석할 수 있는 기반을 마련했다. 생명과학 및 신약 개발 분야에서 단백질 상호작용을 이해하는 데 중요한 진전을 이뤘다.",
-      "why_it_matters": "AI가 단순 텍스트나 코딩을 넘어 생명과학의 근본적인 난제를 해결하고 신약 개발 등 실질적인 바이오 연구에 기여하는 대표적인 사례다.",
-      "source_name": "Google DeepMind",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5",
-      "published_date": "2026-12-10"
+      "category": "정책/규제",
+      "title": "미국 정부, AI 위협으로부터 사이버 보안 강화하는 대통령 각서 서명",
+      "summary": "미국 정부가 인공지능 기술로 인해 증가하는 사이버 보안 위협에 대응하기 위한 공식 각서에 서명했습니다.",
+      "detail": "급격히 고도화되는 AI 기술이 악용될 수 있는 잠재적 사이버 위협에 선제적으로 대처하기 위한 국가 차원의 조치입니다. 최근 AI 모델의 코드 생성 능력 및 보안 취약점 악용 우려가 커지는 상황에서 정책적 대응의 중요성이 부각되고 있습니다.",
+      "why_it_matters": "AI 기술 발전에 비례해 커지는 안보 및 사이버 위협에 대해 주요 국가들이 규제와 방어 체계를 정비하는 핵심 흐름을 대변합니다.",
+      "source_name": "Anadolu Ajansı",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajllTkx2R05LWmRJQzNNWXg0ODRqZEk1bHVJNkZ2NE81dXRkaTA3VjBWVUdXcEZ0cW5SbS1ubkhQSXY0c2pUTnV0c1RQblFoNWstZldKTUNmNkllbThDQUNHbElIVEMxTnlUYXVsaTZvN2pQam1kcmV0QkhtZkNnNm5xbFVVcjdqbEFXSmZ4VFhhZzFmXy1sdlJtTGFxODQzNmpRcmFwRzFoQl9seXMw?oc=5",
+      "published_date": "Sat, 12 Dec 2026 07:39:02 GMT"
     }
   ]
 }

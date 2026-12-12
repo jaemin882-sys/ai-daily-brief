@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "20:48 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "엔비디아가 중국 우회 수출을 막기 위해 칩 판매에서 대여 방식으로 사업 모델을 전면 전환했으며, 주요 빅테크 기업들의 새로운 AI 모델 출시와 보안 관련 움직임이 이어지고 있습니다.",
+  "ai_terms": [
+    {
+      "term": "NPU",
+      "full_name": "Neural Processing Unit",
+      "korean": "신경망 처리 장치",
+      "explanation": "인공지능의 핵심인 딥러닝 연산에 최적화되어 복잡한 계산을 아주 빠르게 처리할 수 있도록 설계된 전용 반도체입니다. 일반 컴퓨터 두뇌보다 AI 학습과 실행을 훨씬 적은 전력으로 효율적으로 해낼 수 있습니다.",
+      "example": "최신 스마트폰이 인터넷 연결 없이도 사진 속 인물을 실시간으로 인식하고 음성을 바로 번역할 수 있는 것은 내부에 NPU가 탑재되어 있기 때문입니다."
+    },
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "인공지능이 특정 작업이나 사물에 대해 따로 정답을 배우는 사전 학습이나 훈련을 전혀 받지 않은 상태에서도, 기존에 가진 지식을 바탕으로 즉석에서 문제를 해결하는 능력입니다.",
+      "example": "한 번도 본 적 없는 새로운 동물 사진을 보여주었을 때, AI가 따로 교육받지 않았어도 그 동물의 특징을 유추해 올바른 이름을 맞히는 것과 같습니다."
+    },
+    {
+      "term": "API",
+      "full_name": "Application Programming Interface",
+      "korean": "응용 프로그램 프로그래밍 인터페이스",
+      "explanation": "서로 다른 소프트웨어 시스템이나 서비스끼리 서로 대화하고 기능을 주고받을 수 있도록 만들어진 일종의 통신 규칙이자 연결 통로입니다.",
+      "example": "스마트폰 날씨 앱이 자체적으로 날씨를 측정하지 않고, 기상청 컴퓨터의 API를 통해 실시간 날씨 정보를 받아와 화면에 보여주는 방식입니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1325.5,
+    "date": "2026-12-11",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-03",
+      "rate": 1321.5
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 1319.85
+    },
+    {
+      "date": "2026-12-07",
+      "rate": 1312.32
+    },
+    {
+      "date": "2026-12-08",
+      "rate": 1318.96
+    },
+    {
+      "date": "2026-12-09",
+      "rate": 1319.41
+    },
+    {
+      "date": "2026-12-10",
+      "rate": 1322.24
+    },
+    {
+      "date": "2026-12-11",
+      "rate": 1325.5
+    }
+  ],
+  "issues": [
+    {
+      "category": "AI 반도체",
+      "title": "엔비디아, 대중국 반도체 밀반출 차단 위해 '판매' 대신 '대여' 모델 도입",
+      "summary": "엔비디아가 첨단 AI 칩의 불법 우회 수출을 막기 위해 베라 루빈(Vera Rubin) 등 차세대 칩부터 판매 방식을 폐지하고 대여(리스) 모델을 도입합니다.",
+      "detail": "최근 엔비디아 칩이 제3국을 통해 중국으로 밀반출되는 사건들이 적발되면서, 엔비디아는 칩의 수명 주기가 끝날 때까지 소유권을 유지하는 전 과정 컴플라이언스 비즈니스 모델로 전환하기로 했습니다. 이는 지역 클라우드 제공업체 등에 칩을 직접 파는 대신 빌려주는 방식으로, 중국의 접근을 원천 차단하겠다는 조치입니다.",
+      "why_it_matters": "글로벌 AI 컴퓨팅 시장을 독점한 엔비디아가 국가 안보 및 수출 통제 규제에 대응하기 위해 비즈니스 구조 자체를 바꾼 중요한 사건으로, 향후 글로벌 AI 하드웨어 유통 질서에 큰 영향을 미칠 것입니다.",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
+      "published_date": "Sat, 12 Dec 2026 17:49:54 GMT"
+    },
+    {
+      "category": "OpenAI",
+      "title": "오픈에이아이(OpenAI), 차세대 플래그십 모델 'GPT-6.3 아스트라(Astra)' 공개",
+      "summary": "오픈에이아이가 엔트로픽 등 경쟁사에 대응하기 위해 새로운 플래그십 AI 모델인 'GPT-6.3 아스트라'를 전격 출시했습니다.",
+      "detail": "직전 모델에 대한 다소 미온적인 시장 반응을 극복하고 경쟁 우위를 점하기 위해 개발된 이번 모델은 시스템 카드와 함께 공개되었습니다. 동시에 오픈에이아이는 2027년 초 상장을 목표로 재정비와 신제품 출시를 가속화하고 있습니다.",
+      "why_it_matters": "치열해지는 생성형 AI 시장에서 주도권을 유지하기 위한 빅테크 기업들의 고성능 모델 경쟁이 한층 더 격화되고 있음을 보여줍니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+      "published_date": "Sat, 12 Dec 2026 08:59:46 GMT"
+    },
+    {
+      "category": "Anthropic",
+      "title": "엔트로픽, 선제적 AI 에이전트 '클로드 듀엣(Claude Duet)' 대기열 해제 및 글로벌 출시",
+      "summary": "엔트로픽이 사용자 대기열을 전면 해제하고 선제적 성격의 AI 에이전트 '클로드 듀엣' 서비스를 150개 이상 국가로 확대했습니다.",
+      "detail": "클로드 듀엣은 사용자를 능동적으로 돕는 에이전트 서비스로 출시되었으나, 별도의 독립 앱 형태로 제공되는 점에 대해 일부 사용자들 사이에서 선호도가 엇갈리고 있습니다. 또한 내부 메모리 편집 및 모델의 안전성 연구와 관련해 다양한 해석과 논쟁이 함께 보도되었습니다.",
+      "why_it_matters": "단순 질의응답을 넘어 사용자의 업무를 스스로 보조하는 'AI 에이전트' 분야의 상용화와 글로벌 서비스 경쟁이 본격화되고 있음을 나타냅니다.",
+      "source_name": "TechRadar",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5",
+      "published_date": "Fri, 11 Dec 2026 17:24:29 GMT"
+    },
+    {
+      "category": "Google",
+      "title": "구글, 개인 및 팀 업무 자동화 위한 '제미나이 미니(Mini) 에이전트' 공개",
+      "summary": "구글이 반복적이고 소규모인 업무 작업을 처리할 수 있는 경량형 AI 에이전트 '제미나이 미니'를 새롭게 선보였습니다.",
+      "detail": "이번에 공개된 미니 에이전트는 일상적인 개인 업무부터 팀 단위의 반복 작업을 효율적으로 수행하도록 설계되었습니다. 구글은 이를 통해 모바일 및 서비스 전반에서 제미나이의 활용 범위를 더욱 넓혀가고 있습니다.",
+      "why_it_matters": "복잡하고 거대한 작업뿐만 아니라 일상의 사소하고 반복적인 업무까지 AI 에이전트가 침투하여 생산성을 높이는 실용적 단계로 진입하고 있음을 보여줍니다.",
+      "source_name": "Computerworld",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0w1bUlHQ0ctMVREeGpkaU5mXzE2MklGZ1NyR0syMzluRzIxMTJNRDUxRG1CbVpwVkJuM09kd3gzVmFYVWFpeG5ERGp2MmI5dzBJd3N1TnBISXJYLWl5MDRIYm5yWTk3N2JVWjdYRVQzSXZUSU5hM3NZMVFGcXcxZXlKZC1BYlFZWUVZTTQxRHlMZVVrSGhPb1JUWjc5Zy00SkxCR1ctdm9vQmUxMkFDaHBB?oc=5",
+      "published_date": "Fri, 11 Dec 2026 20:13:57 GMT"
+    },
+    {
+      "category": "정책/규제",
+      "title": "미국 정부, AI 위협으로부터 사이버 보안 강화하는 대통령 각서 서명",
+      "summary": "미국 정부가 인공지능 기술로 인해 증가하는 사이버 보안 위협에 대응하기 위한 공식 각서에 서명했습니다.",
+      "detail": "급격히 고도화되는 AI 기술이 악용될 수 있는 잠재적 사이버 위협에 선제적으로 대처하기 위한 국가 차원의 조치입니다. 최근 AI 모델의 코드 생성 능력 및 보안 취약점 악용 우려가 커지는 상황에서 정책적 대응의 중요성이 부각되고 있습니다.",
+      "why_it_matters": "AI 기술 발전에 비례해 커지는 안보 및 사이버 위협에 대해 주요 국가들이 규제와 방어 체계를 정비하는 핵심 흐름을 대변합니다.",
+      "source_name": "Anadolu Ajansı",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajllTkx2R05LWmRJQzNNWXg0ODRqZEk1bHVJNkZ2NE81dXRkaTA3VjBWVUdXcEZ0cW5SbS1ubkhQSXY0c2pUTnV0c1RQblFoNWstZldKTUNmNkllbThDQUNHbElIVEMxTnlUYXVsaTZvN2pQam1kcmV0QkhtZkNnNm5xbFVVcjdqbEFXSmZ4VFhhZzFmXy1sdlJtTGFxODQzNmpRcmFwRzFoQl9seXMw?oc=5",
+      "published_date": "Sat, 12 Dec 2026 07:39:02 GMT"
+    }
+  ]
+}
