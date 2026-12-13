@@ -3,8 +3,10 @@
   "updated_at": "20:48 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
-    "ok": true,
-    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+    "ok": false,
+    "message": "오늘 AI 요약 업데이트에 실패해 마지막 정상 한국어 브리핑을 표시하고 있습니다.",
+    "failed_at": "2026-12-13 18:35 KST",
+    "error": "모든 Gemini 모델 호출에 실패했습니다. | gemini-2.5-flash: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   },
   "daily_summary": "엔비디아가 중국 우회 수출을 막기 위해 칩 판매에서 대여 방식으로 사업 모델을 전면 전환했으며, 주요 빅테크 기업들의 새로운 AI 모델 출시와 보안 관련 움직임이 이어지고 있습니다.",
   "ai_terms": [
