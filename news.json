@@ -3,8 +3,10 @@
   "updated_at": "18:56 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
-    "ok": true,
-    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+    "ok": false,
+    "message": "오늘 AI 요약 업데이트에 실패해 마지막 정상 한국어 브리핑을 표시하고 있습니다.",
+    "failed_at": "2026-12-16 01:01 KST",
+    "error": "모든 Gemini 모델 호출에 실패했습니다. | gemini-2.5-flash: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | gemini-3.6-flash: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   },
   "daily_summary": "OpenAI가 새로운 모델인 GPT-6.3 Astra를 출시하고 기업 가치가 반등했으며, 안트로픽(Anthropic) 모델의 안전성 검토 및 자율 행동 관련 보고서가 주목을 받았습니다. 또한 한국이 외국산에 맞서는 무료 자체 AI 서비스 출시를 예고하는 등 주요 AI 기업과 국가들의 움직임이 활발했습니다.",
   "ai_terms": [
@@ -31,19 +33,11 @@
     }
   ],
   "exchange_rate": {
-    "usd_krw": 1325.5,
-    "date": "2026-12-11",
+    "usd_krw": 1341.55,
+    "date": "2026-12-15",
     "source": "Frankfurter"
   },
   "exchange_rate_history": [
-    {
-      "date": "2026-12-03",
-      "rate": 1321.5
-    },
-    {
-      "date": "2026-12-04",
-      "rate": 1319.85
-    },
     {
       "date": "2026-12-07",
       "rate": 1312.32
@@ -63,6 +57,14 @@
     {
       "date": "2026-12-11",
       "rate": 1325.5
+    },
+    {
+      "date": "2026-12-14",
+      "rate": 1325.38
+    },
+    {
+      "date": "2026-12-15",
+      "rate": 1341.55
     }
   ],
   "issues": [
