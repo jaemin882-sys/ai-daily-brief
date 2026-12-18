@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "10:23 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "엔비디아 AI 칩 수출을 둘러싼 미국 상원 청문회가 열렸고, 앤스로픽은 생물학 연구를 위한 대규모 가설 카탈로그와 보조금을 발표했습니다. 또한 오픈AI의 모델 학습 관련 저작권 소송과 구글의 아동 프라이버시 관련 규제 소식이 이어졌습니다.",
+  "ai_terms": [
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "AI가 특정 작업에 대한 별도의 사전 학습이나 예시 없이도, 이전에 배운 일반적인 지식을 바탕으로 처음 보는 지시를 곧바로 수행하는 능력입니다.",
+      "example": "ChatGPT에게 단 한 번도 번역 예시를 주지 않고 '이 문장을 프랑스어로 바꿔줘'라고 했을 때 곧바로 번역해 내는 것과 같습니다."
+    },
+    {
+      "term": "API",
+      "full_name": "Application Programming Interface",
+      "korean": "응용 프로그램 프로그래밍 인터페이스",
+      "explanation": "서로 다른 소프트웨어나 서비스가 서로 데이터를 주고받고 소통할 수 있도록 만들어진 표준화된 연결 통로입니다.",
+      "example": "스마트폰 날씨 앱이 기상청 서버의 데이터를 가져와 화면에 보여줄 수 있는 것은 API 덕분입니다."
+    },
+    {
+      "term": "Multimodality",
+      "full_name": "Multimodality",
+      "korean": "멀티모달리티",
+      "explanation": "텍스트뿐만 아니라 이미지, 음성, 영상 등 다양한 형태의 데이터를 동시에 이해하고 처리할 수 있는 인공지능의 능력입니다.",
+      "example": "스마트폰 카메라로 수학 문제 사진을 찍어 올리면서 음성으로 풀이 과정을 물어보고 텍스트로 설명을 받는 것입니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1344.58,
+    "date": "2026-12-17",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-09",
+      "rate": 1319.41
+    },
+    {
+      "date": "2026-12-10",
+      "rate": 1322.24
+    },
+    {
+      "date": "2026-12-11",
+      "rate": 1325.5
+    },
+    {
+      "date": "2026-12-14",
+      "rate": 1325.38
+    },
+    {
+      "date": "2026-12-15",
+      "rate": 1341.55
+    },
+    {
+      "date": "2026-12-16",
+      "rate": 1351.5
+    },
+    {
+      "date": "2026-12-17",
+      "rate": 1344.58
+    }
+  ],
+  "issues": [
+    {
+      "category": "Anthropic",
+      "title": "앤스로픽, 생물학 AI 가설 카탈로그 '클로드 코젝처스'와 최대 1억 달러 지원금 발표",
+      "summary": "앤스로픽은 AI 에이전트가 생성한 생물학적 연구 가설을 모은 오픈 카탈로그를 공개하고, 이를 검증할 과학자들에게 최대 1억 달러의 보조금을 지원한다고 밝혔습니다.",
+      "detail": "앤스로픽의 AI 모델과 에이전트가 방대한 유전 및 생물학 데이터를 분석해 도출한 수만 가지의 가설과 표적을 정리한 카탈로그를 공개했습니다. 과학자들이 이를 실제로 실험하고 검증할 수 있도록 대규모 연구 지원금 프로그램도 함께 가동하여 AI 기반 과학 연구의 실증을 촉진하려 합니다.",
+      "why_it_matters": "단순한 텍스트 생성을 넘어 AI가 실제 과학적 발견과 생물학 연구에 직접 기여할 수 있는 구체적인 단계를 제시했다는 점에서 의미가 큽니다.",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
+      "published_date": "2026-12-17"
+    },
+    {
+      "category": "AI 반도체/정책",
+      "title": "미 상원 청문회에서 엔비디아 AI 칩 중국 수출 제한 책임을 두고 격돌",
+      "summary": "하워드 루트닉 상무장관이 참석한 미 상원 청문회에서 엔비디아 AI 칩의 대중국 수출 관리 부실을 두고 의원들과 장관 간의 공방이 벌어졌습니다.",
+      "detail": "약 3시간 동안 진행된 격렬한 청문회에서 의원들은 엔비디아 AI 칩이 중국 기업들로 흘러 들어가는 과정의 관리 실패를 추궁했습니다. 루트닉 장관은 이에 대해 책임을 회피하려는 태도를 보여 논란이 되었으며, 미중 기술 패권 경쟁 속 반도체 통제 정책의 허점이 다시 도마 위에 올랐습니다.",
+      "why_it_matters": "AI 반도체 수출 통제는 전 세계 AI 생태계의 패권을 좌우하는 핵심 사안으로, 정부의 규제 집행력과 정책 리스크를 직접적으로 보여줍니다.",
+      "source_name": "AP News",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "published_date": "2026-12-17"
+    },
+    {
+      "category": "OpenAI",
+      "title": "뉴스위크, AI 모델 무단 학습 혐의로 오프AI 상대로 집단소송 제기",
+      "summary": "시사주간지 뉴스위크가 자사 저널리즘 콘텐츠를 무단으로 수집해 AI 모델 학습에 사용했다며 오픈AI를 상대로 집단소송을 제기했습니다.",
+      "detail": "뉴스위크는 워싱턴포스트 등 주요 언론의 보도를 통해 알려진 바와 같이, 오픈AI가 저작권이 있는 저널리즘 기사를 허락 없이 무단 스크래핑하여 AI 모델 훈련에 사용했다고 주장했습니다. 연이은 언론사의 법적 대응은 AI 기업들의 데이터 수집 관행에 큰 타격을 주고 있습니다.",
+      "why_it_matters": "생성형 AI의 성능 향상을 위한 데이터 수집 과정에서 저작권 침해 문제가 여전히 주요 법적 리스크로 작용하고 있음을 보여줍니다.",
+      "source_name": "The Washington Post",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU09PYnBneHhZOXJBUFlqTGFFeWtCYVVjcXMzbTVlWDZWZkpsUkhqdGt6QldlU1Q4Z25VZUpZMHhkdUZlTnFjck1zdmgzMFNybGs4ZTVLSHNhNm1YTkQ3M2R2NWNBVHVhWnBlSjByd01XOFNUb0t2UDlUQUV0TzQ1TWRqTmRQQkJtUEpkM1JLdEkzS2c4bG9LenRmcmE1WnJ5RTVKWkVNSlljamc4bExSODZxVmVOaXNVTERpSUdR?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "category": "Google",
+      "title": "구글, 제미니의 아동 프라이버시 위반 관련 미 FTC와 역대 최대 10억 달러 합의",
+      "summary": "구글이 아동용 제미니 AI 서비스와 관련해 아동 프라이버시 규정을 위반한 혐의로 미국 연방거래위원회(FTC)에 역대 최대 규모인 10억 달러의 합의금을 지불하기로 했습니다.",
+      "detail": "구글은 학교와 부모들의 우려 속에서도 어린이 계정에 제미니 AI를 강제 적용한 것과 관련해 조사를 받아왔습니다. 이번 기록적인 10억 달러 규모의 FTC 합의는 아동을 대상으로 한 AI 기술 도입 시 프라이버시와 안전 규제가 얼마나 엄격하게 적용되는지를 명확히 보여줍니다.",
+      "why_it_matters": "빅테크 기업들이 미성년자를 상대로 AI 서비스를 무리하게 확장할 때 직면하게 될 규제적, 재정적 리스크의 선례가 될 것입니다.",
+      "source_name": "The Hacker News",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUy16X1RwSnVsZXM4cXF4OFVzWlJZZGdGQzBRbU51WWNuWFg5ZmpORk5OSE92eHQxR05Zd0hqUzczX0dwZWplYld2c0s4eXExeERoUnFFU2VzdVFZMlF5b1ROZ1BnbE1vRVVNWFNFZzUxcnlCeGM1RVRjejJpUWpHQU5R?oc=5",
+      "published_date": "2026-12-17"
+    },
+    {
+      "category": "연구/온디바이스",
+      "title": "MIT 연구팀, 소형 기기용 AI 모델 적응을 위한 간결한 학습 노트 방식 제안",
+      "summary": "MIT 연구진이 인공지능 모델을 소형 기기에 효율적으로 맞춤화하기 위해 학습 노트를 간결하게 유지해야 한다는 연구 결과를 발표했습니다.",
+      "detail": "스마트폰이나 웨어러블 같은 소형 디바이스에서 AI를 구동할 때 리소스 제약을 극복하기 위한 방법론을 다루고 있습니다. 방대한 데이터를 복잡하게 주입하는 대신 핵심 정보와 간결한 학습 노트를 활용해 모델을 경량화하고 최적화하는 방안을 제시했습니다.",
+      "why_it_matters": "온디바이스 AI와 엣지 컴퓨팅 시대에 하드웨어 제약이 큰 기기에서 고성능 AI를 가볍게 구동하는 데 실질적인 도움을 줄 수 있습니다.",
+      "source_name": "MIT News",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEFrVWR3MTh1azBWdTJmZ29HekFYU3l1cXZ0U2tlNlBULXlHbjVmdXRKTm9wN1RoM2JTNkRIS1BlSFg1bjcyY2lkX3RBNWM2eDMzT2lvVHd4anNNOHRDMHNwdVBnREdZUS1ZRWxxUGtPbmxmN3VGWUxZd0dlOEFXdkdYcFBpU0g2ZGNwbFZuZkM1d0RYaVFv?oc=5",
+      "published_date": "2026-12-17"
+    }
+  ]
+}
