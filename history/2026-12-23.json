@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "11:07 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "Anthropic의 신규 모델 출시 및 양자 암호 관련 연구 발표와 더불어, 각국 의회의 AI 반도체 수출 통제 법안 통과 등 규제와 모델 혁신이 동시에 대두된 하루였습니다.",
+  "ai_terms": [
+    {
+      "term": "Cross-Validation",
+      "full_name": "Cross-Validation",
+      "korean": "교차 검증",
+      "explanation": "데이터를 여러 조각으로 나누어 번갈아가며 학습과 테스트를 반복함으로써, 인공지능이 특정 데이터에만 과하게 치우치지 않고 공정하게 잘 학습되었는지 확인하는 방법입니다.",
+      "example": "학생이 시험을 볼 때 예상문제집 하나만 달달 외우지 않고 여러 모의고사를 돌아가며 풀어 실력을 검증하는 것과 같습니다."
+    },
+    {
+      "term": "Vector Database",
+      "full_name": "Vector Database",
+      "korean": "벡터 데이터베이스",
+      "explanation": "문서, 이미지, 소리 같은 복잡한 정보를 AI가 이해할 수 있는 숫자 모음(벡터) 형태로 변환하여 빠르게 저장하고 검색할 수 있게 만든 특수 데이터베이스입니다.",
+      "example": "도서관에 책을 꽂을 때 제목 글자 그대로가 아니라 책의 내용과 주제가 비슷한 것끼리 아주 가까운 위치에 모아두는 책장 시스템과 같습니다."
+    },
+    {
+      "term": "Data Drift",
+      "full_name": "Data Drift",
+      "korean": "데이터 드리프트",
+      "explanation": "시간이 흐름에 따라 사용자의 행동이나 주변 환경이 변하면서, AI가 처음에 학습했던 데이터의 성격과 실제 입력되는 데이터의 성격이 서로 달라지는 현상입니다.",
+      "example": "작년까지는 겨울 패딩이 많이 팔렸지만, 올해 갑자기 따뜻해져서 여름옷처럼 패딩 판매 패턴이 완전히 달라지는 것과 비슷합니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1338.88,
+    "date": "2026-12-22",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-14",
+      "rate": 1325.38
+    },
+    {
+      "date": "2026-12-15",
+      "rate": 1341.55
+    },
+    {
+      "date": "2026-12-16",
+      "rate": 1351.5
+    },
+    {
+      "date": "2026-12-17",
+      "rate": 1344.58
+    },
+    {
+      "date": "2026-12-18",
+      "rate": 1345.05
+    },
+    {
+      "date": "2026-12-21",
+      "rate": 1333.26
+    },
+    {
+      "date": "2026-12-22",
+      "rate": 1338.88
+    }
+  ],
+  "issues": [
+    {
+      "category": "모델 발표",
+      "title": "앤트로픽, 클로드 오푸스 5.6 및 소넷 5.6 모델 공개",
+      "summary": "앤트로픽이 최신 AI 모델인 클로드 오푸스 5.6과 소넷 5.6을 새롭게 발표했습니다.",
+      "detail": "이번 신규 모델 출시와 함께 AI의 자율성과 자기 개선 능력을 제한하는 새로운 안전장치와 프롬프트 가이드도 함께 도입되어 2027년 시장 경쟁을 예고하고 있습니다.",
+      "why_it_matters": "최신 고성능 모델의 등장과 함께 해킹 등 잠재적 위험에 대응하는 안전장치 마련이 필수가 되고 있음을 보여줍니다.",
+      "source_name": "CNET",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2s5dVlpLXMzdzFYU2w2T0xCMVBfLWYxVDVKWnhUREJoZlRlSXFZTVJORGlReVdHczVCYXI4d2FiSHdRTU1mcnJXM1cyYkU4S2dTZjFKOVZ3VDFoUndLQ2dkdy16SnBOcko3TU1TVDRDaHR5eUlodUpJblZpdjIzclVqMnlnNk5oam9sWDlyVU9GenB5cTlMcUt5X3ZVamxqcDJpMHBXT2M?oc=5",
+      "published_date": "2026-12-22"
+    },
+    {
+      "category": "정책 및 규제",
+      "title": "미국 의회, AI 칩 수출 통제 법안 통과",
+      "summary": "미국 의회가 최근 논란이 된 반도체 이슈 등의 영향으로 새로운 AI 칩 수출 통제 법안을 통과시켰습니다.",
+      "detail": "이로 인해 글로벌 AI 반도체 산업 전반이 긴장 상태에 접어들었으며, 인텔 등이 중국 시장에서의 대안적 입지를 모색하는 등 공급망 재편이 가속화되고 있습니다.",
+      "why_it_matters": "정부의 규제와 수출 통제는 전 세계 AI 하드웨어 수급과 기업들의 글로벌 전략에 직접적인 타격을 주기 때문입니다.",
+      "source_name": "Yahoo",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVNINUNKSmtmVjNhTlZ2QVFBT2pyTHAzd2ZIX0lfTGtwNU9POWU3SGJRWC1yemc5WGFBaDJkdXNZTHpGSFhzVTJpaFV0WTJpVmpSNmNtXzB1OTNNN1BiUUJZZV9RMXlXYzJ5MEdETDhmNE8tVW9YNVhVanlHOWhiVHhUYkxMcF9RWk1EUGtYWmdDTUxUcUIyWDhNVGlQdnNoOW5zNzZSLUVVTzNsaTYzMUJhWWRNYnd6dEt5Ui1vcVctZWM?oc=5",
+      "published_date": "2026-12-22"
+    },
+    {
+      "category": "보안 및 에이전트",
+      "title": "구글 딥마인드, 실시간 보안 감시 에이전트로 프롬프트 인젝션 대폭 감소",
+      "summary": "구글 딥마인드가 실시간 보안 감시 에이전트를 도입해 성공적인 프롬프트 인젝션 공격을 약 3배 가까이 줄였다고 밝혔습니다.",
+      "detail": "이번 조치는 AI 시스템을 겨냥한 악의적인 우회 공격이나 보안 취약성을 실시간으로 차단하여 모델의 신뢰성을 높이기 위한 목적입니다.",
+      "why_it_matters": "AI 활용이 늘어날수록 치명적인 보안 위협이 되는 프롬프트 공격을 실시간으로 방어하는 기술의 중요성이 커지고 있습니다.",
+      "source_name": "AI Weekly",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGJWNm1UU0VUNzQ1SVpuTEFCb2VERndvTzJkcFd4QlNSSTNTMzA0MV9pMy0zQzI1VnhVN05UakphQTUtSy1uVExWaDJaaXVqWXJLSXV3dkE3SXRCZnpPNFF4ZlJ3N2dRN0JMWmY0cTRfTGE1cERKajRjMWJ5eXNuamsyc3Z5Z2NuNlo5RmZuZzdudldoWWRtYzc1cW9iUUNyOU56MzhB?oc=5",
+      "published_date": "2026-12-23"
+    },
+    {
+      "category": "연구 및 인프라",
+      "title": "앤트로픽 클로드의 양자 보안 연구 발표로 비트코인 등 암호화폐 반등",
+      "summary": "앤트로픽의 클로드가 비트코인의 양자 암호 업그레이드 검토 노트를 발표하면서 암호화폐 시장이 반등했습니다.",
+      "detail": "AI가 단순한 텍스트 생성을 넘어 암호화폐 보안 같은 복잡한 미래 기술 과제와 양자 위협을 분석하고 평가하는 연구 지원 도구로 활용될 수 있음을 보여주었습니다.",
+      "why_it_matters": "첨단 AI 모델의 분석 능력이 금융 및 암호화폐 보안 같은 실물 경제 영역의 불확실성을 완화하는 데 기여할 수 있음을 증명했습니다.",
+      "source_name": "CoinDesk",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+      "published_date": "2026-12-22"
+    },
+    {
+      "category": "하드웨어 및 인프라",
+      "title": "삼성전자와 인텔, 상용 네트워크에 AI 기반 vRAN 도입 협력",
+      "summary": "삼성전자와 인텔이 협력하여 상용 통신 네트워크에 인공지능 기반 가상 무선 접속망(vRAN)을 도입한다고 발표했습니다.",
+      "detail": "통신 인프라에 AI를 결합하여 네트워크 효율성과 성능을 극대화하려는 시도로, 인프라 분야에서 AI 적용 범위가 넓어지고 있음을 시사합니다.",
+      "why_it_matters": "단순 소프트웨어를 넘어 통신 기지국 등 핵심 인프라 영역까지 AI 기술이 실질적으로 상용화되고 있음을 보여줍니다.",
+      "source_name": "Intel",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbDZ3OFczMDJpNzBtaldETHFZSnM4OWhwMWx1NlB5VWZvamE1VDFUNmhiakoxeEhWN0FuZXFhYzBGMXpuREI3QmlhLWozSGtRc0loZGhxaUY1UjU4MFU0QVU2cGNOeVlyNUVRenVyYmpiWVd1NGEweHVDVkotcFl3SDZXSkc1ZnpmYVpRdFRNOUtzR1VaOEhDdkJQcVJLYWdOWndHWlVGSVFNVFJsUzJNVWw5YnFCSDR4ekcxUmxxQW5oSzlD?oc=5",
+      "published_date": "2026-12-23"
+    }
+  ]
+}
