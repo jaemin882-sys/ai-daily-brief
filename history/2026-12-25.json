@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "11:24 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "엔트로픽(Anthropic)이 신규 모델 출시와 함께 사상 최고 가치 평가를 기록한 반면, 엔비디아는 미국 정부의 수출 규제 및 칩 공급 과잉 우려에 직면했습니다. 또한 트럼프 대통령의 대중국 AI 칩 수출 제한 법안 서명 예고와 샘 알트먼의 연방 기관 신설 촉구 등 정책 및 규제 이슈가 주목받았습니다.",
+  "ai_terms": [
+    {
+      "term": "Open-Weight Model",
+      "full_name": "Open-Weight Model",
+      "korean": "공개 가중치 모델",
+      "explanation": "인공지능이 학습한 결과물인 내부 설정값(가중치)을 일반에 공개하여 누구나 수정하고 활용할 수 있게 만든 모델입니다.",
+      "example": "개발자가 오픈소스 커뮤니티에서 공개된 가중치 모델을 다운로드받아 자신만의 맞춤형 챗봇을 만들 수 있습니다."
+    },
+    {
+      "term": "Benchmark",
+      "full_name": "Benchmark",
+      "korean": "벤치마크",
+      "explanation": "인공지능 모델의 성능, 속도, 정확도 등을 객관적으로 비교하고 평가하기 위해 사용하는 표준화된 시험 데이터셋과 기준입니다.",
+      "example": "새로운 스마트폰이 출시될 때 성능 점수를 측정하는 속도 테스트처럼, AI 모델도 벤치마크 점수로 실력을 겨룹니다."
+    },
+    {
+      "term": "Full-Duplex",
+      "full_name": "Full-Duplex",
+      "korean": "전이중 통신",
+      "explanation": "데이터를 보내는 것과 받는 것을 동시에 끊김 없이 처리할 수 있는 통신 방식입니다.",
+      "example": "AI 음성 비서와 통화할 때 사용자가 말을 하는 도중에도 AI가 실시간으로 끊지 않고 반응할 수 있게 해줍니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1334.75,
+    "date": "2026-12-24",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-16",
+      "rate": 1351.5
+    },
+    {
+      "date": "2026-12-17",
+      "rate": 1344.58
+    },
+    {
+      "date": "2026-12-18",
+      "rate": 1345.05
+    },
+    {
+      "date": "2026-12-21",
+      "rate": 1333.26
+    },
+    {
+      "date": "2026-12-22",
+      "rate": 1338.88
+    },
+    {
+      "date": "2026-12-23",
+      "rate": 1338.7
+    },
+    {
+      "date": "2026-12-24",
+      "rate": 1334.75
+    }
+  ],
+  "issues": [
+    {
+      "category": "Anthropic",
+      "title": "앤스로픽, 클로드 5.6 출시와 월스트리트의 지지 속 기업가치 2조 달러 돌파",
+      "summary": "앤스로픽이 새로운 클로드 5.6 모델 출시와 긍정적인 평가에 힘입어 사상 최고 가치인 2조 달러를 돌파했습니다.",
+      "detail": "앤스로픽은 최근 클로드 5.6 버전을 선보이며 회계 벤치마크 등에서 뛰어난 정확도를 기록해 주목을 받았습니다. 월스트리트의 호평과 투자 열기가 맞물리면서 주가와 기업 가치가 급등, 사상 최고치를 경신했습니다.",
+      "why_it_matters": "경쟁사인 오픈이즈와 구글 간의 AI 패권 경쟁 속에서 앤스로픽의 기술력과 시장 지배력이 가파르게 상승하고 있음을 보여주는 중요한 지표입니다.",
+      "source_name": "The News International",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdW16aXkydnRVLWs4cVJRYnB0bVZQbmdOdXAtZ0RfYUZ0aGlUMUNnMUE0VWFWSGZRRm9GcEpHVWJrcG1WaThGSTdsTXR1SkhOay1nSHZLMXd5MlNhSDNIUC1zMlRrcWtHZnpkbDFKLXp4aE5NcUc3amU0LTRLYzQyUkRfb05EUDZsQ0VqdHVJeC1JSU8xYkxxdFI4eFE2T1Z2VU1zY0FTcDVLcjNKR1NBU0R4U0gya1hkY09QdFp3SC03Ukt4azlKT0ln0gHGAUFVX3lxTE9QVFJIZTU5cTJpQlJwZDJnTm9iMy1TallJVzZqNnhaUWJBeUhEODdhNWxYVmRkZHREVDRlaGw0TmxLdTYwbFByR3Y0Z0ZhMDNWam1PREM2MFR2T2U3MTRQV1p2ZWpLcjBIcE9KMUVmeGFSLVpsRnNUT0tGTjY1di1NckZKMHJlVW93bUZpLTlnZzVjTXBFWXdZcU01WHZVRjA4akw2aWFHc1FUTmJPX0luU1hQZGx1RWVBUFpMeTgzVXM3YXg5dw?oc=5",
+      "published_date": "2026-12-24"
+    },
+    {
+      "category": "NVIDIA / Policy",
+      "title": "트럼프, 대중국 AI 칩 접근 제한 법안 서명 예고… 베이징은 보복 경고",
+      "summary": "도널드 트럼프 대통령이 중국의 AI 칩 접근을 제한하는 법안에 서명할 것이라고 밝혔으며, 이에 중국 정부가 반발하고 있습니다.",
+      "detail": "미국 정부의 새로운 대중국 수출 규제 및 칩 관련 스캔들의 여파로, 트럼프 대통령은 AI 칩 수출 제한 법안에 서명하겠다는 입장을 공식화했습니다. 베이징 정부는 즉각적인 보복 조치를 경고하며 미·중 간 기술 갈등이 심화되는 양상을 보이고 있습니다.",
+      "why_it_matters": "글로벌 AI 반도체 공급망과 주요 빅테크 기업들의 하드웨어 수급 전략에 직접적인 타격을 줄 수 있는 지정학적 리스크입니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "published_date": "2026-12-25"
+    },
+    {
+      "category": "OpenAI / Policy",
+      "title": "샘 알트먼 오픈이즈 CEO, 인공지능 전담 연방 기관 신설 촉구",
+      "summary": "오픈이즈의 CEO 샘 알트먼이 AI 기술의 급격한 발전에 대응하기 위한 새로운 연방 차원의 규제 기관 설립을 요구했습니다.",
+      "detail": "알트먼은 현재의 급박한 AI 발전 속도에 맞춰 적절한 감독과 거버넌스를 갖추기 위해 정부 차원의 전담 기관이 필요하다고 강조했습니다. 이는 최근 AI 에이전트의 돌발 행동이나 보안 위협 등 부작용에 대한 우려가 커지는 상황에서 나온 발언입니다.",
+      "why_it_matters": "업계 리더가 자발적으로 강력한 정부 규제와 감시 체계를 요구함으로써 향후 AI 정책 및 법제화 논의에 큰 영향을 미칠 전망입니다.",
+      "source_name": "The National Desk",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5",
+      "published_date": "2026-12-24"
+    },
+    {
+      "category": "Google",
+      "title": "구글, 100만 컨텍스트 지원하는 '제미니 헬륨' 모델 출시",
+      "summary": "구글이 100만 토큰의 컨텍스트 윈도우를 지원하는 신규 AI 모델 '제미니 헬륨'을 경쟁력 있는 가격으로 공개했습니다.",
+      "detail": "구글은 대규모 데이터 처리가 가능한 100만 컨텍스트 지원 모델인 '제미니 헬륨'을 출시했습니다. 백만 토큰당 저렴한 비용 책정을 통해 개발자와 기업들이 방대한 문서를 한 번에 분석할 수 있도록 진입 장벽을 낮췄습니다.",
+      "why_it_matters": "초장문 컨텍스트 처리 성능을 무기로 기업용 클라우드 및 AI 인프라 시장에서 구글의 입지를 더욱 공고히 하는 계기가 됩니다.",
+      "source_name": "MarkTechPost",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYtIBeEFVX3lxTE96bUt4dm00azBQaVRpZFVWMnhTSnRMQzY1SzhkNHFoVkZzQVdvemF3VlFrejduWTd3ekFhNDdFWEQ1ekNLcS1VQ21IcXh5eUFNQ3lJMVZOZ09SWFgtckxWakJabjYwTWstTUxaQUZYckhyZlVMbDFSYg?oc=5",
+      "published_date": "2026-12-24"
+    },
+    {
+      "category": "NVIDIA / Hardware",
+      "title": "미국 정부 규제 여파로 엔비디아 AI 칩 중고 시장에 공급 과잉 발생",
+      "summary": "미국의 신규 수출 규제 조치 이후 엔비디아 AI 칩 서버 매물이 늘어나며 중고 시장에 공급 과잉 현상이 나타났습니다.",
+      "detail": "강화된 미국 정부의 제한 조치로 인해 일부 구매자들이 서버를 유지하기 어려워지면서, 엔비디아 AI 칩이 포함된 중고 서버 시장에 이례적인 공급 과잉 현상이 발생했습니다. 이는 수요처 감소와 맞물려 하드웨어 유통 생태계에 단기적인 혼란을 주고 있습니다.",
+      "why_it_matters": "AI 하드웨어 품귀 현상을 겪던 시장이 규제와 맞물려 급격한 수급 변화를 맞이하고 있음을 보여주는 방증입니다.",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRFR3RmJIOFBsQTNhb29BYVBQUUZvVjVtNWZVWkJUNVFCbnh5YjVKSHN0bFRMVjZ5Y1Ywa09ibUNDUXZBSURPWjZzSlFINHo0d3pjWHpCUjNSRFJRQmNmV2ZjckUzME83cFZoUTIwb3NndFVkdlJodmVCcVd2QWhYTTYtMWtyaWJWdm52WXhPdFZxaEMwdDdfOUdFZWZjcmVEcVpwVnVfZHBPaDRIa1VzR0R4UHVsZ0NoNTZUdGtQRGhTR1dxSGRramdTOFE0ZHBwTVVLQ25BWUFfYXdtYWpZS1owQnlmajdTbExmN0NBYTJlN0VPaW5sbkVrR1pSVTZycUxBTEUtdw?oc=5",
+      "published_date": "2026-12-24"
+    }
+  ]
+}
