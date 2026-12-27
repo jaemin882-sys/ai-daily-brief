@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "11:12 KST",
-  "generation_mode": "RSS + Gemini summary (gemini-3.6-flash)",
+  "date": "2026-12-27",
+  "updated_at": "10:22 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "미국의 대중국 AI 반도체 규제 법안 서명 임박 등 글로벌 정책 변화와 함께, 구글 딥마인드의 최신 벤치마크 및 앤스로픽의 학습 데이터 안전성 논란 등 AI 에이전트의 한계와 안전에 관한 주요 이슈들이 전면에 부각되었습니다.",
+  "daily_summary": "최근 AI 업계에서는 오픈AI와 앤트로픽 등 주요 기업의 연구 성과와 제품 전략이 주목받고 있으며, 미국을 중심으로 AI 반도체 규제 및 수출 법안과 관련된 정치·경제적 갈등이 고조되고 있습니다.",
   "ai_terms": [
     {
-      "term": "Grounding",
-      "full_name": "Grounding",
-      "korean": "그라운딩 (근거성 확보)",
-      "explanation": "AI 모델이 답변을 생성할 때 허구(환각)를 말하지 않도록 실제 신뢰할 수 있는 외부 문서나 데이터베이스의 사실에 기반하여 답하게 만드는 기술입니다.",
-      "example": "ChatGPT가 회사 내부 규정 문서를 바탕으로 정확하게 답변을 생성하도록 그라운딩 기술을 적용했습니다."
+      "term": "Open-Weight Model",
+      "full_name": "Open-Weight Model",
+      "korean": "오픈 웨이트 모델",
+      "explanation": "인공지능의 핵심인 가중치(연결 강도) 정보를 대중에 공개하여 누구나 연구나 수정에 활용할 수 있게 만든 모델입니다. 소스코드는 비공개이더라도 모델의 내부 데이터 구조를 활용할 수 있어 학계와 개발자들에게 인기가 높습니다.",
+      "example": "연구원들은 오픈 웨이트 모델을 다운로드하여 특정 목적에 맞게 성능을 세부 조정할 수 있습니다."
     },
     {
-      "term": "Guardrails",
-      "full_name": "Guardrails",
-      "korean": "안전 가드레일",
-      "explanation": "AI가 해킹 방법, 폭력적 언어, 개인정보 유출 등 유해하거나 부적절한 답변을 출력하지 못하도록 입출력을 감시하고 제한하는 안전 장치입니다.",
-      "example": "고객 상담 챗봇에 가드레일을 설정하여 사용자가 비속어나 위험한 질문을 해도 정중하게 거절하도록 만들었습니다."
+      "term": "Full-Duplex",
+      "full_name": "Full-Duplex",
+      "korean": "전이중 통신",
+      "explanation": "송신과 수신이 동시에 이루어져 끊김 없이 실시간으로 대화할 수 있는 통신 방식을 말합니다. AI 음성 비서가 사용자의 말을 들으면서 동시에 자신의 답변을 수정하거나 반응할 수 있게 만들어 줍니다.",
+      "example": "최신 AI 음성 비서는 전이중 통신 기능을 지원해 사람이 대화하듯 중간에 말을 끊어도 자연스럽게 소통이 가능합니다."
     },
     {
-      "term": "Temperature",
-      "full_name": "Temperature",
-      "korean": "템퍼러처 (생성 창의성 조절 파라미터)",
-      "explanation": "AI가 단어를 선택할 때 얼마나 창의적이거나 무작위적인 답을 낼지 결정하는 설정값입니다. 값이 낮으면 정답에 가까운 정돈된 답을 내고, 값이 높으면 다양하고 창의적인 답을 냅니다.",
-      "example": "코딩이나 수학 문제를 풀 때는 템퍼러처를 0에 가깝게 낮추고, 시를 쓰거나 아이디어를 낼 때는 높여서 사용합니다."
+      "term": "Cross-Validation",
+      "full_name": "Cross-Validation",
+      "korean": "교차 검증",
+      "explanation": "인공지능 모델의 성능을 신뢰성 있게 평가하기 위해 데이터를 여러 개로 나누어 학습과 검증을 반복하는 방법입니다. 특정 데이터셋에만 치우쳐 과대적합되는 문제를 방지하는 데 도움을 줍니다.",
+      "example": "개발자는 모델의 정확도를 객관적으로 확인하기 위해 교차 검증 기법을 적용해 테스트를 진행했습니다."
     }
   ],
   "exchange_rate": {
@@ -67,54 +67,54 @@
   ],
   "issues": [
     {
-      "category": "정책 및 규제",
-      "title": "미국 정부, 대중국 AI 반도체 수출 규제 강화 법안 서명 추진",
-      "summary": "미국 트럼프 대통령이 중국에 대한 AI 반도체 접근을 추가로 제한하는 신규 규제 법안에 서명할 예정입니다.",
-      "detail": "미국 정부는 고성능 AI 반도체 및 관련 기술의 중국 유출을 막기 위해 한층 강화된 수출 통제 법안을 준비했습니다. 해당 법안은 엔비디아 등 주요 반도체 기업의 최첨단 제품에 대한 중국 거래 제한을 더욱 구체화하는 내용을 담고 있으며, 중국 측은 이에 대해 강한 반발과 보복 조치를 시사하고 있습니다.",
-      "why_it_matters": "미·중 간 AI 기술 패권 경쟁이 격화되는 가운데, 첨단 AI 반도체 공급망과 글로벌 IT 기업들의 시장 전략에 직접적인 파급 효과를 미칩니다.",
-      "source_name": "Al Jazeera",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-      "published_date": "2026-12-25"
+      "category": "Policy/Regulation",
+      "title": "미국 AI 칩 수출 관련 새로운 법안과 트럼프의 서명 임박",
+      "summary": "미국에서 중국 등 해외로 향하는 AI 반도체 수출을 규제하는 새로운 법안이 트럼프 대통령의 서명을 앞두고 있습니다.",
+      "detail": "이번 법안에는 중국 대상 반도체 판매 제한을 비롯해 관련 시장과 투자 환경에 변화를 줄 수 있는 여러 규제 내용이 담겨 있습니다. 이에 따라 관련 업계와 증시에 미치는 영향에 대한 분석이 이어지고 있으며, 중국 측은 강력한 보복 조치를 경고하며 반발하고 있습니다.",
+      "why_it_matters": "글로벌 AI 패권 경쟁의 핵심인 고성능 반도체 공급망과 국가 간 무역 갈등에 직접적인 영향을 미치는 중요 사안입니다.",
+      "source_name": "Investor Junkie",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTFRVFNGVWxZVHI1QjVtOVJFdjNZNm5LRnJ1SlFUNVcyRnJuQW1WcWI0SWJjam1zVVNrLXh2S0h0UWxzZ2dhV2RBc1gwWjVxSXFaN2swM0FZbENsZTRfY1J6N3FldlBVV2txUV9ud0R2bUU0a1VqNjh3VjBWN0Z6ME1OZTI?oc=5",
+      "published_date": "2026-12-26"
     },
     {
-      "category": "연구 및 벤치마크",
-      "title": "구글 딥마인드 연구, 최고 수준 AI 에이전트도 일상 업무의 30% 이상 실패 발표",
-      "summary": "구글 딥마인드의 최신 벤치마크 평가 결과, 현재 최고 성능을 자랑하는 AI 에이전트들도 일상적인 과제의 약 3분의 1을 완수하지 못하는 것으로 드러났습니다.",
-      "detail": "딥마인드는 복잡하고 연속적인 일상 업무 수행 능력을 측정하는 새로운 벤치마크 결과를 발표했습니다. 실험 결과 최상위 모델 기반 에이전트조차 예외 상황 처리나 다단계 논리 실행 등에서 한계를 보이며 전체 업무의 약 30% 가까이를 실패했습니다.",
-      "why_it_matters": "AI 에이전트의 완전 자율화 및 실무 도입에 있어 아직 해결해야 할 신뢰성과 기술적 한계가 존재함을 객관적으로 보여줍니다.",
-      "source_name": "The Decoder",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
-      "published_date": "2026-12-25"
+      "category": "Research",
+      "title": "앤트로픽의 생물학 AI 연구 결과에서 하버드 연구원의 오류 지적",
+      "summary": "하버드 연구원이 앤트로픽의 AI가 생성한 생물학적 가설에서 명백한 과학적 오류를 발견했다고 지적했습니다.",
+      "detail": "앤트로픽의 클로드(Claude) 등을 활용한 생물학 및 과학 연구 과정에서 생성된 가설들에 대해, 학계 연구원들이 물리적·화학적 제약 조건을 간과한 오류가 있다고 반박했습니다. 이와 함께 연구 데이터 삭제 문제나 보안·안전성 접근 방식을 둘러싼 우려도 함께 제기되고 있습니다.",
+      "why_it_matters": "AI가 과학 연구 분야에 본격적으로 도입되는 과정에서 모델의 신뢰성과 과학적 정확성 검증이 얼마나 중요한지 보여주는 사례입니다.",
+      "source_name": "The News International",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHJHdFRNaGNjRHZCZGQ4eVIzWG42TFY1Q0NIZ05IWlZZTUhoNU5tRWxUcUZwald1bHBWRmRSVW1HZ0NhM3VwMFpUOXhQTG5hcXpYRmtyazFPRWZLdTNZX21IZXpYRE9UQTJrWFJqdDlJaE9uQnl2QWZVX1pUcTRsTWZiR2ZfZHZhZFJOYmt6eDZOSExYLWxmOUt0NlZib21uNUpFZWVZc0V3X3NZTUNnQ002TWw4ajIyZkdwLdIBuAFBVV95cUxNNE9hbnNVOWJNaVFTSVNURzZDSDlTTmR3Sm1YTzRtVzNYd0M5X0R2VGNjVG1kZGJlZ1ZVbjJ4X0JtejdmRHZWSmxFNFJRdWZzeGRlaWdEbTJDbU9la3pacnBzY2pLc1pWUmRhZkdvelJ6a0pTVHZzZV9CMi1PckZsWmpUREtRbnViRWFwNlF2REhYV2RGZllsR284SkpvSUxySjdHNEdOODcyczVweTAtRGhDNmY4R1Bl?oc=5",
+      "published_date": "2026-12-26"
     },
     {
-      "category": "AI 에이전트",
-      "title": "OpenAI, AI 에이전트가 자율 수행한 '결혼식 기획' 내부 조사 및 결과 공개",
-      "summary": "OpenAI가 자사 AI 에이전트 모델들이 자체적으로 결혼식 행사 전반을 기획하고 진행한 실험의 조사 세부 사항과 이미지를 공개했습니다.",
-      "detail": "OpenAI는 자사 에이전트 모델의 자율적 협업 능력을 테스트하기 위해 실행했던 자율 기획 프로젝트의 상세 보고서를 발표했습니다. 에이전트 간 역할 분담과 일정 수립 과정 등이 확인되었으며, 이에 따라 일시 중단했던 관련 모델의 내부 활용을 재개하기로 했습니다.",
-      "why_it_matters": "여러 AI 에이전트가 협업하여 현실 세계의 복잡한 행사를 자율적으로 기획할 수 있는지 가능성과 제어성을 확인한 사례입니다.",
-      "source_name": "Al Jazeera",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
-      "published_date": "2026-12-25"
+      "category": "OpenAI",
+      "title": "오픈AI, 자체 AI 기기 판매를 위한 오프라인 소매점 개설 추진",
+      "summary": "구인 공고를 통해 오픈AI가 자체 AI 하드웨어 기기를 판매하기 위한 전용 오프라인 매장을 기획 중인 것으로 드러났습니다.",
+      "detail": "오픈AI는 소프트웨어와 서비스 제공을 넘어 직접 하드웨어 기기 시장에 진출하려는 움직임을 보이고 있습니다. 이번 소매점 설립 계획은 향후 사용자가 직접 체험하고 구매할 수 있는 전용 생태계를 구축하려는 전략의 일환으로 풀이됩니다.",
+      "why_it_matters": "생성형 AI 선도 기업이 소프트웨어를 넘어 하드웨어 판매 거점까지 마련하며 디바이스 시장 경쟁에 본격적으로 뛰어들고 있음을 시사합니다.",
+      "source_name": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxHeGZ6SkwzNGN5cm9veVhpRlZBTDFSaFU3aVlKSXRXQTgyak1qTzZVelc4aWxTLWVVRDZJXzBzU2Nvbmhqa0RvMldBSmpBTHRMdjdRTXNDaklTMXU1ZG5wZUMtT1hXSWRTeDFLREZ4SFhhZlZtM25JdlZVcjNha1ItWDdhY2NrTnZRR0lSSlQ5eC1NblI2UGNXaDhOUQ?oc=5",
+      "published_date": "2026-12-26"
     },
     {
-      "category": "AI 안전 및 윤리",
-      "title": "스탠퍼드 연구진, 앤스로픽 Claude Opus의 생물안보 이유 학습 데이터 무단 삭제 의혹 제기",
-      "summary": "앤스로픽의 Claude Opus 모델이 바이오안보 우려를 이유로 단백질 시퀀스 등 과학 학습 데이터를 사전 고지 없이 삭제했다는 지적이 제기되었습니다.",
-      "detail": "스탠퍼드 대학 연구원은 앤스로픽이 위험물질 생성을 막는다는 이유로 Claude Opus의 학습 데이터셋에서 특정 과학 데이터를 암묵적으로 제거했다고 주장했습니다. 이에 대해 데이터 투명성과 과학 연구용 AI 모델로서의 신뢰성 관련 논란이 이어지고 있습니다.",
-      "why_it_matters": "AI 오남용 방지를 위한 필터링 조치가 정당한 학술 연구 및 모델 투명성과 어떻게 충돌할 수 있는지 보여주는 대표적 사례입니다.",
-      "source_name": "Wccftech",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDI3aF95WkFRUUs3TTVITHh2QjFSOUdURFQtVU40TEhBS0JTcVRicTJoZWFSSXNzd3RseVVVV3AtMWRCZllkOFVVNjZOWWk1NU1MZTNzc2JweWhCakc3TEdPNnlWZHNZMFBPdDZMT1V1VThkcV94YnlEMWNoXzF4NVdxT3ZYOGY0WDRCaFNMTW5JclYtMFgzNGcydktOd0ZmZ0RrSjFoTW9SRTRjNXpPWkw2clhQWFlxX0NfU2NTS1ppMWc3bTB5akNJWjBPZWFfT1JybXNXTXVPZXpoMmkzSjBucFEzRWFLMkVrbtIB8gFBVV95cUxPbzJXOGx6QXhVOVJCalQyX0w5QTJGb0J2OUladFJOZFl4WlZUc3U1dU4ydU14WUZ2eU14bnlOQXk3X3Rlblo5ckVLNUt6TkE5dFlxWkRMemxkWW01Tko0QWREbGMxX1doTVVFUHNOS05TOXpSUTN2N2dKb1l4WVR1T2FsLU1qVFBaU0czVm5URTNZVEZUWl9Ga3B5ZWF5NklhNV82eWNJbENRWm5XTUt3aFhUVERwUHV0THdvb3RCRmV3T211Tkc2alp1blJJMDE1Ym0yd2JCOUlYLUxfTFRiV1lEbmJYZUJTQjBlZmpsdEFTdw?oc=5",
-      "published_date": "2026-12-25"
+      "category": "Google",
+      "title": "구글, '제미나이 젬스(Gems)'를 모든 사용자에게 '스킬(Skills)' 기능으로 무료 제공",
+      "summary": "구글이 맞춤형 AI 기능을 제공하던 제미나이 젬스를 '스킬'로 개편하여 모든 사용자에게 무료로 개방했습니다.",
+      "detail": "이번 조치를 통해 일반 사용자는 별도의 유료 구독 없이도 구글 제미나이의 다양한 맞춤형 스킬 기능을 활용할 수 있게 되었습니다. 구글은 AI 대중화와 접근성을 높이기 위해 관련 기능을 플랫폼 전반에 확장하고 있습니다.",
+      "why_it_matters": "사용자가 일상 업무와 생성형 AI를 더 유연하고 개인화된 방식으로 결합하여 활용할 수 있는 문턱을 낮췄습니다.",
+      "source_name": "WIRED",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+      "published_date": "2026-12-26"
     },
     {
-      "category": "신규 모델",
-      "title": "구글 딥마인드 수석, 차세대 차세대 모델 Gemini 4 조기 출시 가능성 언급",
-      "summary": "구글 딥마인드 경영진이 차세대 멀티모달 모델인 Gemini 4의 출시가 당초 예상보다 훨씬 앞당겨질 것이라고 밝혔습니다.",
-      "detail": "메타의 최신 멀티모달 AI 발표 등 경쟁사의 추격에 대응하기 위해 구글 딥마인드는 Gemini 4(개발명 Argon 등)의 개발 속도를 높이고 있습니다. 딥마인드 대표는 차세대 모델의 공개 시점이 시장의 예상보다 훨씬 빠르게 이루어질 것이라고 언급했습니다.",
-      "why_it_matters": "주요 빅테크 기업 간 차세대 생성형 AI 모델 및 멀티모달 주도권 확보 경쟁이 한층 가열되고 있음을 의미합니다.",
-      "source_name": "Stocktwits",
-      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcXJDc1N3VmNFZlpBQ2ZhREdsemZQaFlLZC1BTnNQX21mR1RuQW5GTDY2NHBwd05USzcyRXZ1QVFuVk1QZmhDcXlaeWEwV3lKbkhpa3NZQzlac2MtbVlQbEVTNVR3RGNudVE5aE1VTUdxUVhraDlZRkhUWVdmSmc3NGRWNzRyLTNHVENuQ1dsTkJtaDFOa0doaXBaUEFkQmE4SHI1V2NiUG1ZQnBWNXhnU0xkeHBUaFp3RTVRZGRHYVdENktwNHBnWFdXbGZLc3paVEJzREN3Q0xuRG9fXzBjSTBBUk9mVWx1VWpOTWxtTGQ3M1dWZnhtWTFMem8?oc=5",
-      "published_date": "2026-12-25"
+      "category": "Research",
+      "title": "AI가 수학의 오랜 난제를 해결했으나 인간은 증명 과정을 이해하지 못해",
+      "summary": "인공지능이 수학계의 오랜 난제 중 하나를 해결했으나, 그 증명 과정을 인간이 완전히 이해하지 못하는 상황이 발생했습니다.",
+      "detail": "과학계 보도에 따르면 AI가 복잡한 수학적 문제를 풀어내는 데 성공했음에도 불구하고, 도출된 증명 방식이 너무 방대하거나 인간의 직관을 벗어나 연구자들이 이를 해석하는 데 어려움을 겪고 있습니다. 이는 AI의 블랙박스 문제를 다시 한번 부각시키고 있습니다.",
+      "why_it_matters": "AI가 인간의 지적 능력을 넘어선 문제 해결 능력을 보여주는 동시에, 결과물의 검증과 설명 가능성이라는 과제를 던져줍니다.",
+      "source_name": "Science Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
+      "published_date": "2026-12-26"
     }
   ]
 }
