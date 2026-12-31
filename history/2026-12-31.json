@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "11:27 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "구글의 최신 Gemini 모델 코드 유출 사건과 스페이스X의 앤트로픽 모델 학습 논란 등 보안 및 데이터 관련 이슈가 부각되었습니다. 또한 오라클의 대규모 자금 조달을 통한 AI 반도체 확보 및 구글의 AI 칩 생산량 확대 전망이 주목받았습니다.",
+  "ai_terms": [
+    {
+      "term": "Distillation",
+      "full_name": "Knowledge Distillation",
+      "korean": "지식 증류",
+      "explanation": "크고 성능이 뛰어난 거대 인공지능 모델이 학습한 지식을 상대적으로 작고 가벼운 모델에게 전수하여, 성능을 유지하면서도 효율성을 높이는 기법입니다.",
+      "example": "스마트폰에서 원활하게 구동되도록 거대 AI의 능력을 압축된 작은 모델에 지식 증류 방식으로 이식했습니다."
+    },
+    {
+      "term": "Inference",
+      "full_name": "Inference",
+      "korean": "추론",
+      "explanation": "이미 학습을 마친 인공지능 모델이 새로운 입력 데이터를 받아 그에 대한 답변이나 결과를 도출해 내는 실행 과정입니다.",
+      "example": "사용자가 ChatGPT에 질문을 입력하고 답변을 실시간으로 받아보는 과정 전체가 인공지능의 추론에 해당합니다."
+    },
+    {
+      "term": "Vertical Integration",
+      "full_name": "Vertical Integration",
+      "korean": "수직 계열화",
+      "explanation": "반도체 설계부터 데이터센터 구축, 소프트웨어 개발에 이르기까지 제품 생산과 관련된 전체 공정을 한 기업이 자체적으로 통합 관리하는 전략입니다.",
+      "example": "OpenAI가 외부 공급업체에 의존하지 않고 자체 칩 설계와 인프라를 구축하기 위해 수직 계열화를 검토하고 있습니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1333.4,
+    "date": "2026-12-30",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-21",
+      "rate": 1333.26
+    },
+    {
+      "date": "2026-12-22",
+      "rate": 1338.88
+    },
+    {
+      "date": "2026-12-23",
+      "rate": 1338.7
+    },
+    {
+      "date": "2026-12-24",
+      "rate": 1334.75
+    },
+    {
+      "date": "2026-12-28",
+      "rate": 1339.4
+    },
+    {
+      "date": "2026-12-29",
+      "rate": 1331.27
+    },
+    {
+      "date": "2026-12-30",
+      "rate": 1333.4
+    }
+  ],
+  "issues": [
+    {
+      "category": "보안",
+      "title": "구글, 크리스마스 기간 해킹으로 차세대 Gemini 4 AI 모델 코드 유출 확인",
+      "summary": "구글은 크리스마스 연휴 기간 발생한 사이버 공격으로 차세대 Gemini 4 AI 모델의 소스코드가 유출되었다고 밝혔습니다.",
+      "detail": "이번 침해 사고로 인해 핵심 AI 모델의 코드가 외부로 유출되었으며, 구글은 이를 중대한 보안 사안으로 분류하고 FBI와 함께 연쇄적인 수사와 원인 규명에 착수했습니다. AI 업계 최고 수준의 선도 기업에서 핵심 모델 코드가 유출된 첫 번째 사례로 기록될 가능성이 높습니다.",
+      "why_it_matters": "업계 최고 수준의 보안을 자랑하는 빅테크 기업의 핵심 AI 모델 코드가 탈취됨에 따라, AI 업계 전반의 보안 체계와 지식재산권 보호에 대한 우려가 급증하고 있습니다.",
+      "source_name": "PBS",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
+      "published_date": "2026-12-30"
+    },
+    {
+      "category": "연구/윤리",
+      "title": "스페이스X, 경쟁사 앤트로픽의 Claude를 사용해 Grok을 학습했다는 논란 제기",
+      "summary": "일론 머스크의 스페이스X가 경쟁사인 앤트로픽의 Claude 모델을 이용해 자사 AI인 Grok을 학습시켰다는 의혹이 제기되었습니다.",
+      "detail": "뉴욕타임스 등의 보도에 따르면 스페이스X가 경쟁사의 AI 모델 출력을 활용해 자사 모델을 훈련하는 '증류(Distillation)' 작업을 진행하다가 적발되었습니다. 이에 대해 일론 머스크는 데이터 신뢰성 분쟁을 이유로 직접 접근을 차단했다고 반박하며 양사 간의 긴장감이 고조되었습니다.",
+      "why_it_matters": "주요 AI 기업 간의 경쟁이 치열해지는 가운데, 타사의 모델을 무단으로 활용해 자사 AI를 고도화하는 관행과 데이터 소유권 및 라이선스 위반 문제가 핵심 쟁점으로 떠올랐습니다.",
+      "source_name": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5",
+      "published_date": "2026-12-30"
+    },
+    {
+      "category": "AI 반도체",
+      "title": "오라클, OpenAI의 칩 구매를 위해 최대 16억 달러 규모 자금 조달 추진",
+      "summary": "오라클이 브로드컴 등과 연계하여 OpenAI의 맞춤형 칩인 '잘라페뇨'를 구매하기 위해 거액의 부채 조달을 추진하고 있습니다.",
+      "detail": "로이터 및 디인포메이션 등의 보도에 따르면 오라클은 OpenAI가 설계하는 자체 AI 칩을 확보하기 위해 최대 157억~160억 달러에 달하는 대규모 자금을 조달할 계획입니다. 이는 급증하는 AI 연산 인프라 수요를 맞추기 위한 대형 클라우드 기업과 AI 개발사 간의 동맹 강화 움직임입니다.",
+      "why_it_matters": "엔비디아가 주도해 온 AI 가속기 시장에서 주요 클라우드 서비스 제공업체와 AI 기업들이 자체 칩 공급망을 구축하기 위해 대규모 투자를 단행하며 생태계 재편을 가속화하고 있습니다.",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+      "published_date": "2026-12-30"
+    },
+    {
+      "category": "AI 반도체",
+      "title": "구글, 2027년 엔비디아 수준의 AI 칩 생산량 달성 전망",
+      "summary": "구글이 자체 AI 칩 생산량을 크게 늘려 2027년에는 엔비디아의 생산량 볼륨과 대등한 수준에 이를 것으로 예상됩니다.",
+      "detail": "로이터 통신 등에 따르면 구글은 자체 개발한 AI 칩 생산을 급격히 확대하여 내년에는 엔비디아의 칩 생산 물량과 맞먹는 수준에 도달할 계획입니다. 이는 빅테크 기업들이 자체 실리콘 칩을 통해 엔비디아 의존도를 낮추고 인프라 자립도를 높이려는 전략의 연장선입니다.",
+      "why_it_matters": "엔비디아가 독점해 온 AI 칩 시장에서 구글 등 빅테크의 자체 칩 생산 능력이 급성장하면서, 향후 AI 인프라 시장의 주도권 경쟁이 더욱 치열해질 것으로 보입니다.",
+      "source_name": "Superpower Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHl5SUZoMFZNWFhtQVZ5T2FVbkRUTnV3SFNvRXQ1UzVhZkN4dUFkTWdxamtvTXpkSUtRbEFsU2tibi04WlVtV256dGw2cU1VaEZTOWJjRmhiSDI4QktBUGExYVZiYTJNYXVvc19JVkJtb2h5U2t4WkRrU3AxeUdpUnd2Q1JybkdJYUR2SGIzU0FYQmtfRjcyS2h2TXRVYWtoSTV4aWtvY3pINnNvYnVyb1NuNEJ4MVBi?oc=5",
+      "published_date": "2026-12-31"
+    },
+    {
+      "category": "정책/규제",
+      "title": "트랜스퍼런시 코알리션, 2026년 한 해 동안 23개의 AI 관련 법안 통과 지원",
+      "summary": "트랜스퍼런시 코알리션은 2026년 동안 투명성과 규제를 강화하기 위한 23개의 AI 관련 법안이 제정되는 데 기여했다고 밝혔습니다.",
+      "detail": "연말을 맞아 공개된 성과 보고서에 따르면, 해당 단체는 급변하는 AI 기술 환경 속에서 소비자 보호와 기술 투명성을 확보하기 위해 다수의 주 및 연방 차원의 입법 활동을 지원했습니다. 이는 전 세계적으로 강화되는 AI 관련 법적 규제 및 제도적 기틀 마련의 흐름을 보여줍니다.",
+      "why_it_matters": "AI 기술의 부작용을 방지하고 책임감 있는 개발을 유도하기 위한 제도적 장치가 빠르게 입법화되고 있음을 보여주는 지표입니다.",
+      "source_name": "Transparency Coalition",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQzMVZqUmdYQk94X0lJYW9Na3lpTTE5dlFOUk1lMWhOamY5Nkd0VU50VnJtenBRaC1mcTFOd2RDOS1FM0NKQ3VNcGFuVktlczY2eEtIVkZEZkRXM3B3dTN5eW9JTFdZbHRPVGtMNlRDSG42V3N0Y1NCYUpEMHExWWlBWjQtcE85Mmdid3lEbFd3V083YkZlMEQ2YUNPSk5qVVM3Z0d2VUxOUGZMR2ZpbnVNMnA?oc=5",
+      "published_date": "2026-12-31"
+    }
+  ]
+}
