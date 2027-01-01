@@ -1,45 +1,41 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "11:27 KST",
+  "date": "2027-01-01",
+  "updated_at": "11:38 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "구글의 최신 Gemini 모델 코드 유출 사건과 스페이스X의 앤트로픽 모델 학습 논란 등 보안 및 데이터 관련 이슈가 부각되었습니다. 또한 오라클의 대규모 자금 조달을 통한 AI 반도체 확보 및 구글의 AI 칩 생산량 확대 전망이 주목받았습니다.",
+  "daily_summary": "엔비디아 AI 반도체 밀반출 과정에서 데이터 센터 화재가 발생하고, 앤트로픽과 구글 등 주요 AI 기업들이 보안 스캔 및 해킹 문제로 거센 법적·사회적 논란에 직면했습니다.",
   "ai_terms": [
     {
-      "term": "Distillation",
-      "full_name": "Knowledge Distillation",
-      "korean": "지식 증류",
-      "explanation": "크고 성능이 뛰어난 거대 인공지능 모델이 학습한 지식을 상대적으로 작고 가벼운 모델에게 전수하여, 성능을 유지하면서도 효율성을 높이는 기법입니다.",
-      "example": "스마트폰에서 원활하게 구동되도록 거대 AI의 능력을 압축된 작은 모델에 지식 증류 방식으로 이식했습니다."
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "AI가 사전 학습 과정에서 전혀 보지 못했거나 따로 예시를 배우지 않은 새로운 문제나 작업을 별도의 훈련 없이 스스로 이해하고 해결하는 능력입니다.",
+      "example": "사용자가 처음 보는 형태의 외국어 번역을 별도의 학습 데이터 제공 없이 ChatGPT에게 곧바로 요청하여 성공적으로 답변을 얻어내는 것입니다."
     },
     {
-      "term": "Inference",
-      "full_name": "Inference",
-      "korean": "추론",
-      "explanation": "이미 학습을 마친 인공지능 모델이 새로운 입력 데이터를 받아 그에 대한 답변이나 결과를 도출해 내는 실행 과정입니다.",
-      "example": "사용자가 ChatGPT에 질문을 입력하고 답변을 실시간으로 받아보는 과정 전체가 인공지능의 추론에 해당합니다."
+      "term": "Data Breach",
+      "full_name": "Data Breach",
+      "korean": "데이터 유출",
+      "explanation": "보안 취약점이나 해킹 공격을 통해 기업이나 개인의 민감한 정보, 소스 코드 등이 외부의 권한 없는 사용자에게 무단으로 노출되거나 탈취당하는 사고를 뜻합니다.",
+      "example": "해커들이 구글의 내부 시스템에 침입해 제미니 AI 모델의 핵심 소스 코드를 훔쳐간 사건이 대표적인 데이터 유출입니다."
     },
     {
-      "term": "Vertical Integration",
-      "full_name": "Vertical Integration",
-      "korean": "수직 계열화",
-      "explanation": "반도체 설계부터 데이터센터 구축, 소프트웨어 개발에 이르기까지 제품 생산과 관련된 전체 공정을 한 기업이 자체적으로 통합 관리하는 전략입니다.",
-      "example": "OpenAI가 외부 공급업체에 의존하지 않고 자체 칩 설계와 인프라를 구축하기 위해 수직 계열화를 검토하고 있습니다."
+      "term": "Cyberattack",
+      "full_name": "Cyberattack",
+      "korean": "사이보공격 (사이버테러)",
+      "explanation": "컴퓨터 네트워크, 서버, 시스템 등을 대상으로 의도적인 피해를 입히거나 정보를 탈취하기 위해 인터넷을 통해 감행하는 모든 악의적 공격 행위입니다.",
+      "example": "보안 허점을 노려 기업의 서버에 침투해 사용자 정보를 빼내가거나 서비스를 마비시키는 해킹 시도입니다."
     }
   ],
   "exchange_rate": {
-    "usd_krw": 1333.4,
-    "date": "2026-12-30",
+    "usd_krw": 1328.35,
+    "date": "2026-12-31",
     "source": "Frankfurter"
   },
   "exchange_rate_history": [
-    {
-      "date": "2026-12-21",
-      "rate": 1333.26
-    },
     {
       "date": "2026-12-22",
       "rate": 1338.88
@@ -63,58 +59,62 @@
     {
       "date": "2026-12-30",
       "rate": 1333.4
+    },
+    {
+      "date": "2026-12-31",
+      "rate": 1328.35
     }
   ],
   "issues": [
     {
-      "category": "보안",
-      "title": "구글, 크리스마스 기간 해킹으로 차세대 Gemini 4 AI 모델 코드 유출 확인",
-      "summary": "구글은 크리스마스 연휴 기간 발생한 사이버 공격으로 차세대 Gemini 4 AI 모델의 소스코드가 유출되었다고 밝혔습니다.",
-      "detail": "이번 침해 사고로 인해 핵심 AI 모델의 코드가 외부로 유출되었으며, 구글은 이를 중대한 보안 사안으로 분류하고 FBI와 함께 연쇄적인 수사와 원인 규명에 착수했습니다. AI 업계 최고 수준의 선도 기업에서 핵심 모델 코드가 유출된 첫 번째 사례로 기록될 가능성이 높습니다.",
-      "why_it_matters": "업계 최고 수준의 보안을 자랑하는 빅테크 기업의 핵심 AI 모델 코드가 탈취됨에 따라, AI 업계 전반의 보안 체계와 지식재산권 보호에 대한 우려가 급증하고 있습니다.",
-      "source_name": "PBS",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmRUOXVYV2QzaldiYk9feC1LcHFUVTFXTElfYk5PV3pBVzhvb2NWOFVhX2dXZWQxUjFsREprUnVyemJpX1BtM0xIbVMzV2dzOE95eWwtdnRESGNkY2NRTk55dVpnQkZRbjdVeHpYQmpIVG1PVjJ0Nkkwb3Y3bjZ5QjREZlIyTVZUUzA4SEtWMHc4Vklrdnp4NDJZWC1Ib2N4YWc?oc=5",
-      "published_date": "2026-12-30"
-    },
-    {
-      "category": "연구/윤리",
-      "title": "스페이스X, 경쟁사 앤트로픽의 Claude를 사용해 Grok을 학습했다는 논란 제기",
-      "summary": "일론 머스크의 스페이스X가 경쟁사인 앤트로픽의 Claude 모델을 이용해 자사 AI인 Grok을 학습시켰다는 의혹이 제기되었습니다.",
-      "detail": "뉴욕타임스 등의 보도에 따르면 스페이스X가 경쟁사의 AI 모델 출력을 활용해 자사 모델을 훈련하는 '증류(Distillation)' 작업을 진행하다가 적발되었습니다. 이에 대해 일론 머스크는 데이터 신뢰성 분쟁을 이유로 직접 접근을 차단했다고 반박하며 양사 간의 긴장감이 고조되었습니다.",
-      "why_it_matters": "주요 AI 기업 간의 경쟁이 치열해지는 가운데, 타사의 모델을 무단으로 활용해 자사 AI를 고도화하는 관행과 데이터 소유권 및 라이선스 위반 문제가 핵심 쟁점으로 떠올랐습니다.",
-      "source_name": "Forbes",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjl5UWlQWExJTEhIOHJCM09CbnVydE9TYUY4dnhkSWNWcDB2WHA0OW1fZG1JUTgwSzdJQzdTakxueTRxM2g2bHRIOVlvZ1BubUpWSVFwOG5xWWQ0TUJCMWZISGlVUjRNVXJqS3pISVUxanlFdnJ5V2VKUFZHZldXNTQ0YmZtbG40MTQ4S0NpM280aFpXSWRpOV9VTDBRMTJsamNTRmI2VXQxTWd6VUdjLXFJX0ZaT0VqMGRVNk5IaEJMZEYwTm5xOVZyd1B2Zw?oc=5",
-      "published_date": "2026-12-30"
-    },
-    {
       "category": "AI 반도체",
-      "title": "오라클, OpenAI의 칩 구매를 위해 최대 16억 달러 규모 자금 조달 추진",
-      "summary": "오라클이 브로드컴 등과 연계하여 OpenAI의 맞춤형 칩인 '잘라페뇨'를 구매하기 위해 거액의 부채 조달을 추진하고 있습니다.",
-      "detail": "로이터 및 디인포메이션 등의 보도에 따르면 오라클은 OpenAI가 설계하는 자체 AI 칩을 확보하기 위해 최대 157억~160억 달러에 달하는 대규모 자금을 조달할 계획입니다. 이는 급증하는 AI 연산 인프라 수요를 맞추기 위한 대형 클라우드 기업과 AI 개발사 간의 동맹 강화 움직임입니다.",
-      "why_it_matters": "엔비디아가 주도해 온 AI 가속기 시장에서 주요 클라우드 서비스 제공업체와 AI 기업들이 자체 칩 공급망을 구축하기 위해 대규모 투자를 단행하며 생태계 재편을 가속화하고 있습니다.",
-      "source_name": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
-      "published_date": "2026-12-30"
-    },
-    {
-      "category": "AI 반도체",
-      "title": "구글, 2027년 엔비디아 수준의 AI 칩 생산량 달성 전망",
-      "summary": "구글이 자체 AI 칩 생산량을 크게 늘려 2027년에는 엔비디아의 생산량 볼륨과 대등한 수준에 이를 것으로 예상됩니다.",
-      "detail": "로이터 통신 등에 따르면 구글은 자체 개발한 AI 칩 생산을 급격히 확대하여 내년에는 엔비디아의 칩 생산 물량과 맞먹는 수준에 도달할 계획입니다. 이는 빅테크 기업들이 자체 실리콘 칩을 통해 엔비디아 의존도를 낮추고 인프라 자립도를 높이려는 전략의 연장선입니다.",
-      "why_it_matters": "엔비디아가 독점해 온 AI 칩 시장에서 구글 등 빅테크의 자체 칩 생산 능력이 급성장하면서, 향후 AI 인프라 시장의 주도권 경쟁이 더욱 치열해질 것으로 보입니다.",
-      "source_name": "Superpower Daily",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHl5SUZoMFZNWFhtQVZ5T2FVbkRUTnV3SFNvRXQ1UzVhZkN4dUFkTWdxamtvTXpkSUtRbEFsU2tibi04WlVtV256dGw2cU1VaEZTOWJjRmhiSDI4QktBUGExYVZiYTJNYXVvc19JVkJtb2h5U2t4WkRrU3AxeUdpUnd2Q1JybkdJYUR2SGIzU0FYQmtfRjcyS2h2TXRVYWtoSTV4aWtvY3pINnNvYnVyb1NuNEJ4MVBi?oc=5",
+      "title": "중국으로의 엔비디아 AI칩 밀반출을 숨기기 위해 데이터 센터에 고의 방화 의혹",
+      "summary": "밀수업자들이 엔비디아 AI 반도체를 중국으로 빼돌린 흔적을 지우기 위해 데이터 센터에 불을 지른 혐의로 조사를 받고 있습니다.",
+      "detail": "미국의 대중국 수출 통제를 우회하여 엔비디아 AI 칩을 50%의 폭리로 중국에 밀반출하려던 조직이 증거를 인멸하기 위해 데이터 센터에 화재를 일으킨 것으로 드러났습니다. 이 사건으로 싱가포르 등 관련 기관들이 연루 기업 조치에 나서는 등 AI 반도체 불법 유통의 심각성이 수면 위로 떠올랐습니다.",
+      "why_it_matters": "엄격한 규제가 적용되는 고성능 AI 반도체의 글로벌 공급망 관리와 보안의 허점을 보여주는 중대한 사건입니다.",
+      "source_name": "Yahoo",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXpyUlBUOXRDSzY4SmExRWRZTHZVN0pEWmx0UTQwOGF1UjB6YVV0akxORV9XTXlhNU15Nkd0aEtxc05SeGt2WjRWVFR3RkpLQVVVTks2R0VteDgxLXJvcTFueDFpLXBYeFJWaThmVGo1cUVweVpQRkpXcVA3UWtzRWd6ZHBndTVkT0c3Q1VRdEFRQmM?oc=5",
       "published_date": "2026-12-31"
     },
     {
-      "category": "정책/규제",
-      "title": "트랜스퍼런시 코알리션, 2026년 한 해 동안 23개의 AI 관련 법안 통과 지원",
-      "summary": "트랜스퍼런시 코알리션은 2026년 동안 투명성과 규제를 강화하기 위한 23개의 AI 관련 법안이 제정되는 데 기여했다고 밝혔습니다.",
-      "detail": "연말을 맞아 공개된 성과 보고서에 따르면, 해당 단체는 급변하는 AI 기술 환경 속에서 소비자 보호와 기술 투명성을 확보하기 위해 다수의 주 및 연방 차원의 입법 활동을 지원했습니다. 이는 전 세계적으로 강화되는 AI 관련 법적 규제 및 제도적 기틀 마련의 흐름을 보여줍니다.",
-      "why_it_matters": "AI 기술의 부작용을 방지하고 책임감 있는 개발을 유도하기 위한 제도적 장치가 빠르게 입법화되고 있음을 보여주는 지표입니다.",
-      "source_name": "Transparency Coalition",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQzMVZqUmdYQk94X0lJYW9Na3lpTTE5dlFOUk1lMWhOamY5Nkd0VU50VnJtenBRaC1mcTFOd2RDOS1FM0NKQ3VNcGFuVktlczY2eEtIVkZEZkRXM3B3dTN5eW9JTFdZbHRPVGtMNlRDSG42V3N0Y1NCYUpEMHExWWlBWjQtcE85Mmdid3lEbFd3V083YkZlMEQ2YUNPSk5qVVM3Z0d2VUxOUGZMR2ZpbnVNMnA?oc=5",
+      "category": "보안/규제",
+      "title": "앤트로픽, 클로드 데스크톱 앱의 은밀한 PC 스캔 논란으로 집단 소송 직면",
+      "summary": "앤트로픽이 클로드(Claude) 데스크톱 사용자들의 컴퓨터를 몰래 스캔했다는 의혹이 제기되며 집단 소송과 함께 주가 폭락을 겪었습니다.",
+      "detail": "사용자의 허가 없이 기기를 검사하는 '움버 피치(Umber Finch)'라는 스캔 소프트웨어가 작동했다는 사실이 밝혀지면서 이용자들로부터 사생활 침해 혐의로 집단 소송을 당했습니다. 이 보안 스캔 파문으로 인해 기업 신뢰도가 크게 타격을 입고 모기업 주가에도 악영향을 미쳤습니다.",
+      "why_it_matters": "AI 서비스의 편의성 이면에 존재하는 사용자 프라이버시 침해 및 기업의 보안 투명성 문제를 정면으로 제기하는 사안입니다.",
+      "source_name": "Tom's Hardware",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
       "published_date": "2026-12-31"
+    },
+    {
+      "category": "보안/사이버테러",
+      "title": "구글, 제미니 AI 모델 코드 해킹 및 도난 사건 조사 착수",
+      "summary": "구글의 차세대 제미니(Gemini) AI 모델 관련 코드가 해커들에게 유출되는 보안 사고가 발생했습니다.",
+      "detail": "크리스마스 기간 중 미지의 해커에 의해 구글의 핵심 AI인 제미니 모델의 코드가 도난당하는 사건이 발생했습니다. 이에 따라 미국 테크 업계 전반에 AI 모델의 지적재산권 및 암호화 보안에 대한 불안감이 급증하고 있습니다.",
+      "why_it_matters": "빅테크 기업의 핵심 자산인 최신 AI 모델 코드가 해킹 대상이 되면서, 업계 전반의 사이버 보안 대책 재점검이 불가피해졌습니다.",
+      "source_name": "Mashable",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
+      "published_date": "2026-12-31"
+    },
+    {
+      "category": "기업 동향",
+      "title": "앤트로픽, 스페이스X 엔지니어들의 무단 AI 훈련 적발 후 서비스 차단",
+      "summary": "일론 머스크의 스페이스X 엔지니어들이 챗봇 그록(Grok)을 훈련하기 위해 무단으로 앤트로픽의 기술을 사용하다 적발되었습니다.",
+      "detail": "스페이스X 엔지니어들이 앤트로픽의 AI 모델을 활용해 자사 AI인 그록을 학습시키려다 발각되자, 앤트로픽 측이 즉각 계약을 해지하고 서비스 접근을 차단했습니다. 이 갈등은 일론 머스크 측의 테슬라 및 스페이스X와 앤트로픽 간의 법적·기술적 마찰로 이어지고 있습니다.",
+      "why_it_matters": "AI 모델 간 무단 학습 및 기업 간 지적재산권 보호를 둘러싼 업계의 치열한 경쟁과 견제를 보여줍니다.",
+      "source_name": "SFist",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "정책/공공",
+      "title": "미 연방항공청(FAA), AI 스타트업 '에어 스페이스 인텔리전스' 지분 확보 계약 체결",
+      "summary": "미국 연방항공청(FAA)이 항공 교통 및 공역 관리를 강화하기 위해 AI 스타트업에 대한 투자 및 지분 확보 계약을 마무리했습니다.",
+      "detail": "FAA는 인공지능 기술을 공공 안전 및 항공 관제 시스템에 적극 도입하기 위해 AI 스타트업 '에어 스페이스 인텔리전스'의 지분을 확보할 수 있는 권리를 최종 확정했습니다. 공공 기관이 직접 첨단 AI 스타트업과 파트너십을 맺고 기술 내재화를 꾀하는 대표적 사례입니다.",
+      "why_it_matters": "핵심 공공 인프라 영역에서 민간 AI 기술의 도입과 정부의 전략적 투자가 가속화되고 있음을 보여줍니다.",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V?oc=5",
+      "published_date": "2027-01-01"
     }
   ]
 }
