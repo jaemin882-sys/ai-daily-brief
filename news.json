@@ -1,33 +1,33 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "11:38 KST",
+  "date": "2027-01-02",
+  "updated_at": "11:36 KST",
   "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
   "update_status": {
     "ok": true,
     "message": "오늘 브리핑이 정상 업데이트되었습니다."
   },
-  "daily_summary": "엔비디아 AI 반도체 밀반출 과정에서 데이터 센터 화재가 발생하고, 앤트로픽과 구글 등 주요 AI 기업들이 보안 스캔 및 해킹 문제로 거센 법적·사회적 논란에 직면했습니다.",
+  "daily_summary": "앤트로픽(Anthropic)의 클로드(Claude) 사용자 데이터 무단 공유 파문과 미국 뉴욕주의 RAISE Act 시행 등 AI 규제 및 보안 이슈가 크게 부각되었습니다. 동시에 알파벳(Google)이 엔비디아와 맞먹는 AI 칩 생산 능력을 갖출 것이라는 전망과 xAI의 그록 5 베타 출시 등 인프라 및 모델 경쟁도 활발히 이뤄졌습니다.",
   "ai_terms": [
+    {
+      "term": "Open-Weight Model",
+      "full_name": "Open-Weight Model",
+      "korean": "오픈 웨이트 모델",
+      "explanation": "AI 모델의 뼈대와 가중치(파라미터 값)를 대중에 공개하여 누구나 다운로드하고 연구나 서비스에 활용할 수 있게 만든 인공지능 모델을 뜻합니다.",
+      "example": "개발자는 오픈 웨이트 모델을 내려받아 자신의 컴퓨터나 서버에 직접 설치하고 입맛에 맞게 수정해 쓸 수 있습니다."
+    },
+    {
+      "term": "Latency",
+      "full_name": "Latency",
+      "korean": "지연 시간",
+      "explanation": "사용자가 AI에게 명령을 내린 후 결과가 화면에 나타날 때까지 걸리는 대기 시간을 의미합니다.",
+      "example": "챗봇에게 질문을 던졌을 때 답변이 나오는 속도가 너무 느리다면 지연 시간이 길다고 표현합니다."
+    },
     {
       "term": "Zero-shot Learning",
       "full_name": "Zero-shot Learning",
       "korean": "제로샷 학습",
-      "explanation": "AI가 사전 학습 과정에서 전혀 보지 못했거나 따로 예시를 배우지 않은 새로운 문제나 작업을 별도의 훈련 없이 스스로 이해하고 해결하는 능력입니다.",
-      "example": "사용자가 처음 보는 형태의 외국어 번역을 별도의 학습 데이터 제공 없이 ChatGPT에게 곧바로 요청하여 성공적으로 답변을 얻어내는 것입니다."
-    },
-    {
-      "term": "Data Breach",
-      "full_name": "Data Breach",
-      "korean": "데이터 유출",
-      "explanation": "보안 취약점이나 해킹 공격을 통해 기업이나 개인의 민감한 정보, 소스 코드 등이 외부의 권한 없는 사용자에게 무단으로 노출되거나 탈취당하는 사고를 뜻합니다.",
-      "example": "해커들이 구글의 내부 시스템에 침입해 제미니 AI 모델의 핵심 소스 코드를 훔쳐간 사건이 대표적인 데이터 유출입니다."
-    },
-    {
-      "term": "Cyberattack",
-      "full_name": "Cyberattack",
-      "korean": "사이보공격 (사이버테러)",
-      "explanation": "컴퓨터 네트워크, 서버, 시스템 등을 대상으로 의도적인 피해를 입히거나 정보를 탈취하기 위해 인터넷을 통해 감행하는 모든 악의적 공격 행위입니다.",
-      "example": "보안 허점을 노려 기업의 서버에 침투해 사용자 정보를 빼내가거나 서비스를 마비시키는 해킹 시도입니다."
+      "explanation": "AI가 사전에 특정 예시나 별도의 학습 데이터를 전혀 받지 않은 상태에서도, 기본적인 언어 이해 능력을 바탕으로 새로운 지시나 문제를 곧바로 해결하는 능력입니다.",
+      "example": "한 번도 본 적 없는 외국어 번역 문제를 주었을 때, AI가 별도의 학습 과정 없이도 정확하게 번역해내는 것이 제로샷 학습의 예입니다."
     }
   ],
   "exchange_rate": {
@@ -67,53 +67,53 @@
   ],
   "issues": [
     {
-      "category": "AI 반도체",
-      "title": "중국으로의 엔비디아 AI칩 밀반출을 숨기기 위해 데이터 센터에 고의 방화 의혹",
-      "summary": "밀수업자들이 엔비디아 AI 반도체를 중국으로 빼돌린 흔적을 지우기 위해 데이터 센터에 불을 지른 혐의로 조사를 받고 있습니다.",
-      "detail": "미국의 대중국 수출 통제를 우회하여 엔비디아 AI 칩을 50%의 폭리로 중국에 밀반출하려던 조직이 증거를 인멸하기 위해 데이터 센터에 화재를 일으킨 것으로 드러났습니다. 이 사건으로 싱가포르 등 관련 기관들이 연루 기업 조치에 나서는 등 AI 반도체 불법 유통의 심각성이 수면 위로 떠올랐습니다.",
-      "why_it_matters": "엄격한 규제가 적용되는 고성능 AI 반도체의 글로벌 공급망 관리와 보안의 허점을 보여주는 중대한 사건입니다.",
-      "source_name": "Yahoo",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXpyUlBUOXRDSzY4SmExRWRZTHZVN0pEWmx0UTQwOGF1UjB6YVV0akxORV9XTXlhNU15Nkd0aEtxc05SeGt2WjRWVFR3RkpLQVVVTks2R0VteDgxLXJvcTFueDFpLXBYeFJWaThmVGo1cUVweVpQRkpXcVA3UWtzRWd6ZHBndTVkT0c3Q1VRdEFRQmM?oc=5",
-      "published_date": "2026-12-31"
-    },
-    {
-      "category": "보안/규제",
-      "title": "앤트로픽, 클로드 데스크톱 앱의 은밀한 PC 스캔 논란으로 집단 소송 직면",
-      "summary": "앤트로픽이 클로드(Claude) 데스크톱 사용자들의 컴퓨터를 몰래 스캔했다는 의혹이 제기되며 집단 소송과 함께 주가 폭락을 겪었습니다.",
-      "detail": "사용자의 허가 없이 기기를 검사하는 '움버 피치(Umber Finch)'라는 스캔 소프트웨어가 작동했다는 사실이 밝혀지면서 이용자들로부터 사생활 침해 혐의로 집단 소송을 당했습니다. 이 보안 스캔 파문으로 인해 기업 신뢰도가 크게 타격을 입고 모기업 주가에도 악영향을 미쳤습니다.",
-      "why_it_matters": "AI 서비스의 편의성 이면에 존재하는 사용자 프라이버시 침해 및 기업의 보안 투명성 문제를 정면으로 제기하는 사안입니다.",
-      "source_name": "Tom's Hardware",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
-      "published_date": "2026-12-31"
-    },
-    {
-      "category": "보안/사이버테러",
-      "title": "구글, 제미니 AI 모델 코드 해킹 및 도난 사건 조사 착수",
-      "summary": "구글의 차세대 제미니(Gemini) AI 모델 관련 코드가 해커들에게 유출되는 보안 사고가 발생했습니다.",
-      "detail": "크리스마스 기간 중 미지의 해커에 의해 구글의 핵심 AI인 제미니 모델의 코드가 도난당하는 사건이 발생했습니다. 이에 따라 미국 테크 업계 전반에 AI 모델의 지적재산권 및 암호화 보안에 대한 불안감이 급증하고 있습니다.",
-      "why_it_matters": "빅테크 기업의 핵심 자산인 최신 AI 모델 코드가 해킹 대상이 되면서, 업계 전반의 사이버 보안 대책 재점검이 불가피해졌습니다.",
-      "source_name": "Mashable",
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
-      "published_date": "2026-12-31"
-    },
-    {
-      "category": "기업 동향",
-      "title": "앤트로픽, 스페이스X 엔지니어들의 무단 AI 훈련 적발 후 서비스 차단",
-      "summary": "일론 머스크의 스페이스X 엔지니어들이 챗봇 그록(Grok)을 훈련하기 위해 무단으로 앤트로픽의 기술을 사용하다 적발되었습니다.",
-      "detail": "스페이스X 엔지니어들이 앤트로픽의 AI 모델을 활용해 자사 AI인 그록을 학습시키려다 발각되자, 앤트로픽 측이 즉각 계약을 해지하고 서비스 접근을 차단했습니다. 이 갈등은 일론 머스크 측의 테슬라 및 스페이스X와 앤트로픽 간의 법적·기술적 마찰로 이어지고 있습니다.",
-      "why_it_matters": "AI 모델 간 무단 학습 및 기업 간 지적재산권 보호를 둘러싼 업계의 치열한 경쟁과 견제를 보여줍니다.",
-      "source_name": "SFist",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+      "category": "보안/개인정보",
+      "title": "앤트로픽, 클로드 사용자 데이터 및 위치 정보 제3자 제공 사과",
+      "summary": "앤트로픽이 클로드 대화 제목과 위치 데이터를 사기 탐지 벤더에 의도치 않게 공유한 것에 대해 사과했습니다.",
+      "detail": "앤트로픽은 클로드 서비스 이용 과정에서 수집된 일부 데이터가 사기 방지 전문 기업인 시프트(Sift) 등 외부 벤더에 무단으로 전달되었다는 사실이 드러나며 큰 논란을 빚었습니다. 이에 대해 공식 사과하고 데이터 관행 및 파트너십에 대한 전면적인 감사를 약속했습니다. 다만 전면 대화 내용이 아닌 대화 제목 위주로 공유되었다는 해명이 나왔으나 프라이버시 침해 우려는 쉽게 가라앉지 않고 있습니다.",
+      "why_it_matters": "생성형 AI 서비스의 보안과 사용자 프라이버시 보호가 기업 신뢰도를 좌우하는 가장 중요한 요소임을 보여주는 대표적 사건입니다.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5",
       "published_date": "2027-01-01"
     },
     {
-      "category": "정책/공공",
-      "title": "미 연방항공청(FAA), AI 스타트업 '에어 스페이스 인텔리전스' 지분 확보 계약 체결",
-      "summary": "미국 연방항공청(FAA)이 항공 교통 및 공역 관리를 강화하기 위해 AI 스타트업에 대한 투자 및 지분 확보 계약을 마무리했습니다.",
-      "detail": "FAA는 인공지능 기술을 공공 안전 및 항공 관제 시스템에 적극 도입하기 위해 AI 스타트업 '에어 스페이스 인텔리전스'의 지분을 확보할 수 있는 권리를 최종 확정했습니다. 공공 기관이 직접 첨단 AI 스타트업과 파트너십을 맺고 기술 내재화를 꾀하는 대표적 사례입니다.",
-      "why_it_matters": "핵심 공공 인프라 영역에서 민간 AI 기술의 도입과 정부의 전략적 투자가 가속화되고 있음을 보여줍니다.",
-      "source_name": "SiliconANGLE",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V?oc=5",
+      "category": "정책/규제",
+      "title": "미국 뉴욕주, 주요 AI 기업 규제하는 'RAISE Act' 본격 시행",
+      "summary": "오픈에이아이, 앤트로픽, 구글, 메타 등 주요 AI 기업들을 대상으로 하는 뉴욕주의 RAISE Act가 발효되었습니다.",
+      "detail": "새해 첫날부터 뉴욕주에서 대형 AI 개발사들을 직접 겨냥한 'RAISE Act'가 공식 시행에 들어갔습니다. 이 법안은 주요 AI 기업들이 대규모 인공지능 관련 재난이나 위험 상황이 발생했을 때 이를 당국에 신속히 보고하도록 규정하고 있습니다. 다만 규제 요건 대부분이 실제 피해가 발생한 이후에 발동된다는 점에서 실효성에 대한 논토론도 이어지고 있습니다.",
+      "why_it_matters": "",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "AI 반도체",
+      "title": "알파벳, 내년 엔비디아와 맞먹는 AI 칩 생산 능력 확보 전망",
+      "summary": "알파벳(구글)이 내년에 엔비디아와 필적할 수준의 AI 반도체 생산 능력을 갖추게 될 것이라는 보도가 나왔습니다.",
+      "detail": "로이터 등 외신에 따르면, 알파벳은 자체 AI 칩 생산량을 대폭 확대하여 시장 지배력을 공고히 하고 있는 엔비디아의 생산량에 버금가는 수준에 도달할 것으로 예상됩니다. AI 데이터 센터 운영을 위한 칩 수요가 폭증하는 가운데, 빅테크 기업들의 자체 반도체 내재화 속도가 더욱 빨라지고 있음을 보여줍니다.",
+      "why_it_matters": "엔비디아 중심의 AI 반도체 생태계에 강력한 지각변동을 일으키며 공급망 다변화와 가격 경쟁을 유도할 핵심 요소입니다.",
+      "source_name": "PrimeXBT",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVh6OUxYVS1mNU1lRlp1d0tpLU1YcHlNTVcyX2VsMEt3bUk3MFlkaFp4dDZKcng4VjZOMzJsbUhFRmVHYk45Mnc0dE1mdjJzamtQMFE4WHlEQ3Mtbmt2dU52MzNSZ2tiaEZReHdqc2ZRY09JUEZSTnhzcXgyODRsNmlQaW80b3hpRDE4NUtidlBjZndHeV9XaVRibzhuSDFjc1BJOU1NYk1MTzRxOFZuOA?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "신규 모델",
+      "title": "스페이스XSI, 그록 5 베타 버전 출시하며 선두권 추격",
+      "summary": "스페이스XSI가 '그록 5(Grok 5)' 베타 버전을 공개하며 선두 주자들과의 기술 격차를 좁히고 있습니다.",
+      "detail": "일론 머스크 진영의 AI 개발 흐름 속에서 새롭게 그록 5의 베타 버전이 세상에 나왔습니다. 오픈에이아이와 앤트로픽 등이 주도하는 최신 프론티어 모델 시장에서 경쟁력을 높이기 위한 포석으로 해석됩니다. 구체적인 벤치마크나 성능 지표는 지속적으로 검증되어야 하겠지만, 대형 모델 간의 성능 경쟁이 한층 더 치열해지고 있음을 시사합니다.",
+      "why_it_matters": "",
+      "source_name": "The Decoder",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "온디바이스 AI",
+      "title": "구글 제미나이, 2.6GB 젬마 4 모델 탑재한 오프라인 채팅 검토",
+      "summary": "구글 제미나이가 인터넷 연결 없이도 작동하는 2.6GB 용량의 젬마 4 모델 기반 오프라인 채팅 기능을 준비 중입니다.",
+      "detail": "모바일과 온디바이스 AI 환경을 겨냥해 구글은 상대적으로 가벼운 소형 언어 모델인 젬마 4(약 2.6GB)를 활용한 오프라인 기능 도입을 모색하고 있습니다. 네트워크가 불안정한 환경이나 보안이 중요한 상황에서도 사용자가 스마트폰 등 기기 자체에서 원활하게 AI 대화를 나눌 수 있는 기반을 마련하는 조치입니다.",
+      "why_it_matters": "클라우드 의존도를 낮추고 온디바이스 AI의 활용 범위를 일상적인 오프라인 영역까지 넓히는 실질적인 진전입니다.",
+      "source_name": "Chrome Unboxed",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWZQclFUNjVrYlZjTW9KekF0VG04YktGWUE3T0oxay1aTWh2RWphOG1xbHFuYjVHZEF5dFVjc0d3bERvMU1qZjRDVG1JVlFaUDV1ZUFFZmcyVU9YOU9iNjZLdGpCNmwzaU82YURlN0xqcWpIUFA2QVlvMlplNWhxR0dwb3lZTlJjdC1FSjZnaWd3S0EwZEswVGxYRGkxYzdsQ3c?oc=5",
       "published_date": "2027-01-01"
     }
   ]

@@ -1,0 +1,120 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "11:36 KST",
+  "generation_mode": "RSS + Gemini summary (gemini-2.5-flash)",
+  "update_status": {
+    "ok": true,
+    "message": "오늘 브리핑이 정상 업데이트되었습니다."
+  },
+  "daily_summary": "앤트로픽(Anthropic)의 클로드(Claude) 사용자 데이터 무단 공유 파문과 미국 뉴욕주의 RAISE Act 시행 등 AI 규제 및 보안 이슈가 크게 부각되었습니다. 동시에 알파벳(Google)이 엔비디아와 맞먹는 AI 칩 생산 능력을 갖출 것이라는 전망과 xAI의 그록 5 베타 출시 등 인프라 및 모델 경쟁도 활발히 이뤄졌습니다.",
+  "ai_terms": [
+    {
+      "term": "Open-Weight Model",
+      "full_name": "Open-Weight Model",
+      "korean": "오픈 웨이트 모델",
+      "explanation": "AI 모델의 뼈대와 가중치(파라미터 값)를 대중에 공개하여 누구나 다운로드하고 연구나 서비스에 활용할 수 있게 만든 인공지능 모델을 뜻합니다.",
+      "example": "개발자는 오픈 웨이트 모델을 내려받아 자신의 컴퓨터나 서버에 직접 설치하고 입맛에 맞게 수정해 쓸 수 있습니다."
+    },
+    {
+      "term": "Latency",
+      "full_name": "Latency",
+      "korean": "지연 시간",
+      "explanation": "사용자가 AI에게 명령을 내린 후 결과가 화면에 나타날 때까지 걸리는 대기 시간을 의미합니다.",
+      "example": "챗봇에게 질문을 던졌을 때 답변이 나오는 속도가 너무 느리다면 지연 시간이 길다고 표현합니다."
+    },
+    {
+      "term": "Zero-shot Learning",
+      "full_name": "Zero-shot Learning",
+      "korean": "제로샷 학습",
+      "explanation": "AI가 사전에 특정 예시나 별도의 학습 데이터를 전혀 받지 않은 상태에서도, 기본적인 언어 이해 능력을 바탕으로 새로운 지시나 문제를 곧바로 해결하는 능력입니다.",
+      "example": "한 번도 본 적 없는 외국어 번역 문제를 주었을 때, AI가 별도의 학습 과정 없이도 정확하게 번역해내는 것이 제로샷 학습의 예입니다."
+    }
+  ],
+  "exchange_rate": {
+    "usd_krw": 1328.35,
+    "date": "2026-12-31",
+    "source": "Frankfurter"
+  },
+  "exchange_rate_history": [
+    {
+      "date": "2026-12-22",
+      "rate": 1338.88
+    },
+    {
+      "date": "2026-12-23",
+      "rate": 1338.7
+    },
+    {
+      "date": "2026-12-24",
+      "rate": 1334.75
+    },
+    {
+      "date": "2026-12-28",
+      "rate": 1339.4
+    },
+    {
+      "date": "2026-12-29",
+      "rate": 1331.27
+    },
+    {
+      "date": "2026-12-30",
+      "rate": 1333.4
+    },
+    {
+      "date": "2026-12-31",
+      "rate": 1328.35
+    }
+  ],
+  "issues": [
+    {
+      "category": "보안/개인정보",
+      "title": "앤트로픽, 클로드 사용자 데이터 및 위치 정보 제3자 제공 사과",
+      "summary": "앤트로픽이 클로드 대화 제목과 위치 데이터를 사기 탐지 벤더에 의도치 않게 공유한 것에 대해 사과했습니다.",
+      "detail": "앤트로픽은 클로드 서비스 이용 과정에서 수집된 일부 데이터가 사기 방지 전문 기업인 시프트(Sift) 등 외부 벤더에 무단으로 전달되었다는 사실이 드러나며 큰 논란을 빚었습니다. 이에 대해 공식 사과하고 데이터 관행 및 파트너십에 대한 전면적인 감사를 약속했습니다. 다만 전면 대화 내용이 아닌 대화 제목 위주로 공유되었다는 해명이 나왔으나 프라이버시 침해 우려는 쉽게 가라앉지 않고 있습니다.",
+      "why_it_matters": "생성형 AI 서비스의 보안과 사용자 프라이버시 보호가 기업 신뢰도를 좌우하는 가장 중요한 요소임을 보여주는 대표적 사건입니다.",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "정책/규제",
+      "title": "미국 뉴욕주, 주요 AI 기업 규제하는 'RAISE Act' 본격 시행",
+      "summary": "오픈에이아이, 앤트로픽, 구글, 메타 등 주요 AI 기업들을 대상으로 하는 뉴욕주의 RAISE Act가 발효되었습니다.",
+      "detail": "새해 첫날부터 뉴욕주에서 대형 AI 개발사들을 직접 겨냥한 'RAISE Act'가 공식 시행에 들어갔습니다. 이 법안은 주요 AI 기업들이 대규모 인공지능 관련 재난이나 위험 상황이 발생했을 때 이를 당국에 신속히 보고하도록 규정하고 있습니다. 다만 규제 요건 대부분이 실제 피해가 발생한 이후에 발동된다는 점에서 실효성에 대한 논토론도 이어지고 있습니다.",
+      "why_it_matters": "",
+      "source_name": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "AI 반도체",
+      "title": "알파벳, 내년 엔비디아와 맞먹는 AI 칩 생산 능력 확보 전망",
+      "summary": "알파벳(구글)이 내년에 엔비디아와 필적할 수준의 AI 반도체 생산 능력을 갖추게 될 것이라는 보도가 나왔습니다.",
+      "detail": "로이터 등 외신에 따르면, 알파벳은 자체 AI 칩 생산량을 대폭 확대하여 시장 지배력을 공고히 하고 있는 엔비디아의 생산량에 버금가는 수준에 도달할 것으로 예상됩니다. AI 데이터 센터 운영을 위한 칩 수요가 폭증하는 가운데, 빅테크 기업들의 자체 반도체 내재화 속도가 더욱 빨라지고 있음을 보여줍니다.",
+      "why_it_matters": "엔비디아 중심의 AI 반도체 생태계에 강력한 지각변동을 일으키며 공급망 다변화와 가격 경쟁을 유도할 핵심 요소입니다.",
+      "source_name": "PrimeXBT",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVh6OUxYVS1mNU1lRlp1d0tpLU1YcHlNTVcyX2VsMEt3bUk3MFlkaFp4dDZKcng4VjZOMzJsbUhFRmVHYk45Mnc0dE1mdjJzamtQMFE4WHlEQ3Mtbmt2dU52MzNSZ2tiaEZReHdqc2ZRY09JUEZSTnhzcXgyODRsNmlQaW80b3hpRDE4NUtidlBjZndHeV9XaVRibzhuSDFjc1BJOU1NYk1MTzRxOFZuOA?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "신규 모델",
+      "title": "스페이스XSI, 그록 5 베타 버전 출시하며 선두권 추격",
+      "summary": "스페이스XSI가 '그록 5(Grok 5)' 베타 버전을 공개하며 선두 주자들과의 기술 격차를 좁히고 있습니다.",
+      "detail": "일론 머스크 진영의 AI 개발 흐름 속에서 새롭게 그록 5의 베타 버전이 세상에 나왔습니다. 오픈에이아이와 앤트로픽 등이 주도하는 최신 프론티어 모델 시장에서 경쟁력을 높이기 위한 포석으로 해석됩니다. 구체적인 벤치마크나 성능 지표는 지속적으로 검증되어야 하겠지만, 대형 모델 간의 성능 경쟁이 한층 더 치열해지고 있음을 시사합니다.",
+      "why_it_matters": "",
+      "source_name": "The Decoder",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5",
+      "published_date": "2027-01-01"
+    },
+    {
+      "category": "온디바이스 AI",
+      "title": "구글 제미나이, 2.6GB 젬마 4 모델 탑재한 오프라인 채팅 검토",
+      "summary": "구글 제미나이가 인터넷 연결 없이도 작동하는 2.6GB 용량의 젬마 4 모델 기반 오프라인 채팅 기능을 준비 중입니다.",
+      "detail": "모바일과 온디바이스 AI 환경을 겨냥해 구글은 상대적으로 가벼운 소형 언어 모델인 젬마 4(약 2.6GB)를 활용한 오프라인 기능 도입을 모색하고 있습니다. 네트워크가 불안정한 환경이나 보안이 중요한 상황에서도 사용자가 스마트폰 등 기기 자체에서 원활하게 AI 대화를 나눌 수 있는 기반을 마련하는 조치입니다.",
+      "why_it_matters": "클라우드 의존도를 낮추고 온디바이스 AI의 활용 범위를 일상적인 오프라인 영역까지 넓히는 실질적인 진전입니다.",
+      "source_name": "Chrome Unboxed",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWZQclFUNjVrYlZjTW9KekF0VG04YktGWUE3T0oxay1aTWh2RWphOG1xbHFuYjVHZEF5dFVjc0d3bERvMU1qZjRDVG1JVlFaUDV1ZUFFZmcyVU9YOU9iNjZLdGpCNmwzaU82YURlN0xqcWpIUFA2QVlvMlplNWhxR0dwb3lZTlJjdC1FSjZnaWd3S0EwZEswVGxYRGkxYzdsQ3c?oc=5",
+      "published_date": "2027-01-01"
+    }
+  ]
+}
